@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dozenten Dashboard | Live Feedback</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <style>
+    body { display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; background-color: var(--pico-background-color); }
+    main.container { width: 100% !important; max-width: none !important; padding: 1rem !important; margin: 0 auto !important; }
+    article { padding: 1.75rem 1.25rem !important; text-align: center; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08) !important; border: 1px solid var(--pico-muted-border-color); background: var(--pico-card-background-color); }
+    header h3 { margin-bottom: 0.2rem; font-size: 1.3rem; }
+    header p { margin-bottom: 1.25rem; font-size: 0.8rem; color: var(--pico-muted-color); }
+    article p { font-size: 0.8rem; color: var(--pico-muted-color); }
+    button { font-size: 0.9rem; padding: 0.5rem; width: 100%; }
+    button + button { margin-top: 0.75rem; }
+    #qrcode { margin: 1rem 0; display: inline-block; padding: 10px; background: #fff; border-radius: 8px; }
+    #joinLink { font-size: 0.7rem; word-break: break-all; display: block; margin-bottom: 1rem; }
+    .feed-count { display: inline-block; padding: 0.15rem 0.4rem; background: var(--pico-muted-border-color); color: var(--pico-primary); border-radius: 4px; font-size: 0.75rem; }
+    /* Tab Bar */
+    #tabBar { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; }
+    .tab-btn { font-size: 0.8rem; padding: 0.5rem 1rem; border-radius: 8px; border: 1px solid var(--pico-muted-border-color); background: var(--pico-card-background-color); color: #333 !important; cursor: pointer; flex: 1 1 0; min-width: 120px; text-align: center; transition: background 0.15s, color 0.15s; }
+    .tab-btn.active { background: var(--pico-primary-background) !important; color: #fff !important; border-color: var(--pico-primary-background) !important; }
+    .tab-count { display: inline-block; padding: 0.1rem 0.35rem; background: var(--pico-muted-border-color); color: var(--pico-primary); border-radius: 4px; font-size: 0.7rem; margin-left: 0.3rem; }
+    .tab-btn.active .tab-count { background: var(--pico-primary-inverse); color: var(--pico-primary-background); }
+
+    /* Tab Panels */
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+    .tab-panel article { text-align: left; }
+
+    /* Session Info Panel */
+    #panelSessionInfo { max-width: 420px; margin: auto; }
+    #panelSessionInfo.active { display: flex; flex-direction: column; justify-content: center; flex: 1; }
+    #panelSessionInfo article { text-align: center; align-items: center; display: flex; flex-direction: column; background-color: transparent !important; background-image: none !important; border: none; box-shadow: none; padding: 1.75rem 1.25rem !important; }
+    #panelSessionInfo article > header { background: transparent !important; margin: 0; padding: 0; border: none; }
+    #panelSessionInfo header { text-align: center; }
+    #panelSessionInfo #joinLink { font-size: 0.7rem; word-break: break-all; display: block; margin-bottom: 1rem; }
+    #panelSessionInfo #qrcode { margin: 1rem 0; display: inline-block; padding: 10px; background: #fff; border-radius: 8px; border: 1px solid var(--pico-muted-border-color); }
+    #panelSessionInfo button { width: auto; padding: 0.5rem 1.5rem; }
+
+    /* Feed Lists */
+    .feed-col-list { text-align: left; margin-top: 0.5rem; }
+    .feed-item { padding: 0.6rem 0; border-bottom: 1px solid var(--pico-muted-border-color); }
+    .feed-item:last-child { border-bottom: none; }
+    .feed-text { font-size: 0.85rem; }
+    .feed-time { font-size: 0.7rem; color: var(--pico-muted-color); text-align: right; }
+    .message-item { display: flex; align-items: flex-start; gap: 0.5rem; }
+    .message-item .feed-text { flex: 1; }
+    .message-item .feed-time { margin-left: auto; white-space: nowrap; }
+    .message-addressed-label { display: flex; align-items: flex-start; margin: 0; }
+    .message-addressed { width: 1rem; height: 1rem; margin: 0.15rem 0 0; cursor: pointer; }
+    .message-item.addressed .feed-text { opacity: 0.55; text-decoration: line-through; }
+
+    /* Cluster Cards */
+    .feed-item.cluster-card { border: 1px solid var(--pico-muted-border-color); padding: 1rem; border-radius: 8px; margin-bottom: 0.75rem; background: var(--pico-card-background-color); }
+    .feed-item.cluster-card .feed-text { font-size: 1rem; font-weight: 500; display: block; }
+    .feed-item.cluster-card .feed-text strong { font-weight: 650; }
+    .feed-item.cluster-card summary { font-size: 0.85em; color: var(--pico-muted-color); }
+    .feed-item.cluster-card details .feed-text { font-size: 0.9em; color: var(--pico-muted-color); }
+    
+
+    /* State Layout */
+    #activeState { display: none; flex-direction: column; min-height: calc(100vh - 2rem); min-height: calc(100dvh - 2rem); }
+    #inactiveState { max-width: 420px; margin: 0 auto; }
+
+    @media (max-width: 768px) {
+      .tab-btn { min-width: 100px; font-size: 0.75rem; padding: 0.4rem 0.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <!-- State A: Inactive Session -->
+    <article id="inactiveState">
+      <header>
+        <h3>Keine aktive Session</h3>
+      </header>
+      <p>Starten Sie eine neue Session, um Vorlesungsfeedback von Studierenden zu empfangen.</p>
+      <button id="startSessionBtn">Neue Session starten</button>
+      <button id="logoutBtn" class="outline secondary">Abmelden</button>
+    </article>
+
+    <!-- State B: Active Session -->
+    <div id="activeState" style="display: none;">
+      <div id="tabBar">
+        <button class="tab-btn active" data-tab="sessionInfo">Session Info</button>
+        <button class="tab-btn" data-tab="questions">Fragen <span class="tab-count" id="tabCountQuestions">0</span></button>
+        <button class="tab-btn" data-tab="comments">Kommentare <span class="tab-count" id="tabCountComments">0</span></button>
+        <button class="tab-btn" data-tab="spam">Spam <span class="tab-count" id="tabCountSpam">0</span></button>
+      </div>
+
+      <div id="panelSessionInfo" class="tab-panel active">
+        <article>
+          <header>
+            <h3>Aktive Session: <span id="sessionIdDisplay"></span></h3>
+            <p>Beitritts-Link für Studierende</p>
+          </header>
+          <a id="joinLink" href="#" target="_blank"></a>
+          <div id="qrcode"></div>
+          <p><small>QR-Code scannen zum Beitreten</small></p>
+          <button id="endSessionBtn" class="outline contrast" style="background-color: var(--pico-del-color); color: #fff;">Session beenden</button>
+          <button id="logoutBtnActive" class="outline secondary" style="margin-top: 0.75rem;">Abmelden</button>
+        </article>
+      </div>
+
+      <div id="panelQuestions" class="tab-panel">
+        <article>
+          <h3>Fragen</h3>
+          <div class="feed-col-list" id="feedQuestions">
+            <p><small>Noch keine Fragen</small></p>
+          </div>
+        </article>
+      </div>
+
+      <div id="panelComments" class="tab-panel">
+        <article>
+          <h3>Kommentare</h3>
+          <div class="feed-col-list" id="feedComments">
+            <p><small>Noch keine Kommentare</small></p>
+          </div>
+        </article>
+      </div>
+
+      <div id="panelSpam" class="tab-panel">
+        <article>
+          <h3>Spam</h3>
+          <div class="feed-col-list" id="feedSpam">
+            <p><small>Kein Spam</small></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

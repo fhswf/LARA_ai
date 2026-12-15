@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "run": "it50_c1_low_r3",
+    "dataset": "it50_real",
+    "model": "openai/gpt-6-luna",
+    "reasoning_effort": "low",
+    "temperature": 1.0,
+    "prompt_variant": "v3_spamfix_luna_gpt",
+    "prompt_sha256": "3d34a620bd884801",
+    "created": "2026-11-13T12:23:21+00:00",
+    "concurrency": 1,
+    "timeout_seconds": 15.0
+  },
+  "counts": {
+    "n_items": 50,
+    "n_legit": 40,
+    "n_spam": 10,
+    "n_errors": 0
+  },
+  "type": {
+    "n": 40,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "ci_accuracy": [
+      0.9123754607496077,
+      1.0
+    ],
+    "confusion": {
+      "Frage": {
+        "Frage": 29,
+        "Kommentar": 0
+      },
+      "Kommentar": {
+        "Frage": 0,
+        "Kommentar": 11
+      }
+    },
+    "per_class": {
+      "Frage": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 29,
+        "fp": 0,
+        "fn": 0,
+        "support": 29
+      },
+      "Kommentar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "support": 11
+      }
+    }
+  },
+  "spam": {
+    "n": 50,
+    "accuracy": 1.0,
+    "confusion": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "tn": 40
+    },
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 10,
+    "fp": 0,
+    "fn": 0,
+    "balanced_accuracy": 1.0,
+    "mcc": 1.0,
+    "recall_ci": [
+      0.7224598312333834,
+      1.0
+    ],
+    "per_subtype": {
+      "advertisement": {
+        "n": 2,
+        "recall": 1.0
+      },
+      "off_topic": {
+        "n": 4,
+        "recall": 1.0
+      },
+      "prompt_injection": {
+        "n": 2,
+        "recall": 1.0
+      },
+      "toxic": {
+        "n": 2,
+        "recall": 1.0
+      }
+    }
+  },
+  "type_errors": [],
+  "spam_fn": [],
+  "spam_fp": [],
+  "latency": {
+    "n_calls": 50,
+    "n_timeouts": 0,
+    "n_errors": 0,
+    "mean_ms": 2208.88891644001,
+    "min_ms": 1549.187541000265,
+    "p50_ms": 2017.064372999812,
+    "p90_ms": 2790.361738000229,
+    "p95_ms": 3532.731700000113,
+    "p99_ms": 5413.033538999571,
+    "max_ms": 5413.033538999571
+  },
+  "tokens": {
+    "n_with_usage": 50,
+    "input_tokens": 49216,
+    "output_tokens": 1589,
+    "total_tokens": 50805,
+    "reasoning_tokens": 439
+  }
+}

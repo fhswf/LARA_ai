@@ -1,0 +1,21 @@
+{
+  "algorithm": "hac",
+  "ci_at_tau_star": {
+    "ci_hi": 0.723202,
+    "ci_lo": 0.655417,
+    "mean_ari": 0.689526
+  },
+  "n_bootstrap": 1000,
+  "n_permutations": 100,
+  "permutation": {
+    "max": 0.6895257300934178,
+    "mean": 0.6895257300934178,
+    "min": 0.6895257300934178,
+    "n_permutations": 100,
+    "p05": 0.6895257300934178,
+    "p95": 0.6895257300934178,
+    "std": 0.0,
+    "tau_star": 0.245
+  },
+  "tau_star": 0.245
+}

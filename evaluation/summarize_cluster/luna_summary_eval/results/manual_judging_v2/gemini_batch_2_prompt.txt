@@ -1,0 +1,142 @@
+Du bist ein strenger, fairer Gutachter für automatisch erzeugte Zusammenfassungen studentischer Rückmeldungen aus einer Vorlesung. Du siehst das Gold-Thema (topic_label), die Original-Nachrichten eines Clusters und eine Zusammenfassung. Bewerte die Zusammenfassung auf fünf Dimensionen mit ganzen Zahlen von 1 (schlecht) bis 5 (sehr gut):
+- thema_treue: Trifft die Zusammenfassung das gemeinsame Thema der Nachrichten?
+- abdeckung: Erfasst sie alle wesentlichen, unterschiedlichen Anliegen der Nachrichten? 5 = alle klar erkennbaren Anliegen, 1 = zentrale Anliegen fehlen.
+- praegnanz: Ist sie knapp und ohne Füllwörter oder Doppelungen? Satz oder Stichpunkte sind erlaubt; maximal 30 Wörtern. 5 = sehr knapp und klar, 1 = weitschweifig.
+- erfindungsfreiheit: Steht alles in den Nachrichten? 5 = vollständig quellentreu, 1 = klare Erfindungen.
+- sprache: Korrektes, natürliches Deutsch?
+Setze zusätzlich halluzination=true, wenn die Zusammenfassung Inhalte erfindet, die nicht in den Nachrichten stehen; sonst false. Antworte je Fall ausschließlich mit einem JSON-Objekt mit den Schlüsseln "thema_treue", "abdeckung", "praegnanz", "erfindungsfreiheit", "sprache", "halluzination", "begruendung" (begruendung: max. 2 kurze deutsche Sätze). Die Zusammenfassung stammt aus einem automatischen System; bewerte nur ihren Inhalt.
+
+Es folgen 10 unabhängige Fälle. Bewerte jeden Fall einzeln.
+
+### Fall 1 (cluster_id: S11_T11)
+GOLD-THEMA: Laufzeit & Sortieralgorithmen
+
+NACHRICHTEN:
+- warum darf man bei der O-Notation eigentlich die konstanten Faktoren weglassen? Das erschliesst sich mir nicht ganz
+- Könnten Sie bitte erklären, was die O-Notation anschaulich bedeutet?
+- was heisst O(n) denn genau?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"O-Notation: Bedeutung und anschauliche Erklärung; warum konstante Faktoren weggelassen werden."
+
+### Fall 2 (cluster_id: S13_T10)
+GOLD-THEMA: Indizes & B-Bäume
+
+NACHRICHTEN:
+- index (a,b) - nutzt der bei b allein?
+- Könnten Sie ein beispiel fuer einen composite index geben?
+- warum nur ein clustered index?
+- warum zaehlt die spaltenreihenfolge im composite index?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"**Indizes:** Beispiel für einen Composite Index; Nutzung bei Suche nur nach Spalte b; Grund für die Spaltenreihenfolge; warum nur ein Clustered Index."
+
+### Fall 3 (cluster_id: S14_T11)
+GOLD-THEMA: Laufzeit & Sortieralgorithmen
+
+NACHRICHTEN:
+- O(n log n) ist besser als O(n^2), aber wie viel macht das bei 1000 Elementen wirklich aus?
+- quicksort worst case nochmal?
+- was beduetet O(n^2) genau?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Laufzeitkomplexität: Bedeutung von O(n²), Vergleich mit O(n log n) bei 1000 Elementen und Worst Case von Quicksort."
+
+### Fall 4 (cluster_id: S22_T06)
+GOLD-THEMA: Backprop & Netztraining
+
+NACHRICHTEN:
+- warum killt sigmoid den gradienten?
+- xavier oder he - was nehm ich?
+- was is der unteschied zwischen xaviar und he initialisirung?
+- Könnten Sie bitte den Ablauf des Backward Pass Schritt für Schritt erklären?
+- Könnten Sie bitte erklären, warum Gewichte entgegen dem Gradienten angepasst werden?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"**Neuronale Netze:** Warum Sigmoid den Gradienten abschwächt; Xavier- oder He-Initialisierung und deren Unterschiede; Backward Pass Schritt für Schritt; Gewichtsaktualisierung entgegen dem Gradienten."
+
+### Fall 5 (cluster_id: S23_T17)
+GOLD-THEMA: Lob & Beispiele
+
+NACHRICHTEN:
+- Ich finde die Struktur der heutigen Sitzung sehr gelungen, die Inhalte bauen logisch aufeinander auf.
+- muss mal loben, die vorlesungen sind echt gut aufgebaut und die erklaerungen sitzen, weiter so, das motiviert
+- Die Zwischenschritte wurden verständlich erläutert, das erleichtert das Mitrechnen.
+- die struktur heute hat mir gut gefallen, alles baut schoen aufeinander auf
+- Gute Beispiele heute.
+- der rote faden heute war richtig gut, eins baut aufs andere auf
+- fand gut dass du das beispiel zweimal erklaert hast
+- angenehm erklaert heute
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"**Aufbau und Erklärungen:** Logischer roter Faden, verständliche Zwischenschritte und angenehme Erklärungen; Beispiele waren gut und wurden bei Bedarf wiederholt."
+
+### Fall 6 (cluster_id: S24_T19)
+GOLD-THEMA: Übungen & Praxisbezug
+
+NACHRICHTEN:
+- aufgaben sind mir zu schwer
+- zu wenig praxisbeispiele bisher
+- Ich fände es hilfreich wenn die Aufgaben klausurnäher wären
+- gern mehr solche uebungsstunden
+- mehr aufgaben zum anwenden
+- Der Bezug zur Klausur könnte bei den Übungsaufgaben deutlicher herausgearbeitet werden.
+- Ich wünsche mir mehr Aufgaben zur Klausurvorbereitung.
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Übungsaufgaben: teils zu schwer; mehr Praxis- und Anwendungsaufgaben, mehr Übungsstunden und ein deutlicherer Klausurbezug."
+
+### Fall 7 (cluster_id: S26_T18)
+GOLD-THEMA: Pausen & Struktur
+
+NACHRICHTEN:
+- Ich fände es hilfreich, wenn nach jedem größeren Abschnitt eine kurze Zusammenfassung käme.
+- zu viel stoff pro block
+- die abschnitte sind mir oft zu lang, kurze bloecke waeren besser
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Abschnittslänge: Stoff in kürzere Blöcke aufteilen und nach größeren Abschnitten kurz zusammenfassen."
+
+### Fall 8 (cluster_id: S28_T15)
+GOLD-THEMA: Akustik & Technik
+
+NACHRICHTEN:
+- das bild friert die ganez zeit ein, muss staendig neu laden
+- das bild is so verpixelt, kann die folien kaum lesen
+- ton kommt bei mir verzoegert an
+- die kamera quali is eher so naja, bisschen matschig
+- audio und video out of sync
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Bildqualität und -stabilität: Bild friert ein, ist verpixelt und matschig. Ton und Bild sind verzögert beziehungsweise nicht synchron."
+
+### Fall 9 (cluster_id: S30_T15)
+GOLD-THEMA: Akustik & Technik
+
+NACHRICHTEN:
+- mikrofon is heute leis
+- Die Verbindung ist instabil.
+- hinten is es viel zu leise
+- wie oben schon geschrieben, der stream stockt dauernd
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Ton: Mikrofon und hintere Plätze zu leise. Stream: Verbindung instabil, stockt dauernd."
+
+### Fall 10 (cluster_id: S32_T16)
+GOLD-THEMA: Folien & Material
+
+NACHRICHTEN:
+- beispiel auf folie fehlt
+- Das Skript fehlt.
+- ich faende ein skript zum nachlesen besser als nur die folien
+- ein skript waere echt gut
+- mehr beispiele auf den folien waeren gut
+- wie oben schon erwaehnt, ein skript waere super
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Skript und Beispiele: Skript zum Nachlesen statt nur Folien; mehr Beispiele auf den Folien."
+
+### Antwortformat
+Antworte AUSSCHLIESSLICH mit einem JSON-Array mit genau 10 Objekten — ein Objekt pro Fall, jedes Objekt mit folgenden Schlüsseln:
+{"cluster_id": "<cluster_id aus dem jeweiligen Fall>", "thema_treue": 1-5, "abdeckung": 1-5, "praegnanz": 1-5, "erfindungsfreiheit": 1-5, "sprache": 1-5, "halluzination": true/false, "begruendung": "max. 2 kurze deutsche Sätze"}
+Kein Text außerhalb des JSON, keine Markdown-Erklärungen.

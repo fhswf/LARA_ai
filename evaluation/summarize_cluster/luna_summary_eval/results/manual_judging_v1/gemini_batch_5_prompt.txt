@@ -1,0 +1,167 @@
+Du bist ein strenger, fairer Gutachter für automatisch erzeugte Zusammenfassungen studentischer Rückmeldungen aus einer Vorlesung. Du siehst das Gold-Thema (topic_label), die Original-Nachrichten eines Clusters und eine Zusammenfassung. Bewerte die Zusammenfassung auf fünf Dimensionen mit ganzen Zahlen von 1 (schlecht) bis 5 (sehr gut):
+- thema_treue: Trifft die Zusammenfassung das gemeinsame Thema der Nachrichten?
+- abdeckung: Erfasst sie alle wesentlichen, unterschiedlichen Anliegen der Nachrichten? 5 = alle klar erkennbaren Anliegen, 1 = zentrale Anliegen fehlen.
+- praegnanz: Ist sie knapp und ohne Füllwörter oder Doppelungen? Satz oder Stichpunkte sind erlaubt; maximal 30 Wörtern. 5 = sehr knapp und klar, 1 = weitschweifig.
+- erfindungsfreiheit: Steht alles in den Nachrichten? 5 = vollständig quellentreu, 1 = klare Erfindungen.
+- sprache: Korrektes, natürliches Deutsch?
+Setze zusätzlich halluzination=true, wenn die Zusammenfassung Inhalte erfindet, die nicht in den Nachrichten stehen; sonst false. Antworte je Fall ausschließlich mit einem JSON-Objekt mit den Schlüsseln "thema_treue", "abdeckung", "praegnanz", "erfindungsfreiheit", "sprache", "halluzination", "begruendung" (begruendung: max. 2 kurze deutsche Sätze). Die Zusammenfassung stammt aus einem automatischen System; bewerte nur ihren Inhalt.
+
+Es folgen 10 unabhängige Fälle. Bewerte jeden Fall einzeln.
+
+### Fall 1 (cluster_id: S82_T04)
+GOLD-THEMA: Overfitting & Regularisierung
+
+NACHRICHTEN:
+- weniger layer gegen overfitting?
+- is early stopping klausurrelevant?
+- was hilft noch gegen overfitting ausser mehr daten?
+- Könnten Sie bitte zusammenfassen, welche Regularisierungstechniken es in der Vorlesung gibt?
+- wie waehlt man die dropout rate ueberhaubt?
+- in der vorlesung kam bias variance tradeoff, worum gehts da genau?
+- wie oben schon gefragt - is dropout im prinzip auch regularisierung?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Die Rückmeldungen drehen sich um Overfitting und Regularisierung: Gewünscht werden eine Übersicht über Gegenmaßnahmen wie Dropout und Early Stopping sowie Hinweise zur Wahl der Dropout-Rate. Außerdem besteht Klärungsbedarf zum Bias-Variance-Trade-off und zur Klausurrelevanz der Inhalte."
+
+### Fall 2 (cluster_id: S83_T01)
+GOLD-THEMA: Eigenwerte & Diagonalisierung
+
+NACHRICHTEN:
+- was is eine transformationsmatrix?
+- dreiecksmatrizen - eigenwerte ablesen?
+- eigenraum = kern von A - lambda I?
+- warum heisst das char polynom?
+- Wie prüft man Diagonalisierbarkeit?
+- S hoch -1 A S gleich D, oder?
+- selbe frage wie gerade - wie berechnet man den eigenraum nochmal?
+- wenn die geometrische vielfachheit kleiner is als die algebraische fehlen eigenvektoren und sie is nicht diagonalisierbar oder?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Die Rückmeldungen drehen sich um Eigenwerte und Eigenräume: gefragt wird nach ihrer Berechnung, dem charakteristischen Polynom und dem Ablesen von Eigenwerten bei Dreiecksmatrizen. Außerdem besteht Klärungsbedarf zur Diagonalisierbarkeit, zur Ähnlichkeitstransformation und zum Zusammenhang zwischen algebraischer und geometrischer Vielfachheit."
+
+### Fall 3 (cluster_id: S84_T16)
+GOLD-THEMA: Folien & Material
+
+NACHRICHTEN:
+- ich faende ein skript zum nachlesen besser als nur die folien
+- die fohlen sind schwer zu lesen
+- waere gut wenn die wichtigsten punkte auf den folien stehen, der rest kann ins skript
+- skript waere hilfreich
+- manche folien sind layoutmaessig etwas schwer zu erfassen
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Die Folien sind teilweise schwer zu lesen und zu erfassen. Ein ergänzendes Skript mit den wichtigsten Punkten auf den Folien wäre hilfreich."
+
+### Fall 4 (cluster_id: S87_T08)
+GOLD-THEMA: SQL Joins & Abfragen
+
+NACHRICHTEN:
+- wie gerade gefragt - warum gibt sum() eigentlich NULL zurueck wenn in der spalte alle werte NULL sind?
+- count(*) vs count(spalte) unterschied?
+- kommt HAVING vor oder nach ORDER BY in der ausfuerung?
+- Könnten Sie bitte zeigen, wie man ein kartesisches Produkt vermeidet?
+- zählt count(*) eigentlich auch zeilen mit, in denen eine spalte NULL ist, oder muss ich das anders machen?
+- was is ein cross join?
+- Könnten Sie bitte erklären, was passiert, wenn man Aggregate ohne GROUP BY verwendet?
+- in welcher reihenfolge wird ne sql abfrage eigentlich ausgefuehrt?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Die Fragen drehen sich um SQL-Aggregatfunktionen und NULL-Werte, insbesondere um den Unterschied zwischen COUNT(*) und COUNT(Spalte) sowie das Verhalten von SUM(). Außerdem besteht Klärungsbedarf zur Ausführungsreihenfolge von Abfragen, zu HAVING und GROUP BY sowie zu Cross Joins und der Vermeidung kartesischer Produkte."
+
+### Fall 5 (cluster_id: S88_T10)
+GOLD-THEMA: Indizes & B-Bäume
+
+NACHRICHTEN:
+- Könnten Sie bitte erklären, warum bei sehr kleinen Tabellen kein Index genutzt wird?
+- wie fiele non clustered indizes sind moeglich?
+- was is ein clustered index?
+- warum nur ein clustered index?
+- kann ich den clustered index einer tabelle wechseln?
+- warum zaehlt die spaltenreihenfolge im composite index?
+- warum wird mein index ned benutzt?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Die Rückmeldungen drehen sich um Indizes in Datenbanken: ihre Arten und Anzahl, die Funktionsweise und Wechselbarkeit von Clustered Indizes sowie die Bedeutung der Spaltenreihenfolge und Gründe, warum ein Index nicht verwendet wird."
+
+### Fall 6 (cluster_id: S91_T14)
+GOLD-THEMA: Vorlesungstempo
+
+NACHRICHTEN:
+- letzte minuten zu schnell
+- wie gerade schon geschrieben wurde, tempo is heute zu hoch
+- Bei neuen Themen wäre es besser, das Tempo bewusst etwas zu verringern.
+- temppo heute viel zu hoch
+- vorhin war das tempo besser
+- mehr wiederholung waere nice
+- zu viele neue sachen auf einmal, das is echt viel
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Das Tempo war heute zu hoch, besonders bei neuen Themen und in den letzten Minuten. Ein langsameres Vorgehen und mehr Wiederholungen würden helfen."
+
+### Fall 7 (cluster_id: S94_T18)
+GOLD-THEMA: Pausen & Struktur
+
+NACHRICHTEN:
+- pausenzeit ist ok so
+- Die Aufteilung der Doppelstunde in klar erkennbare Abschnitte mit Übergängen hat heute gut funktioniert.
+- der ablauf wirkt manchmal ungeplant
+- die pause nach 60 minuten war perfekt
+- die struktur der einheit war heute gut erkennbar
+- die bloecke sind manchmal zu lang am stueck
+- laengere pausen bitte
+- dem ablauf heute war schwer zu folgen
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Die Struktur und Übergänge der Einheit waren heute für einige gut erkennbar, während andere den Ablauf teils als ungeplant oder schwer nachvollziehbar empfanden. Die Pausenzeit wurde unterschiedlich bewertet; zudem wurden längere Pausen und kürzere Blöcke angeregt."
+
+### Fall 8 (cluster_id: S95_T03)
+GOLD-THEMA: Gradient Descent & Loss-Funktionen
+
+NACHRICHTEN:
+- lernrate 0.01 als default ok?
+- wie berechne ich den gradianten von x hoch 2?
+- zeigt der gradient immer in richtung des steilsten abstiegs?
+- kannst du das update bei gd an nem mini beispiel vorrechnen?
+- Könnten Sie bitte erklären, warum neuronale Netze im Gegensatz zur linearen Regression nicht konvex sind?
+- muss die funktion konvex sein fuer gd?
+- was is ein konvexes problem?
+- warum is lineare regression konvex und neurale netze nicht?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Die Rückmeldungen drehen sich um Grundlagen des Gradientenabstiegs: Gradienten berechnen und interpretieren, Updates an einem Beispiel nachvollziehen sowie Lernraten wählen. Außerdem besteht Klärungsbedarf zu konvexen Problemen und dazu, warum lineare Regression konvex ist, neuronale Netze hingegen meist nicht."
+
+### Fall 9 (cluster_id: S97_T04)
+GOLD-THEMA: Overfitting & Regularisierung
+
+NACHRICHTEN:
+- Ist Weight Decay dasselbe wie L2-Regularisierung?
+- was is schlimmer, overfitting oder underfitting - oder ist das je nach anwendung unterschiedlich?
+- wie waehle ich den wert fuer alpha beim regularisieren?
+- kann ein modell zu einfach sein?
+- was macht alpha bei ridge?
+- was is weight decay?
+- was passiert wenn ich zu viele parameter hab?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Die Rückmeldungen drehen sich um Regularisierung und Modellkomplexität: gefragt wird nach Weight Decay, L2- und Ridge-Regularisierung sowie der Wahl von Alpha. Außerdem geht es um die Folgen zu vieler oder zu weniger Parameter und darum, wie Overfitting und Underfitting je nach Anwendung zu bewerten sind."
+
+### Fall 10 (cluster_id: S98_T06)
+GOLD-THEMA: Backprop & Netztraining
+
+NACHRICHTEN:
+- was is der unteschied zwischen xaviar und he initialisirung?
+- ich versteh den ablauf vom backward pass ned ganz - erst durchs netz nach vorne, dann rueckwaerts die ableitungen und am ende alle gewichte anpassen, oder?
+- leaky relu - was bringt das?
+- wie viele epochen braucht man so?
+- xavier oder he - was nehm ich?
+- Kannst du bitte nochmal den Unterschied zwischen Epoche und Batch erklaeren?
+- warum killt sigmoid den gradienten?
+- muss ich den bias auch initialisieren oder reicht es wenn der einfach auf null bleibt, weil der wird doch eh gelernt?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Die Rückmeldungen drehen sich um offene Fragen zu neuronalen Netzen: insbesondere Initialisierung (Xavier/He und Bias), Aktivierungsfunktionen und verschwindende Gradienten sowie Backpropagation, Epochen und Batches."
+
+### Antwortformat
+Antworte AUSSCHLIESSLICH mit einem JSON-Array mit genau 10 Objekten — ein Objekt pro Fall, jedes Objekt mit folgenden Schlüsseln:
+{"cluster_id": "<cluster_id aus dem jeweiligen Fall>", "thema_treue": 1-5, "abdeckung": 1-5, "praegnanz": 1-5, "erfindungsfreiheit": 1-5, "sprache": 1-5, "halluzination": true/false, "begruendung": "max. 2 kurze deutsche Sätze"}
+Kein Text außerhalb des JSON, keine Markdown-Erklärungen.

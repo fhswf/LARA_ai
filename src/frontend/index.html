@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dozenten-Login | Live Feedback</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+  <style>
+    body { display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; background-color: var(--pico-background-color); }
+    main.container { width: 100% !important; max-width: 420px !important; padding: 0.5rem !important; margin: 0 auto !important; }
+    article { padding: 1.75rem 1.25rem !important; text-align: center; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08) !important; border: 1px solid var(--pico-muted-border-color); background: var(--pico-card-background-color); }
+    header h3 { margin-bottom: 0.2rem; font-size: 1.3rem; }
+    header p { margin-bottom: 1.25rem; font-size: 0.8rem; color: var(--pico-muted-color); }
+    form label { text-align: left; font-size: 0.8rem; margin-bottom: 0.6rem; display: block; }
+    form input { font-size: 0.85rem; padding: 0.4rem 0.6rem; margin-bottom: 0.6rem; }
+    button[type="submit"] { font-size: 0.9rem; padding: 0.5rem; margin-top: 0.4rem; }
+    #errorMsg { font-size: 0.8rem; color: var(--pico-del-color); margin-bottom: 0.6rem; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <article>
+      <header>
+        <h3>Dozenten-Login</h3>
+        <p>Live-Feedback System</p>
+      </header>
+      <form id="loginForm">
+        <label for="username">Benutzername
+          <input type="text" id="username" name="username" placeholder="Benutzername eingeben" required>
+        </label>
+        <label for="password">Passwort
+          <input type="password" id="password" name="password" placeholder="Passwort eingeben" required>
+        </label>
+        <p id="errorMsg" style="display: none;"></p>
+        <button type="submit" id="loginBtn">Anmelden</button>
+      </form>
+    </article>
+  </main>
+  <script src="/js/index.js"></script>
+</body>
+</html>

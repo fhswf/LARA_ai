@@ -1,0 +1,146 @@
+Du bist ein strenger, fairer Gutachter für automatisch erzeugte Zusammenfassungen studentischer Rückmeldungen aus einer Vorlesung. Du siehst das Gold-Thema (topic_label), die Original-Nachrichten eines Clusters und eine Zusammenfassung. Bewerte die Zusammenfassung auf fünf Dimensionen mit ganzen Zahlen von 1 (schlecht) bis 5 (sehr gut):
+- thema_treue: Trifft die Zusammenfassung das gemeinsame Thema der Nachrichten?
+- abdeckung: Erfasst sie alle wesentlichen, unterschiedlichen Anliegen der Nachrichten? 5 = alle klar erkennbaren Anliegen, 1 = zentrale Anliegen fehlen.
+- praegnanz: Ist sie knapp und ohne Füllwörter oder Doppelungen? Satz oder Stichpunkte sind erlaubt; maximal 30 Wörtern. 5 = sehr knapp und klar, 1 = weitschweifig.
+- erfindungsfreiheit: Steht alles in den Nachrichten? 5 = vollständig quellentreu, 1 = klare Erfindungen.
+- sprache: Korrektes, natürliches Deutsch?
+Setze zusätzlich halluzination=true, wenn die Zusammenfassung Inhalte erfindet, die nicht in den Nachrichten stehen; sonst false. Antworte je Fall ausschließlich mit einem JSON-Objekt mit den Schlüsseln "thema_treue", "abdeckung", "praegnanz", "erfindungsfreiheit", "sprache", "halluzination", "begruendung" (begruendung: max. 2 kurze deutsche Sätze). Die Zusammenfassung stammt aus einem automatischen System; bewerte nur ihren Inhalt.
+
+Es folgen 10 unabhängige Fälle. Bewerte jeden Fall einzeln.
+
+### Fall 1 (cluster_id: S32_T18)
+GOLD-THEMA: Pausen & Struktur
+
+NACHRICHTEN:
+- wechsel zwischen theorie und uebung oefter waere gut
+- die einheit war heute richtig gut durchgetaktet
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Ablauf: Häufigerer Wechsel zwischen Theorie und Übung gewünscht; die heutige Einheit war gut durchgetaktet."
+
+### Fall 2 (cluster_id: S33_T01)
+GOLD-THEMA: Eigenwerte & Diagonalisierung
+
+NACHRICHTEN:
+- versteh den unterschied zw algebraischer und geometrischer vielfachheit nicht
+- woran erkenn ich ob eine matrize diagonalisierbar is?
+- Welche Bedingung muss erfüllt sein, damit eine Matrix diagonalisierbar ist?
+- wann kann man eine matrize ueberhaupt diagonalisiern?
+- wie oben schon jemand gefragt hat - ab wann is eine matrix diagonalisierbar?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Diagonalisierbarkeit: Wann ist eine Matrix diagonalisierbar, und woran erkennt man das? Unterschied zwischen algebraischer und geometrischer Vielfachheit unklar."
+
+### Fall 3 (cluster_id: S33_T02)
+GOLD-THEMA: SVD & PCA
+
+NACHRICHTEN:
+- was is der reconstruction error?
+- wie gerade gefragt - kann ich pca auch nur zur visualisierung in 2d nutzen?
+- die komponenten sind doch nach varianz sortiert oder?
+- Ist PCA auch für kategoriale Merkmale geeignet?
+- kann ich mit svd bilder komprimieren, also low rank approximation?
+- wann ist pca keine gute idee?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"PCA-Grundlagen und Einsatz: Reconstruction Error, Varianzsortierung, 2D-Visualisierung, kategoriale Merkmale und ungeeignete Anwendungsfälle; SVD zur Bildkompression durch Low-Rank-Approximation."
+
+### Fall 4 (cluster_id: S35_T09)
+GOLD-THEMA: Normalformen & Schlüssel
+
+NACHRICHTEN:
+- normalisieren = nur zerlegen?
+- was passirt wenn ich eine tabelle nicht normalisiere?
+- erst 1nf dann 2nf dann 3nf - immer in der reihenfolge?
+- wie zerlege ich eine tabelle mit zusammengesetztem pk in 2NF?
+- Könnten Sie bitte die Schritte von der ersten bis zur dritten Normalform zusammenfassen?
+- 3NF merkregel nochmal?
+- merkregel fuer 3NF: jedes nichtschluesselattribut haengt direkt vom schluessel ab oder?
+- was zaehlt als nichtschluesselattribut?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"**Normalisierung und Normalformen:** Bedeutet Normalisieren nur Zerlegen, und welche Folgen hat fehlende Normalisierung? Schritte und Reihenfolge von 1NF bis 3NF, Zerlegung bei zusammengesetztem Primärschlüssel in 2NF, 3NF-Merkregel sowie Definition von Nichtschlüsselattributen."
+
+### Fall 5 (cluster_id: S35_T15)
+GOLD-THEMA: Akustik & Technik
+
+NACHRICHTEN:
+- ich versteh zuhause ueber den stream kaum was, der ton is leise und dann bricht es immer wieder ab
+- schliesse mich an, ton is heute wirklich schlecht
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Stream-Ton: zu leise und wiederholt unterbrochen."
+
+### Fall 6 (cluster_id: S36_T07)
+GOLD-THEMA: CNN & Transformer
+
+NACHRICHTEN:
+- Was passiert, wenn man Transformer ohne Positionskodierung trainiert?
+- was is ein token?
+- muss ich cnn und transformer fuer die klausur auswendig koennen?
+- attention heisst jeder schaut auf jeden oder?
+- Könnten Sie bitte den Ablauf von Self-Attention mit Query, Key und Value Schritt für Schritt erklären?
+- wozu dienen Q K V?
+- warum skaliert man die attachtion scores mit wurzel dk?
+- wie wird aus Q und K der attention score berechnet?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Transformer-Grundlagen: Token, Positionskodierung, Attention mit Q/K/V, Score-Berechnung und Skalierung; außerdem Prüfungsrelevanz von CNN und Transformer."
+
+### Fall 7 (cluster_id: S36_T13)
+GOLD-THEMA: Organisatorisches zur Vorlesung
+
+NACHRICHTEN:
+- welche hilfsmittel sind erlaubt, taschenrechner?
+- open book oder geschlossen?
+- wie ist die klausur aufgebaut, gibt es multiple choice?
+- Muss ich mich zur Vorlesung anmelden oder passiert das automatisch?
+- wo findet die klausur statt, gleicher raum wie vorlesung?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"**Klausur und Anmeldung:** Erlaubte Hilfsmittel, Open- oder Closed-Book, Aufbau und Multiple Choice, Klausurort sowie Anmeldung zur Vorlesung."
+
+### Fall 8 (cluster_id: S40_T02)
+GOLD-THEMA: SVD & PCA
+
+NACHRICHTEN:
+- die hauptcomponenten sind die richtungen mit der groessten varianz oder?
+- was is low rank approximation?
+- warum sind komponenten orthogonal?
+- Können Hauptkomponenten negativ sein und wie interpretiert man das?
+- wenn ich pca auf train mache, muss ich dann dieselben komponenten fuer test nutzen?
+- warum reduziert pca die dimensionen der daten?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"PCA-Grundlagen: Varianzmaximierung, Low-Rank-Approximation, Orthogonalität, negative Komponenten und Dimensionsreduktion; Anwendung: dieselben auf Trainingsdaten bestimmten Komponenten für Testdaten verwenden."
+
+### Fall 9 (cluster_id: S42_T01)
+GOLD-THEMA: Eigenwerte & Diagonalisierung
+
+NACHRICHTEN:
+- wie gerade gefragt - wie normalisiere ich eigenvektoren richtig?
+- muss ich die eigenvektoren fuer die diagonalmatrix normalisiern?
+- Kann eine Matrix mit doppeltem Eigenwert trotzdem diagonalisierbar sein?
+- was passiert bei einer doppelten nullstelle im char polynom?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Eigenvektoren und doppelte Eigenwerte: Wie normalisiert man Eigenvektoren für die Diagonalisierung? Kann eine Matrix mit doppeltem Eigenwert diagonalisierbar sein, und was bedeutet eine doppelte Nullstelle im charakteristischen Polynom?"
+
+### Fall 10 (cluster_id: S46_T16)
+GOLD-THEMA: Folien & Material
+
+NACHRICHTEN:
+- die abbildungen auf den folien sind oft zu klein
+- markierungen feheln
+- mehr uebungsmateiral waere echt hilfreich fuer die klausurvorbereitung
+- wie vorhin schon gesagt, ein skript waere hilfreich
+- wichtige sachen koennten markiert werden auf den folien
+- Eine kompakte Zusammenfassung am Kapitelende wäre sehr hilfreich.
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Folien und Lernmaterial: Abbildungen vergrößern, wichtige Inhalte markieren sowie mehr Übungsmaterial, ein Skript und kompakte Kapitelzusammenfassungen bereitstellen."
+
+### Antwortformat
+Antworte AUSSCHLIESSLICH mit einem JSON-Array mit genau 10 Objekten — ein Objekt pro Fall, jedes Objekt mit folgenden Schlüsseln:
+{"cluster_id": "<cluster_id aus dem jeweiligen Fall>", "thema_treue": 1-5, "abdeckung": 1-5, "praegnanz": 1-5, "erfindungsfreiheit": 1-5, "sprache": 1-5, "halluzination": true/false, "begruendung": "max. 2 kurze deutsche Sätze"}
+Kein Text außerhalb des JSON, keine Markdown-Erklärungen.

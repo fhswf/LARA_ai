@@ -1,0 +1,2652 @@
+[
+  {
+    "cluster_id": "S01_T14",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema und fasst alle Nachrichten korrekt zusammen. Sie ist knapp und quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S01_T14",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Das Thema wird präzise getroffen und alle wesentlichen Rückmeldungen sind vollständig erfasst. Die Formulierung ist extrem kompakt, quellentreu und sprachlich einwandfrei.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S01_T14",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema genau, deckt alle Anliegen ab und ist prägnant formuliert. Sie ist quellentreu und in korrektem Deutsch verfasst.",
+    "input_tokens": 417,
+    "output_tokens": 98,
+    "cached": false
+  },
+  {
+    "cluster_id": "S02_T19",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Beide Anliegen werden korrekt und knapp wiedergegeben. 'Anspruchsvoller' ist eine zulässige Ableitung aus 'zu leicht'.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S02_T19",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Beide Wünsche bezüglich Schwierigkeit und Quantität der Aufgaben werden fehlerfrei zusammengefasst. Die Zusammenfassung ist sehr prägnant und vollkommen quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S02_T19",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 4,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema und fasst die Anliegen knapp zusammen. Ein Anliegen wird leicht abgewandelt, aber nicht erfunden.",
+    "input_tokens": 409,
+    "output_tokens": 83,
+    "cached": false
+  },
+  {
+    "cluster_id": "S04_T15",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Tonqualität, Verständlichkeit und Lautstärke sind vollständig erfasst. Die Formulierung ist knapp und quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S04_T15",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Tonqualität, Verständlichkeit und Lautstärke bilden exakt den Inhalt der Nachrichten ab. Die Formulierung ist sprachlich sauber, direkt und ohne Füllwörter.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S04_T15",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema Akustik und Technik genau und deckt alle Anliegen ab. Sie ist prägnant und quellentreu formuliert.",
+    "input_tokens": 415,
+    "output_tokens": 94,
+    "cached": false
+  },
+  {
+    "cluster_id": "S05_T08",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle drei Join-Fragen werden korrekt und kompakt wiedergegeben. Es werden keine Inhalte erfunden.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S05_T08",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle drei konkreten Fragen zu den Join-Typen werden inhaltlich exakt und treu wiedergegeben. Durch die wörtliche Aneinanderreihung der Einzelfragen ist die Formulierung etwas redundant, bleibt aber im Wortlimit.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S05_T08",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema SQL Joins genau und deckt alle wesentlichen Anliegen ab. Sie ist prägnant und quellentreu formuliert.",
+    "input_tokens": 434,
+    "output_tokens": 94,
+    "cached": false
+  },
+  {
+    "cluster_id": "S05_T14",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Das gemeinsame Anliegen 'zu schnell' und der Wunsch nach ruhigerem Vorgehen sind erfasst. Die Zusammenfassung ist knapp und korrekt.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S05_T14",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Kernkritik am Tempo und die Bitte um ein langsameres Vorgehen sind optimal kondensiert. Es gibt keinerlei Halluzinationen oder überflüssige Wörter.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S05_T14",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema, deckt alle Anliegen ab, ist prägnant und quellentreu formuliert.",
+    "input_tokens": 419,
+    "output_tokens": 79,
+    "cached": false
+  },
+  {
+    "cluster_id": "S06_T13",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle organisatorischen Fragen zu Abgaben sind vollständig abgedeckt. Die Zusammenfassung bleibt knapp und quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S06_T13",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 4,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle fünf organisatorischen Fragen werden sachlich geordnet zusammengefasst. Die Umschreibung 'verspätete Abgabe' statt 'nicht abgeben' ist eine leichte inhaltliche Verschiebung, stellt aber keine gravierende Halluzination dar.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S06_T13",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema und deckt alle Anliegen ab. Sie ist prägnant, quellentreu und sprachlich korrekt.",
+    "input_tokens": 466,
+    "output_tokens": 82,
+    "cached": false
+  },
+  {
+    "cluster_id": "S06_T15",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Stream-Problem und Lautstärke-/Verständlichkeitswunsch sind korrekt erfasst. Die Formulierung ist knapp und quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S06_T15",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Sowohl die akustischen Probleme als auch das technische Hängen des Streams werden prägnant abgedeckt. Die Zusammenfassung ist grammatikalisch korrekt und vollständig quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S06_T15",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema Akustik und Technik genau und deckt alle Anliegen ab. Sie ist prägnant und quellentreu formuliert.",
+    "input_tokens": 435,
+    "output_tokens": 94,
+    "cached": false
+  },
+  {
+    "cluster_id": "S07_T14",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle genannten Tempo-Anliegen sind vollständig und korrekt zusammengefasst. Die Zusammenfassung ist klar und knapp.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S07_T14",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle Nuancen (Zwischenschritte, letzte Minuten, Mitschreiben) wurden flüssig in einem prägnanten Satz zusammengeführt. Sprachlich sehr gelungen und frei von erfundenen Details.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S07_T14",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema, deckt alle Anliegen ab, ist prägnant und quellentreu formuliert.",
+    "input_tokens": 459,
+    "output_tokens": 87,
+    "cached": false
+  },
+  {
+    "cluster_id": "S100_T02",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle Fragen zu PCA, Kovarianzmatrix, Konditionszahl, Singularwerten und Pseudoinverse sind erfasst. Die Gruppierung ist knapp und quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S100_T02",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Trotz der vielen unterschiedlichen Einzelfragen werden alle sechs Nachrichten präzise und sinnvoll strukturiert gebündelt. Die Formulierung ist quellentreu und bleibt innerhalb des Wortlimits.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S100_T02",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema SVD & PCA gut und deckt alle Anliegen ab. Sie ist prägnant und quellentreu formuliert.",
+    "input_tokens": 503,
+    "output_tokens": 85,
+    "cached": false
+  },
+  {
+    "cluster_id": "S10_T05",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Recall, Precision und deren Abwägung sind vollständig und korrekt wiedergegeben. Die Zusammenfassung ist knapp und quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S10_T05",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die fachlichen Fragen zu Precision und Recall werden pointiert zusammengefasst. Der Inhalt spiegelt die Studierendennachrichten ohne jede Halluzination wider.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S10_T05",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema genau, deckt alle Anliegen ab und ist prägnant formuliert. Sie ist quellentreu und sprachlich korrekt.",
+    "input_tokens": 464,
+    "output_tokens": 94,
+    "cached": false
+  },
+  {
+    "cluster_id": "S11_T11",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema und deckt Bedeutung sowie Weglassen konstanter Faktoren knapp ab. Alle Aussagen sind in den Nachrichten belegt.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S11_T11",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung fasst alle drei Nachfragen zur O-Notation prägnant und vollständig zusammen. Es gibt keinerlei Halluzinationen oder sprachliche Mängel.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S11_T11",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 3,
+      "abdeckung": 4,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema O-Notation, aber nicht spezifisch Laufzeit & Sortieralgorithmen. Alle Anliegen sind abgedeckt und die Sprache ist korrekt.",
+    "input_tokens": 447,
+    "output_tokens": 98,
+    "cached": false
+  },
+  {
+    "cluster_id": "S13_T10",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Sie erfasst alle vier Anliegen zu Indizes knapp und klar. Es werden keine nicht belegten Inhalte ergänzt.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S13_T10",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle vier konkreten Fragen zu Indizes werden präzise und quellentreu wiedergegeben. Die Formulierung ist kompakt und sprachlich einwandfrei.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S13_T10",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema und deckt alle Anliegen ab. Sie ist prägnant, quellentreu und sprachlich korrekt.",
+    "input_tokens": 454,
+    "output_tokens": 82,
+    "cached": false
+  },
+  {
+    "cluster_id": "S14_T11",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft Laufzeitkomplexität und deckt alle Nachfragen ab. Sie bleibt dabei knapp und quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S14_T11",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die drei studentischen Fragen zu Laufzeiten und Quicksort werden lückenlos abgedeckt. Die Zusammenfassung ist prägnant und vollständig textbasiert.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S14_T11",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema genau, deckt alle Anliegen ab, ist prägnant und quellentreu formuliert.",
+    "input_tokens": 453,
+    "output_tokens": 88,
+    "cached": false
+  },
+  {
+    "cluster_id": "S22_T06",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle genannten Aspekte zu Backprop und Initialisierung sind enthalten. Die Formulierung ist knapp und ohne Erfindungen.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S22_T06",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Sämtliche Aspekte (Sigmoid, Initialisierung, Backward Pass, Gradientenrichtung) sind treffend und ohne Füllwörter erfasst. Fachlich und sprachlich ist die Darstellung fehlerfrei.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S22_T06",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema genau, deckt alle Anliegen ab, ist prägnant und quellentreu formuliert.",
+    "input_tokens": 485,
+    "output_tokens": 80,
+    "cached": false
+  },
+  {
+    "cluster_id": "S23_T17",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 4,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die positive Rückmeldung zu Aufbau, Erklärungen und Beispielen wird gut gebündelt. 'Bei Bedarf' ist eine leichte Auslegung, aber keine klare Erfindung.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S23_T17",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 4,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Das positive Feedback zu Struktur und Beispielen wird gut wiedergegeben. Der Zusatz 'bei Bedarf' stand so nicht explizit im Text (nur 'zweimal erklärt'), bleibt aber eine vertretbare Generalisierung.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S23_T17",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema Lob und Beispiele genau. Alle wesentlichen Anliegen sind erfasst und die Sprache ist korrekt.",
+    "input_tokens": 533,
+    "output_tokens": 79,
+    "cached": false
+  },
+  {
+    "cluster_id": "S24_T19",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung deckt Schwierigkeit, Praxisbezug, Übungsstunden und Klausurbezug ab. Alle Aussagen sind in den Nachrichten angelegt.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S24_T19",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Schwierigkeit, Praxisbezug, Übungsumfang und Klausurnähe werden vollständig und präzise abgebildet. Sehr knappe und quellentreue Formulierung.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S24_T19",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema genau, deckt alle Anliegen ab, ist prägnant und quellentreu. Die Sprache ist korrekt.",
+    "input_tokens": 482,
+    "output_tokens": 91,
+    "cached": false
+  },
+  {
+    "cluster_id": "S26_T18",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Kürzere Blöcke und kurze Zusammenfassungen werden präzise wiedergegeben. Es sind keine Erfindungen erkennbar.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S26_T18",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Beide Kernanliegen bezüglich Blocklänge und Zwischenzusammenfassungen sind exakt getroffen. Die Darstellung ist kurz, prägnant und fehlerfrei.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S26_T18",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema, deckt alle Anliegen ab, ist prägnant und quellentreu formuliert.",
+    "input_tokens": 438,
+    "output_tokens": 87,
+    "cached": false
+  },
+  {
+    "cluster_id": "S28_T15",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Bildprobleme sowie Ton- und Synchronisationsprobleme sind vollständig erfasst. Die Zusammenfassung bleibt quellentreu und knapp.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S28_T15",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Sowohl die Bild- als auch die Audio-/Synchronitätsprobleme werden detailliert und wahrheitsgetreu aufgeführt. Die Formulierung ist sprachlich sauber und auf den Punkt.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S28_T15",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema Akustik & Technik genau und deckt alle wesentlichen Anliegen ab. Sie ist prägnant und quellentreu formuliert.",
+    "input_tokens": 470,
+    "output_tokens": 96,
+    "cached": false
+  },
+  {
+    "cluster_id": "S30_T15",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Leise Tonwiedergabe und instabiler Stream werden korrekt gebündelt. Alle Angaben stehen so in den Nachrichten.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S30_T15",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Aufteilung nach Ton und Stream erfasst alle gemeldeten technischen Probleme lückenlos. Die Zusammenfassung ist äußerst kompakt und quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S30_T15",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema Akustik & Technik genau und deckt alle Anliegen ab. Sie ist prägnant und quellentreu formuliert.",
+    "input_tokens": 429,
+    "output_tokens": 94,
+    "cached": false
+  },
+  {
+    "cluster_id": "S32_T16",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Skriptwunsch und mehr Beispiele auf Folien sind vollständig und knapp erfasst. Es werden keine Inhalte erfunden.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S32_T16",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die beiden Kernwünsche nach einem Skript und mehr Beispielen auf den Folien werden direkt und treffend benannt. Keinerlei Ausschmückungen oder Fehler vorhanden.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S32_T16",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema genau, deckt alle Anliegen ab und ist prägnant formuliert. Sie ist quellentreu und sprachlich korrekt.",
+    "input_tokens": 457,
+    "output_tokens": 94,
+    "cached": false
+  },
+  {
+    "cluster_id": "S32_T18",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Beide Nachrichten-Anliegen sind knapp und quellentreu wiedergegeben. Keine Erfindungen.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S32_T18",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Beide Anliegen werden präzise und quellentreu wiedergegeben. Die Zusammenfassung ist sehr knapp und sprachlich einwandfrei.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S32_T18",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema, deckt alle Anliegen ab, ist prägnant und quellentreu formuliert.",
+    "input_tokens": 422,
+    "output_tokens": 87,
+    "cached": false
+  },
+  {
+    "cluster_id": "S33_T01",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle Fragen zu Diagonalisierbarkeit und Vielfachheit sind knapp und quellentreu erfasst. Keine Erfindungen.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S33_T01",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die beiden Kernfragen zu Diagonalisierbarkeit und Vielfachheiten werden vollständig und prägnant erfasst. Es gibt keinerlei Halluzinationen.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S33_T01",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema genau, deckt alle Anliegen ab, ist prägnant und quellentreu formuliert.",
+    "input_tokens": 490,
+    "output_tokens": 80,
+    "cached": false
+  },
+  {
+    "cluster_id": "S33_T02",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle genannten PCA/SVD-Aspekte sind kompakt und quellentreu zusammengefasst. Keine Erfindungen.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S33_T02",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle Detailfragen zu PCA und SVD werden stichpunktartig und quellentreu gebündelt. Die Formulierung ist kompakt und bleibt unter dem Wortlimit.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S33_T02",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema und deckt alle Anliegen ab. Sie ist prägnant und quellentreu formuliert.",
+    "input_tokens": 496,
+    "output_tokens": 88,
+    "cached": false
+  },
+  {
+    "cluster_id": "S35_T09",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle Anliegen sind quellentreu abgedeckt. Die Zusammenfassung ist klar, liegt mit 31 Wörtern aber knapp über der Vorgabe.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S35_T09",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle wesentlichen Fragen zu den Normalformen werden inhaltlich exakt abgedeckt. Der Text ist zwar informationsdicht, reizt aber das Wortlimit von 30 Wörtern fast komplett aus.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S35_T09",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema genau und deckt alle Anliegen ab. Sie ist prägnant, quellentreu und sprachlich korrekt.",
+    "input_tokens": 565,
+    "output_tokens": 83,
+    "cached": false
+  },
+  {
+    "cluster_id": "S35_T15",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Das Kernanliegen (leiser und abbrechender Ton) ist knapp und quellentreu erfasst. Keine Erfindungen.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S35_T15",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Tonprobleme im Stream werden extrem prägnant und originalgetreu zusammengefasst. Keine überflüssigen Füllwörter oder Erfindungen.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S35_T15",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema Akustik & Technik genau und deckt alle wesentlichen Anliegen ab. Sie ist prägnant und quellentreu formuliert.",
+    "input_tokens": 423,
+    "output_tokens": 96,
+    "cached": false
+  },
+  {
+    "cluster_id": "S36_T07",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Wesentliche Transformer-Themen und Prüfungsrelevanz sind knapp und quellentreu enthalten. Keine Erfindungen.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S36_T07",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Sowohl die inhaltlichen Transformer-Fragen als auch die Prüfungsrelevanz von CNN und Transformer sind abgedeckt. Die Zusammenfassung ist knapp und sprachlich korrekt.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S36_T07",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 4,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema gut und deckt die meisten Anliegen ab. Sie ist prägnant und quellentreu formuliert.",
+    "input_tokens": 509,
+    "output_tokens": 82,
+    "cached": false
+  },
+  {
+    "cluster_id": "S36_T13",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle organisatorischen Fragen sind kompakt und quellentreu wiedergegeben. Keine Erfindungen.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S36_T13",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle organisatorischen Aspekte zu Klausur und Vorlesungsanmeldung werden vollständig erfasst. Die Aufzählung ist prägnant und strikt quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S36_T13",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema, deckt alle Anliegen ab, ist prägnant und quellentreu. Die Sprache ist korrekt.",
+    "input_tokens": 471,
+    "output_tokens": 90,
+    "cached": false
+  },
+  {
+    "cluster_id": "S40_T02",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle PCA-Aspekte inklusive Train/Test-Komponenten sind knapp und quellentreu erfasst. Keine Erfindungen.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S40_T02",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die theoretischen Fragen sowie der Trainings-/Testdaten-Transfer werden exakt und bündig dargestellt. Sprachlich und inhaltlich vollständig getreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S40_T02",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema SVD & PCA genau und deckt alle wesentlichen Anliegen ab. Sie ist prägnant und quellentreu formuliert.",
+    "input_tokens": 493,
+    "output_tokens": 87,
+    "cached": false
+  },
+  {
+    "cluster_id": "S42_T01",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle Fragen zu Eigenvektor-Normalisierung und doppelten Eigenwerten sind quellentreu erfasst. Keine Erfindungen.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S42_T01",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Fragen zur Normalisierung und zu mehrfachen Eigenwerten werden treffend und ohne Ausschmückung zusammengefasst. Es liegen keine Erfindungen vor.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S42_T01",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema genau und deckt alle Anliegen ab. Sie ist prägnant und quellentreu formuliert.",
+    "input_tokens": 491,
+    "output_tokens": 81,
+    "cached": false
+  },
+  {
+    "cluster_id": "S46_T16",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle Materialwünsche sind knapp und quellentreu zusammengefasst. Keine Erfindungen.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S46_T16",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Sämtliche studentischen Wünsche bezüglich Folien und Zusatzmaterialien sind kompakt integriert. Die Formulierung ist prägnant und sprachlich einwandfrei.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S46_T16",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema genau, deckt alle Anliegen ab, ist prägnant und quellentreu formuliert.",
+    "input_tokens": 488,
+    "output_tokens": 80,
+    "cached": false
+  },
+  {
+    "cluster_id": "S49_T13",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Deckt alle organisatorischen Anliegen knapp und quellentreu ab; keine Erfindungen.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S49_T13",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle organisatorischen Fragen werden vollständig und quellentreu erfasst. Die Formulierung ist prägnant und sprachlich einwandfrei.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S49_T13",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 4
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema und deckt alle Anliegen ab. Sie ist prägnant, aber leicht fragmentiert. Keine Erfindungen, Sprache ist größtenteils korrekt.",
+    "input_tokens": 483,
+    "output_tokens": 92,
+    "cached": false
+  },
+  {
+    "cluster_id": "S53_T14",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Erfasst Tempo-Kritik und positive Rückmeldung vollständig; bleibt quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S53_T14",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Sowohl die Kritik am Tempo als auch die Gegenstimme werden präzise abgedeckt. Die Zusammenfassung ist sprachlich sauber und frei von Halluzinationen.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S53_T14",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema Vorlesungstempo genau und deckt alle Anliegen ab. Sie ist prägnant und quellentreu formuliert.",
+    "input_tokens": 460,
+    "output_tokens": 94,
+    "cached": false
+  },
+  {
+    "cluster_id": "S54_T14",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 4,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Erfasst die zentralen Tempo-Probleme; der allgemeine Anstieg über die letzten Vorlesungen fehlt.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S54_T14",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 4,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Kritik am Tempo gegen Ende, nach der Pause und bei Beispielen ist gut zusammengefasst. Der Aspekt des anziehenden Tempos über mehrere Vorlesungen hinweg fehlt leicht.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S54_T14",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 4,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema und erfasst die meisten Anliegen. Sie ist prägnant und quellentreu formuliert.",
+    "input_tokens": 469,
+    "output_tokens": 80,
+    "cached": false
+  },
+  {
+    "cluster_id": "S55_T08",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Deckt alle SQL-Fragen knapp und vollständig ab; bleibt quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S55_T08",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle konkreten inhaltlichen Fragen zu SQL wurden vollständig und äußerst kompakt erfasst. Es treten keinerlei Erfindungen oder sprachliche Mängel auf.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S55_T08",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema SQL Joins & Abfragen gut und deckt alle Anliegen ab. Sie ist prägnant und quellentreu formuliert.",
+    "input_tokens": 498,
+    "output_tokens": 87,
+    "cached": false
+  },
+  {
+    "cluster_id": "S62_T18",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Erfasst Struktur-, Pausen- und Übungszeit-Anliegen vollständig; bleibt quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S62_T18",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Erfasst alle Anliegen inklusive des positiven Feedbacks präzise und quellentreu. Mit 28 Wörtern bleibt sie knapp im Rahmen, wirkt aber leicht dicht gedrängt.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S62_T18",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema und deckt alle Anliegen ab. Sie ist prägnant und quellentreu, jedoch leicht über 30 Wörter.",
+    "input_tokens": 533,
+    "output_tokens": 85,
+    "cached": false
+  },
+  {
+    "cluster_id": "S63_T19",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Deckt Übungs- und Praxiswünsche vollständig ab; bleibt quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S63_T19",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Wünsche nach mehr Praxis, Berufsbezug und Klausurrelevanz werden prägnant auf den Punkt gebracht. Vollständig quellentreu und sprachlich sehr gut formuliert.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S63_T19",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema genau und deckt alle Anliegen ab. Sie ist prägnant und quellentreu formuliert.",
+    "input_tokens": 515,
+    "output_tokens": 81,
+    "cached": false
+  },
+  {
+    "cluster_id": "S70_T14",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 4,
+      "abdeckung": 3,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Erfasst Fragenzeit und Wiederholung, lässt aber die Tempo-Rückmeldung am Ende weg.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S70_T14",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 3,
+      "abdeckung": 4,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung erfasst die Fragenzeit und Wiederholung akkurat, ignoriert aber die Bemerkung zum Tempo ('am ende wirds immer schneller'). Dadurch weicht der Schwerpunkt vom Gold-Thema Vorlesungstempo ab, bildet die Nachrichten aber weitgehend ab.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S70_T14",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 4,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema Vorlesungstempo gut und ist prägnant. Ein Anliegen zur Geschwindigkeit am Ende fehlt.",
+    "input_tokens": 507,
+    "output_tokens": 69,
+    "cached": false
+  },
+  {
+    "cluster_id": "S71_T07",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 3,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Deckt alle Architektur- und Klausurfragen ab; mit knapp 39 Wörtern jedoch über der 30-Wort-Grenze.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S71_T07",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle detaillierten Fach- und Klausurfragen sind exzellent und quellentreu wiedergegeben. Mit 35 Wörtern überschreitet sie jedoch leicht das Längenlimit von maximal 30 Wörtern.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S71_T07",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema und deckt alle Anliegen ab. Sie ist prägnant und quellentreu, jedoch leicht über 30 Wörter.",
+    "input_tokens": 542,
+    "output_tokens": 85,
+    "cached": false
+  },
+  {
+    "cluster_id": "S73_T12",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Deckt alle Graphenfragen knapp und vollständig ab; bleibt quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S73_T12",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die zahlreichen Fragen zu Dijkstra, BFS und DFS werden vollständig und kompakt zusammengefasst. Keine Erfindungen und sehr gutes Deutsch.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S73_T12",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 4,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 4
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema Graphen & Dijkstra gut, deckt alle Anliegen ab und ist prägnant. Die Sprache ist größtenteils korrekt.",
+    "input_tokens": 581,
+    "output_tokens": 88,
+    "cached": false
+  },
+  {
+    "cluster_id": "S77_T18",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Deckt Struktur- und Pausenwünsche vollständig ab; minimal über 30 Wörtern.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S77_T18",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Sowohl Strukturwünsche und Lob als auch die Anmerkungen zu den Pausen werden vollständig abgedeckt. Die Zusammenfassung ist klar strukturiert und absolut quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S77_T18",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema, deckt alle Anliegen ab, ist prägnant und quellentreu formuliert.",
+    "input_tokens": 525,
+    "output_tokens": 79,
+    "cached": false
+  },
+  {
+    "cluster_id": "S82_T04",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 4,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Thema klar getroffen; wesentliche Fragen zu Overfitting und Regularisierung sind enthalten. Knapp und quellentreu, nur die allgemeine Technikübersicht fehlt etwas.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S82_T04",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung bildet alle relevanten Fragen präzise und quellentreu ab. Mit 28 Wörtern wird auch das Längenlimit knapp eingehalten.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S82_T04",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 4,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema gut und deckt die meisten Anliegen ab. Sie ist prägnant und quellentreu, jedoch fehlt die Erwähnung der Regularisierungstechniken.",
+    "input_tokens": 521,
+    "output_tokens": 100,
+    "cached": false
+  },
+  {
+    "cluster_id": "S83_T01",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle Nachfragen werden knapp und korrekt gebündelt. Keine wesentlichen Auslassungen oder Erfindungen.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S83_T01",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Sehr kompakte und vollständige Erfassung aller Fragen zur linearen Algebra. Sprachlich einwandfrei und ohne Füllwörter formuliert.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S83_T01",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema gut und deckt alle Anliegen ab. Sie ist prägnant, quellentreu und sprachlich korrekt.",
+    "input_tokens": 535,
+    "output_tokens": 83,
+    "cached": false
+  },
+  {
+    "cluster_id": "S84_T16",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Thema und alle Anliegen sind vollständig und knapp erfasst. Quellentreu und sprachlich sauber.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S84_T16",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Das Feedback zu Folienlayout und Skriptwunsch wird treffend und knapp zusammengefasst. Der Text bleibt vollständig quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S84_T16",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema und deckt alle Anliegen ab. Sie ist prägnant, quellentreu und sprachlich korrekt.",
+    "input_tokens": 482,
+    "output_tokens": 90,
+    "cached": false
+  },
+  {
+    "cluster_id": "S87_T08",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle wesentlichen SQL-Fragen sind abgedeckt; die Darstellung ist klar strukturiert. Sie ist allerdings etwas länger als 30 Wörter.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S87_T08",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 3,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle Kernanliegen zu Aggregaten, Joins und Ablauf sind präzise erfasst. Mit 34 Wörtern überschreitet die Zusammenfassung jedoch das Limit von maximal 30 Wörtern.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S87_T08",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema SQL Joins & Abfragen gut und deckt alle wesentlichen Anliegen ab. Sie ist prägnant, quellentreu und sprachlich korrekt.",
+    "input_tokens": 586,
+    "output_tokens": 91,
+    "cached": false
+  },
+  {
+    "cluster_id": "S88_T10",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 4,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 3,
+      "sprache": 5
+    },
+    "halluzination": true,
+    "begruendung": "Wesentliche Indexfragen sind enthalten, aber 'Einzigartigkeit' des Clustered Index steht nicht in den Nachrichten. Die Frage nach dem nicht genutzten eigenen Index wird nur allgemein gestreift.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S88_T10",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Fragen zu Index-Arten, -Nutzung und Spaltenreihenfolge werden vollständig und sehr prägnant gebündelt. Alle Inhalte stammen belegbar aus den Nachrichten.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S88_T10",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 4
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema und deckt alle Anliegen ab. Sie ist prägnant, aber leicht über 30 Wörter. Die Sprache ist größtenteils korrekt.",
+    "input_tokens": 497,
+    "output_tokens": 98,
+    "cached": false
+  },
+  {
+    "cluster_id": "S91_T14",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Kernanliegen zu Tempo, Stoffmenge und Wiederholung sind klar erfasst. Knapp und quellentreu.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S91_T14",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Rückmeldungen zum Vorlesungstempo und dem Wunsch nach Wiederholungen werden vorbildlich kurz und treffend zusammengefasst. Keinerlei Erfindungen enthalten.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S91_T14",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema Vorlesungstempo genau und deckt alle Anliegen ab. Sie ist prägnant und quellentreu formuliert.",
+    "input_tokens": 472,
+    "output_tokens": 86,
+    "cached": false
+  },
+  {
+    "cluster_id": "S94_T18",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Positive und negative Rückmeldungen zu Struktur und Pausen sind vollständig gebündelt. Der Text liegt knapp über 30 Wörtern, bleibt aber klar.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S94_T18",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Das gemischte Feedback zu Pausen und Vorlesungsstruktur wird differenziert und wahrheitsgetreu wiedergegeben. Mit 30 Wörtern liegt die Zusammenfassung exakt an der Obergrenze.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S94_T18",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema und deckt alle Anliegen ab. Sie ist prägnant, quellentreu und sprachlich korrekt.",
+    "input_tokens": 518,
+    "output_tokens": 82,
+    "cached": false
+  },
+  {
+    "cluster_id": "S95_T03",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 4,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Thema und fast alle Fragen sind knapp erfasst. Die explizite Frage, ob Gradient Descent Konvexität voraussetzt, fehlt.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S95_T03",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle Fragen zu Gradient Descent und Konvexität werden quellentreu und kompakt abgedeckt. Die Wortbegrenzung wird sicher eingehalten.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S95_T03",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 4
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema und deckt alle Anliegen ab. Sie ist prägnant, aber leicht über 30 Wörter. Die Sprache ist korrekt, aber etwas unnatürlich.",
+    "input_tokens": 542,
+    "output_tokens": 92,
+    "cached": false
+  },
+  {
+    "cluster_id": "S97_T04",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 3,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Inhaltlich vollständig und quellentreu. Mit über 40 Wörtern deutlich länger als das 30-Wörter-Limit.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S97_T04",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 3,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Inhaltlich deckt der Text alle Anliegen zur Regularisierung und Komplexität vollständig ab. Mit 34 Wörtern ist die Zusammenfassung allerdings zu lang für das 30-Wörter-Limit.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S97_T04",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema gut und deckt alle Anliegen ab. Sie ist prägnant und quellentreu, jedoch leicht über der Wortgrenze.",
+    "input_tokens": 520,
+    "output_tokens": 87,
+    "cached": false
+  },
+  {
+    "cluster_id": "S98_T06",
+    "judge": "deepseek/deepseek-v4.1-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Alle Nachfragen zu Initialisierung, Backpropagation und Training sind knapp und quellentreu erfasst. Sprachlich sauber und ohne Erfindungen.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S98_T06",
+    "judge": "google/gemini-3.8-flash",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 5,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Hervorragende Zusammenfassung, die alle Facetten von Initialisierung über Backpropagation bis zu Epochen prägnant bündelt. Keine Erfindungen und sehr natürliche Sprache.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached": false,
+    "source": "manual-web-ui"
+  },
+  {
+    "cluster_id": "S98_T06",
+    "judge": "openai/gpt-4o",
+    "rubric_version": 2,
+    "scores": {
+      "thema_treue": 5,
+      "abdeckung": 5,
+      "praegnanz": 4,
+      "erfindungsfreiheit": 5,
+      "sprache": 5
+    },
+    "halluzination": false,
+    "begruendung": "Die Zusammenfassung trifft das Thema und deckt alle Anliegen ab. Sie ist prägnant, quellentreu und sprachlich korrekt.",
+    "input_tokens": 561,
+    "output_tokens": 82,
+    "cached": false
+  }
+]

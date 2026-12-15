@@ -1,0 +1,92 @@
+{
+  "text-embedding-3-small": {
+    "model": "openai/text-embedding-3-small",
+    "dim": 1536,
+    "geometry": {
+      "knn_agreement_k1": 0.8799,
+      "knn_agreement_k5": 0.697,
+      "separation": {
+        "mean_auc": 0.7918,
+        "std_auc": 0.091,
+        "mean_delta_median": 0.1269,
+        "n_sessions": 100
+      },
+      "silhouette": 0.1709,
+      "nd_hn": {
+        "nd_median": 0.6867385506629944,
+        "hn_median": 0.5446017980575562,
+        "nd_pairs": 195,
+        "hn_pairs": 31
+      },
+      "similarity_percentiles": [
+        0.10774324998259543,
+        0.16916955634951591,
+        0.25249486416578293,
+        0.31289587914943695,
+        0.38596657663583755,
+        0.5640953958034515,
+        0.7034187167882919
+      ]
+    }
+  },
+  "text-embedding-ada-002": {
+    "model": "openai/text-embedding-ada-002",
+    "dim": 1536,
+    "geometry": {
+      "knn_agreement_k1": 0.8572,
+      "knn_agreement_k5": 0.6901,
+      "separation": {
+        "mean_auc": 0.7819,
+        "std_auc": 0.0908,
+        "mean_delta_median": 0.0365,
+        "n_sessions": 100
+      },
+      "silhouette": 0.1594,
+      "nd_hn": {
+        "nd_median": 0.8908836841583252,
+        "hn_median": 0.8544761538505554,
+        "nd_pairs": 195,
+        "hn_pairs": 31
+      },
+      "similarity_percentiles": [
+        0.6951646023988723,
+        0.7369116008281708,
+        0.7672765254974365,
+        0.7859951555728912,
+        0.808407187461853,
+        0.8574801981449127,
+        0.8969430923461914
+      ]
+    }
+  },
+  "text-embedding-3-large": {
+    "model": "openai/text-embedding-3-large",
+    "dim": 3072,
+    "geometry": {
+      "knn_agreement_k1": 0.9104,
+      "knn_agreement_k5": 0.7549,
+      "separation": {
+        "mean_auc": 0.8409,
+        "std_auc": 0.0845,
+        "mean_delta_median": 0.1458,
+        "n_sessions": 100
+      },
+      "silhouette": 0.2063,
+      "nd_hn": {
+        "nd_median": 0.7091644406318665,
+        "hn_median": 0.5441631078720093,
+        "nd_pairs": 195,
+        "hn_pairs": 31
+      },
+      "similarity_percentiles": [
+        0.13159851372241974,
+        0.19699082002043725,
+        0.27044159173965454,
+        0.3261527717113495,
+        0.4020540416240692,
+        0.5819667428731916,
+        0.7170923858880996
+      ]
+    }
+  }
+}

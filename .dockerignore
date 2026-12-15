@@ -1,0 +1,54 @@
+# README.md is intentionally NOT ignored: pyproject.toml references it during
+# the build. It is copied only into the builder stage, never into the runtime image.
+
+# VCS / IDE
+.git
+.gitignore
+.gitattributes
+.idea
+.vscode
+.superpowers
+
+# Python / tooling caches
+.venv
+__pycache__
+*.py[cod]
+*.egg-info
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.python-version
+
+# Local secrets and configuration
+.env
+.env.*
+config/
+
+# Local databases
+feedback.db
+*.db
+*.db-wal
+*.db-shm
+
+# Tests, evaluation, documentation, notebooks
+tests/
+evaluation/
+docs/
+**/*.ipynb
+
+# Unused local model artifact
+src/sbert/
+
+# Coverage and build artifacts
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+dist/
+build/
+
+# Local helpers and miscellaneous files
+bin/
+LICENSE
+*.log
+.DS_Store

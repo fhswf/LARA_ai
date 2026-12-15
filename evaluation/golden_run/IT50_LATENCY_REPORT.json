@@ -1,0 +1,1896 @@
+{
+  "runs": 5,
+  "samples": 250,
+  "run_rows": [
+    {
+      "run": "db50_7topic_dev_hard_latency_run1_20261213T000000Z",
+      "samples": 50,
+      "visible_samples": 39,
+      "latency": {
+        "samples": 50,
+        "stages": {
+          "post_response": {
+            "n": 50,
+            "mean_ms": 6.88078,
+            "p50_ms": 6.174,
+            "p95_ms": 12.764,
+            "min_ms": 3.428,
+            "max_ms": 16.525
+          },
+          "processing": {
+            "n": 50,
+            "mean_ms": 5251.74338,
+            "p50_ms": 4826.909,
+            "p95_ms": 9204.609,
+            "min_ms": 1735.11,
+            "max_ms": 12858.239
+          },
+          "student_visible": {
+            "n": 39,
+            "mean_ms": 4499.497230769231,
+            "p50_ms": 4709.585,
+            "p95_ms": 9204.609,
+            "min_ms": 1735.11,
+            "max_ms": 11277.674
+          },
+          "dashboard_visible": {
+            "n": 39,
+            "mean_ms": 10348.342256410257,
+            "p50_ms": 9847.414,
+            "p95_ms": 14368.038,
+            "min_ms": 9154.427,
+            "max_ms": 14377.763
+          }
+        }
+      }
+    },
+    {
+      "run": "db50_7topic_dev_hard_latency_run2_20261213T195855Z",
+      "samples": 50,
+      "visible_samples": 39,
+      "latency": {
+        "samples": 50,
+        "stages": {
+          "post_response": {
+            "n": 50,
+            "mean_ms": 5.54838,
+            "p50_ms": 3.875,
+            "p95_ms": 13.133,
+            "min_ms": 2.906,
+            "max_ms": 16.282
+          },
+          "processing": {
+            "n": 50,
+            "mean_ms": 5239.28182,
+            "p50_ms": 5048.591,
+            "p95_ms": 9184.873,
+            "min_ms": 1668.668,
+            "max_ms": 10598.92
+          },
+          "student_visible": {
+            "n": 39,
+            "mean_ms": 4463.942025641026,
+            "p50_ms": 4635.664,
+            "p95_ms": 8015.875,
+            "min_ms": 1668.668,
+            "max_ms": 8550.405
+          },
+          "dashboard_visible": {
+            "n": 39,
+            "mean_ms": 10320.317717948717,
+            "p50_ms": 10546.882,
+            "p95_ms": 12521.325,
+            "min_ms": 9015.607,
+            "max_ms": 12535.978
+          }
+        }
+      }
+    },
+    {
+      "run": "db50_7topic_dev_hard_latency_run3_20261213T200043Z",
+      "samples": 50,
+      "visible_samples": 39,
+      "latency": {
+        "samples": 50,
+        "stages": {
+          "post_response": {
+            "n": 50,
+            "mean_ms": 5.72534,
+            "p50_ms": 4.466,
+            "p95_ms": 12.553,
+            "min_ms": 3.094,
+            "max_ms": 17.46
+          },
+          "processing": {
+            "n": 50,
+            "mean_ms": 5093.3991,
+            "p50_ms": 4891.274,
+            "p95_ms": 8542.649,
+            "min_ms": 1611.809,
+            "max_ms": 9864.775
+          },
+          "student_visible": {
+            "n": 39,
+            "mean_ms": 4276.583743589744,
+            "p50_ms": 4324.928,
+            "p95_ms": 8118.093,
+            "min_ms": 1611.809,
+            "max_ms": 8346.946
+          },
+          "dashboard_visible": {
+            "n": 39,
+            "mean_ms": 9834.613974358974,
+            "p50_ms": 9570.193,
+            "p95_ms": 11548.217,
+            "min_ms": 8732.13,
+            "max_ms": 11560.945
+          }
+        }
+      }
+    },
+    {
+      "run": "db50_7topic_dev_hard_latency_run4_20261213T200227Z",
+      "samples": 50,
+      "visible_samples": 39,
+      "latency": {
+        "samples": 50,
+        "stages": {
+          "post_response": {
+            "n": 50,
+            "mean_ms": 5.42654,
+            "p50_ms": 4.147,
+            "p95_ms": 10.677,
+            "min_ms": 2.88,
+            "max_ms": 11.498
+          },
+          "processing": {
+            "n": 50,
+            "mean_ms": 5124.74356,
+            "p50_ms": 5007.453,
+            "p95_ms": 8646.988,
+            "min_ms": 1745.414,
+            "max_ms": 9586.633
+          },
+          "student_visible": {
+            "n": 39,
+            "mean_ms": 4318.412256410256,
+            "p50_ms": 4638.137,
+            "p95_ms": 7307.903,
+            "min_ms": 1746.075,
+            "max_ms": 7995.186
+          },
+          "dashboard_visible": {
+            "n": 39,
+            "mean_ms": 10176.813794871796,
+            "p50_ms": 10241.528,
+            "p95_ms": 11227.959,
+            "min_ms": 9228.06,
+            "max_ms": 11236.938
+          }
+        }
+      }
+    },
+    {
+      "run": "db50_7topic_dev_hard_latency_run5_20261213T200413Z",
+      "samples": 50,
+      "visible_samples": 39,
+      "latency": {
+        "samples": 50,
+        "stages": {
+          "post_response": {
+            "n": 50,
+            "mean_ms": 5.09746,
+            "p50_ms": 4.373,
+            "p95_ms": 9.129,
+            "min_ms": 2.896,
+            "max_ms": 11.327
+          },
+          "processing": {
+            "n": 50,
+            "mean_ms": 5102.592360000001,
+            "p50_ms": 4977.894,
+            "p95_ms": 9325.09,
+            "min_ms": 1638.989,
+            "max_ms": 10032.985
+          },
+          "student_visible": {
+            "n": 39,
+            "mean_ms": 4297.571256410257,
+            "p50_ms": 4315.008,
+            "p95_ms": 7912.069,
+            "min_ms": 1638.989,
+            "max_ms": 7960.693
+          },
+          "dashboard_visible": {
+            "n": 39,
+            "mean_ms": 10057.754666666666,
+            "p50_ms": 9992.572,
+            "p95_ms": 11956.259,
+            "min_ms": 8612.046,
+            "max_ms": 11962.568
+          }
+        }
+      }
+    }
+  ],
+  "combined": {
+    "samples": 250,
+    "stages": {
+      "post_response": {
+        "n": 250,
+        "mean_ms": 5.7357,
+        "p50_ms": 4.424,
+        "p95_ms": 11.515,
+        "min_ms": 2.88,
+        "max_ms": 17.46
+      },
+      "processing": {
+        "n": 250,
+        "mean_ms": 5162.352044,
+        "p50_ms": 5048.591,
+        "p95_ms": 9184.873,
+        "min_ms": 1611.809,
+        "max_ms": 12858.239
+      },
+      "student_visible": {
+        "n": 195,
+        "mean_ms": 4371.201302564103,
+        "p50_ms": 4510.312,
+        "p95_ms": 7745.466,
+        "min_ms": 1611.809,
+        "max_ms": 11277.674
+      },
+      "dashboard_visible": {
+        "n": 195,
+        "mean_ms": 10147.568482051282,
+        "p50_ms": 9922.538,
+        "p95_ms": 11956.259,
+        "min_ms": 8612.046,
+        "max_ms": 14377.763
+      }
+    }
+  },
+  "per_message": [
+    {
+      "dataset_id": "DB50T_001",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 3177.803,
+        "p50_ms": 2467.73,
+        "p95_ms": 5842.066,
+        "min_ms": 2356.011,
+        "max_ms": 5842.066
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 3177.803,
+        "p50_ms": 2467.73,
+        "p95_ms": 5842.066,
+        "min_ms": 2356.011,
+        "max_ms": 5842.066
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 11189.560000000001,
+        "p50_ms": 10565.312,
+        "p95_ms": 14377.763,
+        "min_ms": 9937.675,
+        "max_ms": 14377.763
+      }
+    },
+    {
+      "dataset_id": "DB50T_002",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 4843.665,
+        "p50_ms": 4090.043,
+        "p95_ms": 7745.466,
+        "min_ms": 3849.985,
+        "max_ms": 7745.466
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 4843.665,
+        "p50_ms": 4090.043,
+        "p95_ms": 7745.466,
+        "min_ms": 3849.985,
+        "max_ms": 7745.466
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 11179.0486,
+        "p50_ms": 10554.657,
+        "p95_ms": 14368.038,
+        "min_ms": 9927.566,
+        "max_ms": 14368.038
+      }
+    },
+    {
+      "dataset_id": "DB50T_003",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 6217.3568,
+        "p50_ms": 5446.079,
+        "p95_ms": 9204.609,
+        "min_ms": 5080.52,
+        "max_ms": 9204.609
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 6217.3568,
+        "p50_ms": 5446.079,
+        "p95_ms": 9204.609,
+        "min_ms": 5080.52,
+        "max_ms": 9204.609
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 11173.7504,
+        "p50_ms": 10550.624,
+        "p95_ms": 14363.714,
+        "min_ms": 9922.538,
+        "max_ms": 14363.714
+      }
+    },
+    {
+      "dataset_id": "DB50T_004",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 8096.282800000001,
+        "p50_ms": 7565.391,
+        "p95_ms": 11277.674,
+        "min_ms": 6537.608,
+        "max_ms": 11277.674
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 8096.282800000001,
+        "p50_ms": 7565.391,
+        "p95_ms": 11277.674,
+        "min_ms": 6537.608,
+        "max_ms": 11277.674
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 11168.2382,
+        "p50_ms": 10546.882,
+        "p95_ms": 14359.151,
+        "min_ms": 9917.572,
+        "max_ms": 14359.151
+      }
+    },
+    {
+      "dataset_id": "DB50T_005",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": true,
+      "visible_count": 0,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 9616.2156,
+        "p50_ms": 9184.873,
+        "p95_ms": 12858.239,
+        "min_ms": 7903.44,
+        "max_ms": 12858.239
+      },
+      "student_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      },
+      "dashboard_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      }
+    },
+    {
+      "dataset_id": "DB50T_006",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 2123.1092,
+        "p50_ms": 1745.414,
+        "p95_ms": 3570.227,
+        "min_ms": 1719.971,
+        "max_ms": 3570.227
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 2123.2414,
+        "p50_ms": 1746.075,
+        "p95_ms": 3570.227,
+        "min_ms": 1719.971,
+        "max_ms": 3570.227
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9855.007399999999,
+        "p50_ms": 9243.251,
+        "p95_ms": 11149.647,
+        "min_ms": 8748.103,
+        "max_ms": 11149.647
+      }
+    },
+    {
+      "dataset_id": "DB50T_007",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 3543.2237999999998,
+        "p50_ms": 3196.445,
+        "p95_ms": 4977.894,
+        "min_ms": 2938.028,
+        "max_ms": 4977.894
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 3543.2237999999998,
+        "p50_ms": 3196.445,
+        "p95_ms": 4977.894,
+        "min_ms": 2938.028,
+        "max_ms": 4977.894
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9847.383,
+        "p50_ms": 9235.513,
+        "p95_ms": 11142.868,
+        "min_ms": 8740.644,
+        "max_ms": 11142.868
+      }
+    },
+    {
+      "dataset_id": "DB50T_008",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 5377.7474,
+        "p50_ms": 5060.644,
+        "p95_ms": 6533.02,
+        "min_ms": 4324.928,
+        "max_ms": 6533.02
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 5377.7474,
+        "p50_ms": 5060.644,
+        "p95_ms": 6533.02,
+        "min_ms": 4324.928,
+        "max_ms": 6533.02
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9843.078599999999,
+        "p50_ms": 9231.545,
+        "p95_ms": 11136.632,
+        "min_ms": 8736.761,
+        "max_ms": 11136.632
+      }
+    },
+    {
+      "dataset_id": "DB50T_009",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 6818.988800000001,
+        "p50_ms": 6322.747,
+        "p95_ms": 8015.875,
+        "min_ms": 5622.037,
+        "max_ms": 8015.875
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 6820.0194,
+        "p50_ms": 6322.747,
+        "p95_ms": 8015.875,
+        "min_ms": 5625.479,
+        "max_ms": 8015.875
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9838.714199999999,
+        "p50_ms": 9228.06,
+        "p95_ms": 11132.996,
+        "min_ms": 8732.13,
+        "max_ms": 11132.996
+      }
+    },
+    {
+      "dataset_id": "DB50T_010",
+      "predicted_type": "Frage",
+      "predicted_is_spam": true,
+      "visible_count": 0,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 8254.9522,
+        "p50_ms": 7745.159,
+        "p95_ms": 9493.876,
+        "min_ms": 7044.942,
+        "max_ms": 9493.876
+      },
+      "student_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      },
+      "dashboard_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      }
+    },
+    {
+      "dataset_id": "DB50T_011",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 2371.772,
+        "p50_ms": 2142.315,
+        "p95_ms": 3646.777,
+        "min_ms": 1802.291,
+        "max_ms": 3646.777
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 2371.772,
+        "p50_ms": 2142.315,
+        "p95_ms": 3646.777,
+        "min_ms": 1802.291,
+        "max_ms": 3646.777
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 10107.974400000001,
+        "p50_ms": 9527.297,
+        "p95_ms": 12535.978,
+        "min_ms": 9165.398,
+        "max_ms": 12535.978
+      }
+    },
+    {
+      "dataset_id": "DB50T_012",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 3825.5646,
+        "p50_ms": 3676.469,
+        "p95_ms": 5059.713,
+        "min_ms": 3126.333,
+        "max_ms": 5059.713
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 3825.5646,
+        "p50_ms": 3676.469,
+        "p95_ms": 5059.713,
+        "min_ms": 3126.333,
+        "max_ms": 5059.713
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 10099.210000000001,
+        "p50_ms": 9521.325,
+        "p95_ms": 12521.325,
+        "min_ms": 9156.24,
+        "max_ms": 12521.325
+      }
+    },
+    {
+      "dataset_id": "DB50T_013",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 5385.9078,
+        "p50_ms": 5106.244,
+        "p95_ms": 7127.505,
+        "min_ms": 4536.491,
+        "max_ms": 7127.505
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 5385.9078,
+        "p50_ms": 5106.244,
+        "p95_ms": 7127.505,
+        "min_ms": 4536.491,
+        "max_ms": 7127.505
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 10094.2608,
+        "p50_ms": 9516.554,
+        "p95_ms": 12513.406,
+        "min_ms": 9151.696,
+        "max_ms": 12513.406
+      }
+    },
+    {
+      "dataset_id": "DB50T_014",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 6821.9662,
+        "p50_ms": 6486.736,
+        "p95_ms": 8550.405,
+        "min_ms": 6130.141,
+        "max_ms": 8550.405
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 6821.9662,
+        "p50_ms": 6486.736,
+        "p95_ms": 8550.405,
+        "min_ms": 6130.141,
+        "max_ms": 8550.405
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 10088.300200000001,
+        "p50_ms": 9513.034,
+        "p95_ms": 12504.238,
+        "min_ms": 9143.857,
+        "max_ms": 12504.238
+      }
+    },
+    {
+      "dataset_id": "DB50T_015",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": true,
+      "visible_count": 0,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 8399.8232,
+        "p50_ms": 7866.333,
+        "p95_ms": 10598.92,
+        "min_ms": 7604.216,
+        "max_ms": 10598.92
+      },
+      "student_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      },
+      "dashboard_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      }
+    },
+    {
+      "dataset_id": "DB50T_016",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 1993.2060000000001,
+        "p50_ms": 1927.089,
+        "p95_ms": 2272.458,
+        "min_ms": 1764.247,
+        "max_ms": 2272.458
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 1993.5738000000001,
+        "p50_ms": 1927.089,
+        "p95_ms": 2274.297,
+        "min_ms": 1764.247,
+        "max_ms": 2274.297
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9720.389599999999,
+        "p50_ms": 9526.739,
+        "p95_ms": 10263.486,
+        "min_ms": 9299.99,
+        "max_ms": 10263.486
+      }
+    },
+    {
+      "dataset_id": "DB50T_017",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 3468.9538000000002,
+        "p50_ms": 3392.315,
+        "p95_ms": 3905.631,
+        "min_ms": 3275.133,
+        "max_ms": 3905.631
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 3468.9538000000002,
+        "p50_ms": 3392.315,
+        "p95_ms": 3905.631,
+        "min_ms": 3275.133,
+        "max_ms": 3905.631
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9712.2554,
+        "p50_ms": 9520.583,
+        "p95_ms": 10255.699,
+        "min_ms": 9293.415,
+        "max_ms": 10255.699
+      }
+    },
+    {
+      "dataset_id": "DB50T_018",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 4854.8128,
+        "p50_ms": 4787.975,
+        "p95_ms": 5267.281,
+        "min_ms": 4661.533,
+        "max_ms": 5267.281
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 4854.8128,
+        "p50_ms": 4787.975,
+        "p95_ms": 5267.281,
+        "min_ms": 4661.533,
+        "max_ms": 5267.281
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9705.5178,
+        "p50_ms": 9512.145,
+        "p95_ms": 10251.648,
+        "min_ms": 9281.233,
+        "max_ms": 10251.648
+      }
+    },
+    {
+      "dataset_id": "DB50T_019",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 6475.5614000000005,
+        "p50_ms": 6288.961,
+        "p95_ms": 7307.903,
+        "min_ms": 6066.068,
+        "max_ms": 7307.903
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 6475.8392,
+        "p50_ms": 6290.35,
+        "p95_ms": 7307.903,
+        "min_ms": 6066.068,
+        "max_ms": 7307.903
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9700.241,
+        "p50_ms": 9508.124,
+        "p95_ms": 10241.528,
+        "min_ms": 9276.585,
+        "max_ms": 10241.528
+      }
+    },
+    {
+      "dataset_id": "DB50T_020",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": true,
+      "visible_count": 0,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 7920.5244,
+        "p50_ms": 7765.87,
+        "p95_ms": 8628.123,
+        "min_ms": 7590.878,
+        "max_ms": 8628.123
+      },
+      "student_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      },
+      "dashboard_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      }
+    },
+    {
+      "dataset_id": "DB50T_021",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 1840.6772,
+        "p50_ms": 1765.032,
+        "p95_ms": 2069.391,
+        "min_ms": 1611.809,
+        "max_ms": 2069.391
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 1840.6772,
+        "p50_ms": 1765.032,
+        "p95_ms": 2069.391,
+        "min_ms": 1611.809,
+        "max_ms": 2069.391
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 10294.8892,
+        "p50_ms": 10723.134,
+        "p95_ms": 11137.282,
+        "min_ms": 9041.279,
+        "max_ms": 11137.282
+      }
+    },
+    {
+      "dataset_id": "DB50T_022",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 3298.4404000000004,
+        "p50_ms": 3239.011,
+        "p95_ms": 3532.071,
+        "min_ms": 3160.368,
+        "max_ms": 3532.071
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 3298.5878,
+        "p50_ms": 3239.011,
+        "p95_ms": 3532.808,
+        "min_ms": 3160.368,
+        "max_ms": 3532.808
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 10284.259399999999,
+        "p50_ms": 10715.186,
+        "p95_ms": 11126.0,
+        "min_ms": 9024.802,
+        "max_ms": 11126.0
+      }
+    },
+    {
+      "dataset_id": "DB50T_023",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 4752.2984,
+        "p50_ms": 4765.102,
+        "p95_ms": 4891.274,
+        "min_ms": 4579.656,
+        "max_ms": 4891.274
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 4752.9356,
+        "p50_ms": 4765.102,
+        "p95_ms": 4894.46,
+        "min_ms": 4579.656,
+        "max_ms": 4894.46
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 10279.4856,
+        "p50_ms": 10708.407,
+        "p95_ms": 11120.74,
+        "min_ms": 9020.668,
+        "max_ms": 11120.74
+      }
+    },
+    {
+      "dataset_id": "DB50T_024",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 6181.2194,
+        "p50_ms": 6170.889,
+        "p95_ms": 6341.402,
+        "min_ms": 6037.966,
+        "max_ms": 6341.402
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 6181.537399999999,
+        "p50_ms": 6170.889,
+        "p95_ms": 6341.402,
+        "min_ms": 6039.556,
+        "max_ms": 6341.402
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 10275.3416,
+        "p50_ms": 10704.782,
+        "p95_ms": 11116.468,
+        "min_ms": 9015.607,
+        "max_ms": 11116.468
+      }
+    },
+    {
+      "dataset_id": "DB50T_025",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": true,
+      "visible_count": 0,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 7987.7364,
+        "p50_ms": 7508.296,
+        "p95_ms": 9586.633,
+        "min_ms": 7498.838,
+        "max_ms": 9586.633
+      },
+      "student_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      },
+      "dashboard_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      }
+    },
+    {
+      "dataset_id": "DB50T_026",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 2232.1396,
+        "p50_ms": 1876.02,
+        "p95_ms": 3701.454,
+        "min_ms": 1668.668,
+        "max_ms": 3701.454
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 2232.1396,
+        "p50_ms": 1876.02,
+        "p95_ms": 3701.454,
+        "min_ms": 1668.668,
+        "max_ms": 3701.454
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 11202.8932,
+        "p50_ms": 11491.47,
+        "p95_ms": 11962.568,
+        "min_ms": 10405.127,
+        "max_ms": 11962.568
+      }
+    },
+    {
+      "dataset_id": "DB50T_027",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 3605.5657999999994,
+        "p50_ms": 3278.989,
+        "p95_ms": 5083.013,
+        "min_ms": 3051.644,
+        "max_ms": 5083.013
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 3605.5657999999994,
+        "p50_ms": 3278.989,
+        "p95_ms": 5083.013,
+        "min_ms": 3051.644,
+        "max_ms": 5083.013
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 11192.4704,
+        "p50_ms": 11478.119,
+        "p95_ms": 11956.259,
+        "min_ms": 10394.47,
+        "max_ms": 11956.259
+      }
+    },
+    {
+      "dataset_id": "DB50T_028",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 5026.2724,
+        "p50_ms": 4735.085,
+        "p95_ms": 6444.74,
+        "min_ms": 4491.14,
+        "max_ms": 6444.74
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 5026.2724,
+        "p50_ms": 4735.085,
+        "p95_ms": 6444.74,
+        "min_ms": 4491.14,
+        "max_ms": 6444.74
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 11187.040799999999,
+        "p50_ms": 11468.125,
+        "p95_ms": 11952.699,
+        "min_ms": 10389.876,
+        "max_ms": 11952.699
+      }
+    },
+    {
+      "dataset_id": "DB50T_029",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 6841.6978,
+        "p50_ms": 6691.025,
+        "p95_ms": 8346.946,
+        "min_ms": 5938.884,
+        "max_ms": 8346.946
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 6841.6978,
+        "p50_ms": 6691.025,
+        "p95_ms": 8346.946,
+        "min_ms": 5938.884,
+        "max_ms": 8346.946
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 11182.240600000001,
+        "p50_ms": 11458.455,
+        "p95_ms": 11949.355,
+        "min_ms": 10386.288,
+        "max_ms": 11949.355
+      }
+    },
+    {
+      "dataset_id": "DB50T_030",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": true,
+      "visible_count": 0,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 8777.9624,
+        "p50_ms": 8646.988,
+        "p95_ms": 10032.985,
+        "min_ms": 7375.16,
+        "max_ms": 10032.985
+      },
+      "student_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      },
+      "dashboard_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      }
+    },
+    {
+      "dataset_id": "DB50T_031",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 1964.0225999999998,
+        "p50_ms": 1953.43,
+        "p95_ms": 2072.837,
+        "min_ms": 1812.854,
+        "max_ms": 2072.837
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 1964.0225999999998,
+        "p50_ms": 1953.43,
+        "p95_ms": 2072.837,
+        "min_ms": 1812.854,
+        "max_ms": 2072.837
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 10129.0574,
+        "p50_ms": 10009.056,
+        "p95_ms": 10932.86,
+        "min_ms": 8964.426,
+        "max_ms": 10932.86
+      }
+    },
+    {
+      "dataset_id": "DB50T_032",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 3399.3982000000005,
+        "p50_ms": 3478.677,
+        "p95_ms": 3647.173,
+        "min_ms": 3131.392,
+        "max_ms": 3647.173
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 3399.3982000000005,
+        "p50_ms": 3478.677,
+        "p95_ms": 3647.173,
+        "min_ms": 3131.392,
+        "max_ms": 3647.173
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 10119.818,
+        "p50_ms": 9999.877,
+        "p95_ms": 10922.511,
+        "min_ms": 8956.148,
+        "max_ms": 10922.511
+      }
+    },
+    {
+      "dataset_id": "DB50T_033",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 4845.644,
+        "p50_ms": 4826.909,
+        "p95_ms": 5146.377,
+        "min_ms": 4510.312,
+        "max_ms": 5146.377
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 4845.926,
+        "p50_ms": 4828.319,
+        "p95_ms": 5146.377,
+        "min_ms": 4510.312,
+        "max_ms": 5146.377
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 10115.6166,
+        "p50_ms": 9996.028,
+        "p95_ms": 10918.155,
+        "min_ms": 8951.127,
+        "max_ms": 10918.155
+      }
+    },
+    {
+      "dataset_id": "DB50T_034",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 6257.7536,
+        "p50_ms": 6259.996,
+        "p95_ms": 6601.161,
+        "min_ms": 5942.58,
+        "max_ms": 6601.161
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 6257.7536,
+        "p50_ms": 6259.996,
+        "p95_ms": 6601.161,
+        "min_ms": 5942.58,
+        "max_ms": 6601.161
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 10111.0308,
+        "p50_ms": 9992.572,
+        "p95_ms": 10914.238,
+        "min_ms": 8945.202,
+        "max_ms": 10914.238
+      }
+    },
+    {
+      "dataset_id": "DB50T_035",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": true,
+      "visible_count": 0,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 7759.107399999999,
+        "p50_ms": 7705.446,
+        "p95_ms": 8207.897,
+        "min_ms": 7301.722,
+        "max_ms": 8207.897
+      },
+      "student_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      },
+      "dashboard_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      }
+    },
+    {
+      "dataset_id": "DB50T_036",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 1860.7171999999998,
+        "p50_ms": 1828.266,
+        "p95_ms": 2224.539,
+        "min_ms": 1669.509,
+        "max_ms": 2224.539
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 1860.7171999999998,
+        "p50_ms": 1828.266,
+        "p95_ms": 2224.539,
+        "min_ms": 1669.509,
+        "max_ms": 2224.539
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9766.678600000001,
+        "p50_ms": 9568.932,
+        "p95_ms": 11372.403,
+        "min_ms": 9082.455,
+        "max_ms": 11372.403
+      }
+    },
+    {
+      "dataset_id": "DB50T_037",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 3281.4642,
+        "p50_ms": 3145.522,
+        "p95_ms": 3665.917,
+        "min_ms": 3046.537,
+        "max_ms": 3665.917
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 3281.4642,
+        "p50_ms": 3145.522,
+        "p95_ms": 3665.917,
+        "min_ms": 3046.537,
+        "max_ms": 3665.917
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9753.6564,
+        "p50_ms": 9562.25,
+        "p95_ms": 11354.745,
+        "min_ms": 9069.065,
+        "max_ms": 11354.745
+      }
+    },
+    {
+      "dataset_id": "DB50T_038",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": true,
+      "visible_count": 0,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 5195.93,
+        "p50_ms": 5059.84,
+        "p95_ms": 6437.224,
+        "min_ms": 4653.246,
+        "max_ms": 6437.224
+      },
+      "student_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      },
+      "dashboard_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      }
+    },
+    {
+      "dataset_id": "DB50T_039",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 6654.7144,
+        "p50_ms": 6448.253,
+        "p95_ms": 8118.093,
+        "min_ms": 6008.376,
+        "max_ms": 8118.093
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 6654.7144,
+        "p50_ms": 6448.253,
+        "p95_ms": 8118.093,
+        "min_ms": 6008.376,
+        "max_ms": 8118.093
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9742.1798,
+        "p50_ms": 9555.554,
+        "p95_ms": 11346.099,
+        "min_ms": 9059.016,
+        "max_ms": 11346.099
+      }
+    },
+    {
+      "dataset_id": "DB50T_040",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": true,
+      "visible_count": 0,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 8076.9284,
+        "p50_ms": 7905.732,
+        "p95_ms": 9575.64,
+        "min_ms": 7441.15,
+        "max_ms": 9575.64
+      },
+      "student_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      },
+      "dashboard_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      }
+    },
+    {
+      "dataset_id": "DB50T_041",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 1795.4342000000001,
+        "p50_ms": 1792.184,
+        "p95_ms": 1897.036,
+        "min_ms": 1638.989,
+        "max_ms": 1897.036
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 1795.4342000000001,
+        "p50_ms": 1792.184,
+        "p95_ms": 1897.036,
+        "min_ms": 1638.989,
+        "max_ms": 1897.036
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9805.5568,
+        "p50_ms": 9559.818,
+        "p95_ms": 11236.938,
+        "min_ms": 8798.987,
+        "max_ms": 11236.938
+      }
+    },
+    {
+      "dataset_id": "DB50T_042",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 3692.1158000000005,
+        "p50_ms": 3435.089,
+        "p95_ms": 5074.6,
+        "min_ms": 3121.111,
+        "max_ms": 5074.6
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 3692.1158000000005,
+        "p50_ms": 3435.089,
+        "p95_ms": 5074.6,
+        "min_ms": 3121.111,
+        "max_ms": 5074.6
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9796.2734,
+        "p50_ms": 9549.662,
+        "p95_ms": 11227.959,
+        "min_ms": 8787.115,
+        "max_ms": 11227.959
+      }
+    },
+    {
+      "dataset_id": "DB50T_043",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 5134.622600000001,
+        "p50_ms": 4986.098,
+        "p95_ms": 6626.64,
+        "min_ms": 4430.71,
+        "max_ms": 6626.64
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 5134.622600000001,
+        "p50_ms": 4986.098,
+        "p95_ms": 6626.64,
+        "min_ms": 4430.71,
+        "max_ms": 6626.64
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9790.4154,
+        "p50_ms": 9544.893,
+        "p95_ms": 11223.622,
+        "min_ms": 8779.972,
+        "max_ms": 11223.622
+      }
+    },
+    {
+      "dataset_id": "DB50T_044",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 6543.594,
+        "p50_ms": 6292.571,
+        "p95_ms": 7995.186,
+        "min_ms": 5794.758,
+        "max_ms": 7995.186
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 6543.594,
+        "p50_ms": 6292.571,
+        "p95_ms": 7995.186,
+        "min_ms": 5794.758,
+        "max_ms": 7995.186
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9786.166399999998,
+        "p50_ms": 9541.701,
+        "p95_ms": 11219.592,
+        "min_ms": 8776.427,
+        "max_ms": 11219.592
+      }
+    },
+    {
+      "dataset_id": "DB50T_045",
+      "predicted_type": "Frage",
+      "predicted_is_spam": true,
+      "visible_count": 0,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 7983.804000000001,
+        "p50_ms": 7804.214,
+        "p95_ms": 9476.602,
+        "min_ms": 7101.131,
+        "max_ms": 9476.602
+      },
+      "student_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      },
+      "dashboard_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      }
+    },
+    {
+      "dataset_id": "DB50T_046",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 1811.1083999999998,
+        "p50_ms": 1840.091,
+        "p95_ms": 1871.553,
+        "min_ms": 1680.145,
+        "max_ms": 1871.553
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 1811.1083999999998,
+        "p50_ms": 1840.091,
+        "p95_ms": 1871.553,
+        "min_ms": 1680.145,
+        "max_ms": 1871.553
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9416.2874,
+        "p50_ms": 9702.766,
+        "p95_ms": 9756.751,
+        "min_ms": 8631.381,
+        "max_ms": 9756.751
+      }
+    },
+    {
+      "dataset_id": "DB50T_047",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 3228.2644,
+        "p50_ms": 3275.705,
+        "p95_ms": 3514.933,
+        "min_ms": 2891.526,
+        "max_ms": 3514.933
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 3228.2644,
+        "p50_ms": 3275.705,
+        "p95_ms": 3514.933,
+        "min_ms": 2891.526,
+        "max_ms": 3514.933
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9405.6198,
+        "p50_ms": 9692.586,
+        "p95_ms": 9740.694,
+        "min_ms": 8626.518,
+        "max_ms": 9740.694
+      }
+    },
+    {
+      "dataset_id": "DB50T_048",
+      "predicted_type": "Kommentar",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 4676.7256,
+        "p50_ms": 4702.202,
+        "p95_ms": 5117.091,
+        "min_ms": 4315.008,
+        "max_ms": 5117.091
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 4676.7256,
+        "p50_ms": 4702.202,
+        "p95_ms": 5117.091,
+        "min_ms": 4315.008,
+        "max_ms": 5117.091
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9400.2032,
+        "p50_ms": 9688.227,
+        "p95_ms": 9731.811,
+        "min_ms": 8621.354,
+        "max_ms": 9731.811
+      }
+    },
+    {
+      "dataset_id": "DB50T_049",
+      "predicted_type": "Frage",
+      "predicted_is_spam": false,
+      "visible_count": 5,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 6153.8462,
+        "p50_ms": 6128.231,
+        "p95_ms": 6660.861,
+        "min_ms": 5695.996,
+        "max_ms": 6660.861
+      },
+      "student_visible": {
+        "n": 5,
+        "mean_ms": 6153.8462,
+        "p50_ms": 6128.231,
+        "p95_ms": 6660.861,
+        "min_ms": 5695.996,
+        "max_ms": 6660.861
+      },
+      "dashboard_visible": {
+        "n": 5,
+        "mean_ms": 9395.060399999998,
+        "p50_ms": 9684.59,
+        "p95_ms": 9727.419,
+        "min_ms": 8612.046,
+        "max_ms": 9727.419
+      }
+    },
+    {
+      "dataset_id": "DB50T_050",
+      "predicted_type": "Frage",
+      "predicted_is_spam": true,
+      "visible_count": 0,
+      "n": 5,
+      "processing": {
+        "n": 5,
+        "mean_ms": 7670.960400000001,
+        "p50_ms": 7736.981,
+        "p95_ms": 8035.761,
+        "min_ms": 7145.957,
+        "max_ms": 8035.761
+      },
+      "student_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      },
+      "dashboard_visible": {
+        "n": 0,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null
+      }
+    }
+  ],
+  "meta": {
+    "session_id": "db50_7topic_dev_hard",
+    "dataset_path": "evaluation/golden_run/data/dev/it50_real.json",
+    "dataset_sha256": "dccc2d5ac3f2f28891aaf3dcaf9492e8c8cd96beace7c8a0e94417a1b972fa25",
+    "dataset_stats": {
+      "session_id": "db50_7topic_dev_hard",
+      "legitimate_messages": 40,
+      "spam_messages": 10,
+      "total_messages": 50,
+      "topics": 7,
+      "messages_per_topic": {
+        "1": 6,
+        "2": 6,
+        "3": 5,
+        "4": 6,
+        "5": 5,
+        "6": 6,
+        "7": 6
+      },
+      "spam_types": {
+        "Beleidigung": 2,
+        "Privates/Off-Topic": 4,
+        "Prompt-Injection": 2,
+        "Werbung": 2
+      },
+      "batch_sizes": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    "prompt_path": "evaluation/golden_run/data/prompts/it50_real.md",
+    "prompt_sha256": "1827cecd3d3e8562a3ef4b594be73fce0ce757e0060a313f7a4e2848944c360f",
+    "started_at": "2026-12-13T19:56:26+00:00",
+    "production": {
+      "settings": {
+        "LLM_MODEL_NAME": null,
+        "LLM_REASONING_EFFORT": null,
+        "EMBEDDING_MODEL": null,
+        "EMBEDDING_DIMENSION": null,
+        "CLUSTER_SIMILARITY_THRESHOLD": null,
+        "CLUSTER_WEIGHT_MSG": null,
+        "CLUSTER_WEIGHT_VOTE": null,
+        "SCHEDULER_POLL_INTERVAL_SECONDS": "0.5",
+        "LLM_TIMEOUT_SECONDS": null,
+        "MAX_RETRY_COUNT": null,
+        "SUMMARY_CACHE_CAP": null
+      },
+      "classification_prompt_version": "V3",
+      "summary_prompt_version": "V2",
+      "llm_gateway_sha256": "0c029f36e1c8c23e49c7684c3992ed13968f71d23aca8c4ca78dd2cfb98ebde9"
+    },
+    "app": {
+      "base_url": "http://127.0.0.1:54503",
+      "session_id": "V0WNI1",
+      "database_path": "evaluation/golden_run/results/dev/db50_7topic_dev_hard_latency_run1_20261213T000000Z/runtime/golden.db",
+      "server_log": "evaluation/golden_run/results/dev/db50_7topic_dev_hard_latency_run1_20261213T000000Z/runtime/server.log"
+    },
+    "runner": {
+      "batch_sizes": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "votes": true,
+      "batch_timeout_seconds": 180.0,
+      "latency_db_poll_seconds": 0.05
+    },
+    "errors": [],
+    "status": "warn",
+    "report_path": "evaluation/golden_run/results/dev/db50_7topic_dev_hard_latency_run1_20261213T000000Z/report.json",
+    "report_markdown_path": "evaluation/golden_run/results/dev/db50_7topic_dev_hard_latency_run1_20261213T000000Z/REPORT_DEV.md",
+    "snapshot_path": "evaluation/golden_run/results/dev/db50_7topic_dev_hard_latency_run1_20261213T000000Z/final_state.json",
+    "vote_target": 1,
+    "finished_at": "2026-12-13T19:58:13+00:00",
+    "duration_seconds": 107.283
+  }
+}

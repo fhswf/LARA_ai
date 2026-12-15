@@ -1,0 +1,72 @@
+{
+  "algorithm": "hac",
+  "folds": [
+    {
+      "fold": 0,
+      "n_train_sessions": 79,
+      "n_val_sessions": 21,
+      "tau_star_fold": 0.2525,
+      "val_ari_at_fold_tau": 0.670136,
+      "val_ari_at_global_tau": 0.663759
+    },
+    {
+      "fold": 1,
+      "n_train_sessions": 80,
+      "n_val_sessions": 20,
+      "tau_star_fold": 0.2425,
+      "val_ari_at_fold_tau": 0.735561,
+      "val_ari_at_global_tau": 0.759135
+    },
+    {
+      "fold": 2,
+      "n_train_sessions": 80,
+      "n_val_sessions": 20,
+      "tau_star_fold": 0.24,
+      "val_ari_at_fold_tau": 0.640977,
+      "val_ari_at_global_tau": 0.639191
+    },
+    {
+      "fold": 3,
+      "n_train_sessions": 80,
+      "n_val_sessions": 20,
+      "tau_star_fold": 0.245,
+      "val_ari_at_fold_tau": 0.657024,
+      "val_ari_at_global_tau": 0.657024
+    },
+    {
+      "fold": 4,
+      "n_train_sessions": 81,
+      "n_val_sessions": 19,
+      "tau_star_fold": 0.24,
+      "val_ari_at_fold_tau": 0.727837,
+      "val_ari_at_global_tau": 0.731928
+    }
+  ],
+  "n_test_sessions": 31,
+  "n_train_sessions": 69,
+  "seed": 42,
+  "tau_star_fold_distribution": [
+    0.24,
+    0.24,
+    0.2425,
+    0.245,
+    0.2525
+  ],
+  "tau_star_global": 0.245,
+  "tau_star_train": 0.245,
+  "test_at_global_tau": {
+    "mean_ari": 0.694992,
+    "mean_n_clusters": 5.129,
+    "n_sessions": 31,
+    "pooled_hn_merge_rate": 0.7272727272727273,
+    "pooled_nd_recall": 1.0
+  },
+  "test_at_train_tau": {
+    "mean_ari": 0.694992,
+    "mean_n_clusters": 5.129,
+    "n_sessions": 31,
+    "pooled_hn_merge_rate": 0.7272727272727273,
+    "pooled_nd_recall": 1.0
+  },
+  "train_frac": 0.7
+}

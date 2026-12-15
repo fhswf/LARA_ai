@@ -1,0 +1,672 @@
+[
+  {
+    "session_id": "bio50_7topic_dev",
+    "dataset": "evaluation/golden_run/data/dev/bio50_7topic_dev_org.json",
+    "threshold": 0.245,
+    "embedding_model": "openai/text-embedding-3-large",
+    "legitimate_messages": 40,
+    "true_topic_count": 7,
+    "greedy": {
+      "algorithm": "greedy",
+      "cluster_count": 7,
+      "ari": 0.8249682100381479,
+      "nmi": 0.9113117668232179,
+      "ami": 0.8750694341307882,
+      "pairwise": {
+        "tp": 83,
+        "fp": 18,
+        "fn": 12,
+        "precision": 0.8217821782178217,
+        "recall": 0.8736842105263158,
+        "f1": 0.8469387755102041
+      },
+      "purity": 0.925,
+      "singleton_count": 0,
+      "singleton_ids": [],
+      "split_topics": {
+        "4": [
+          1,
+          4
+        ],
+        "6": [
+          5,
+          6
+        ]
+      },
+      "mixed_clusters": [
+        1,
+        5
+      ],
+      "clusters": [
+        {
+          "cluster": 0,
+          "ids": [
+            "B50T_001",
+            "B50T_002",
+            "B50T_003",
+            "B50T_004",
+            "B50T_006",
+            "B50T_007"
+          ],
+          "size": 6,
+          "topics": [
+            1
+          ],
+          "topic_labels": [
+            "Zellatmung"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 1,
+          "ids": [
+            "B50T_008",
+            "B50T_009",
+            "B50T_011",
+            "B50T_012",
+            "B50T_013",
+            "B50T_014",
+            "B50T_026"
+          ],
+          "size": 7,
+          "topics": [
+            2,
+            4
+          ],
+          "topic_labels": [
+            "Genetik/Mendelsche Regeln",
+            "Proteinbiosynthese"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 2,
+          "ids": [
+            "B50T_016",
+            "B50T_017",
+            "B50T_018",
+            "B50T_019",
+            "B50T_021",
+            "B50T_022"
+          ],
+          "size": 6,
+          "topics": [
+            3
+          ],
+          "topic_labels": [
+            "Klausur"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 3,
+          "ids": [
+            "B50T_023",
+            "B50T_024",
+            "B50T_046",
+            "B50T_047",
+            "B50T_048"
+          ],
+          "size": 5,
+          "topics": [
+            7
+          ],
+          "topic_labels": [
+            "Ökologie"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 4,
+          "ids": [
+            "B50T_027",
+            "B50T_028",
+            "B50T_029",
+            "B50T_030"
+          ],
+          "size": 4,
+          "topics": [
+            4
+          ],
+          "topic_labels": [
+            "Proteinbiosynthese"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 5,
+          "ids": [
+            "B50T_031",
+            "B50T_032",
+            "B50T_033",
+            "B50T_034",
+            "B50T_036",
+            "B50T_037",
+            "B50T_038",
+            "B50T_039"
+          ],
+          "size": 8,
+          "topics": [
+            5,
+            6
+          ],
+          "topic_labels": [
+            "Vorlesungsskript",
+            "Laborpraktikum"
+          ],
+          "types": [
+            "Kommentar"
+          ]
+        },
+        {
+          "cluster": 6,
+          "ids": [
+            "B50T_041",
+            "B50T_042",
+            "B50T_043",
+            "B50T_044"
+          ],
+          "size": 4,
+          "topics": [
+            6
+          ],
+          "topic_labels": [
+            "Laborpraktikum"
+          ],
+          "types": [
+            "Kommentar"
+          ]
+        }
+      ]
+    },
+    "hac": {
+      "algorithm": "hac",
+      "cluster_count": 7,
+      "ari": 0.8445297504798465,
+      "nmi": 0.9357312361090121,
+      "ami": 0.9096066292224598,
+      "pairwise": {
+        "tp": 86,
+        "fp": 18,
+        "fn": 9,
+        "precision": 0.8269230769230769,
+        "recall": 0.9052631578947369,
+        "f1": 0.8643216080402011
+      },
+      "purity": 0.925,
+      "singleton_count": 0,
+      "singleton_ids": [],
+      "split_topics": {
+        "5": [
+          5,
+          6
+        ]
+      },
+      "mixed_clusters": [
+        6
+      ],
+      "clusters": [
+        {
+          "cluster": 0,
+          "ids": [
+            "B50T_001",
+            "B50T_002",
+            "B50T_003",
+            "B50T_004",
+            "B50T_006",
+            "B50T_007"
+          ],
+          "size": 6,
+          "topics": [
+            1
+          ],
+          "topic_labels": [
+            "Zellatmung"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 1,
+          "ids": [
+            "B50T_008",
+            "B50T_009",
+            "B50T_011",
+            "B50T_012",
+            "B50T_013",
+            "B50T_014"
+          ],
+          "size": 6,
+          "topics": [
+            2
+          ],
+          "topic_labels": [
+            "Genetik/Mendelsche Regeln"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 2,
+          "ids": [
+            "B50T_016",
+            "B50T_017",
+            "B50T_018",
+            "B50T_019",
+            "B50T_021",
+            "B50T_022"
+          ],
+          "size": 6,
+          "topics": [
+            3
+          ],
+          "topic_labels": [
+            "Klausur"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 3,
+          "ids": [
+            "B50T_023",
+            "B50T_024",
+            "B50T_046",
+            "B50T_047",
+            "B50T_048"
+          ],
+          "size": 5,
+          "topics": [
+            7
+          ],
+          "topic_labels": [
+            "Ökologie"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 4,
+          "ids": [
+            "B50T_026",
+            "B50T_027",
+            "B50T_028",
+            "B50T_029",
+            "B50T_030"
+          ],
+          "size": 5,
+          "topics": [
+            4
+          ],
+          "topic_labels": [
+            "Proteinbiosynthese"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 5,
+          "ids": [
+            "B50T_031",
+            "B50T_032",
+            "B50T_037"
+          ],
+          "size": 3,
+          "topics": [
+            5
+          ],
+          "topic_labels": [
+            "Vorlesungsskript"
+          ],
+          "types": [
+            "Kommentar"
+          ]
+        },
+        {
+          "cluster": 6,
+          "ids": [
+            "B50T_033",
+            "B50T_034",
+            "B50T_036",
+            "B50T_038",
+            "B50T_039",
+            "B50T_041",
+            "B50T_042",
+            "B50T_043",
+            "B50T_044"
+          ],
+          "size": 9,
+          "topics": [
+            5,
+            6
+          ],
+          "topic_labels": [
+            "Vorlesungsskript",
+            "Laborpraktikum"
+          ],
+          "types": [
+            "Kommentar"
+          ]
+        }
+      ]
+    },
+    "delta": {
+      "cluster_count": 0,
+      "ari": 0.019561540441698555,
+      "pairwise_f1": 0.01738283252999695,
+      "singleton_count": 0
+    },
+    "live_state": "evaluation/golden_run/results/dev/bio50_7topic_dev_20261026T075443Z/final_state.json",
+    "live_greedy_match": false
+  },
+  {
+    "session_id": "bio20_6topic_dev",
+    "dataset": "evaluation/golden_run/data/dev/bio20_6topic_dev_org.json",
+    "threshold": 0.245,
+    "embedding_model": "openai/text-embedding-3-large",
+    "legitimate_messages": 20,
+    "true_topic_count": 6,
+    "greedy": {
+      "algorithm": "greedy",
+      "cluster_count": 6,
+      "ari": 0.526578073089701,
+      "nmi": 0.7710370604479133,
+      "ami": 0.6191170101467846,
+      "pairwise": {
+        "tp": 18,
+        "fp": 16,
+        "fn": 8,
+        "precision": 0.5294117647058824,
+        "recall": 0.6923076923076923,
+        "f1": 0.5999999999999999
+      },
+      "purity": 0.75,
+      "singleton_count": 2,
+      "singleton_ids": [
+        "B20T_014",
+        "B20T_023"
+      ],
+      "split_topics": {
+        "3": [
+          1,
+          2
+        ],
+        "4": [
+          0,
+          3
+        ],
+        "6": [
+          4,
+          5
+        ]
+      },
+      "mixed_clusters": [
+        0,
+        1,
+        4
+      ],
+      "clusters": [
+        {
+          "cluster": 0,
+          "ids": [
+            "B20T_001",
+            "B20T_002",
+            "B20T_003",
+            "B20T_012",
+            "B20T_013"
+          ],
+          "size": 5,
+          "topics": [
+            1,
+            4
+          ],
+          "topic_labels": [
+            "Zellatmung",
+            "Proteinbiosynthese"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 1,
+          "ids": [
+            "B20T_004",
+            "B20T_005",
+            "B20T_007"
+          ],
+          "size": 3,
+          "topics": [
+            2,
+            3
+          ],
+          "topic_labels": [
+            "Genetik/Mendelsche Regeln",
+            "Klausur"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 2,
+          "ids": [
+            "B20T_008",
+            "B20T_009",
+            "B20T_010",
+            "B20T_011"
+          ],
+          "size": 4,
+          "topics": [
+            3
+          ],
+          "topic_labels": [
+            "Klausur"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 3,
+          "ids": [
+            "B20T_014"
+          ],
+          "size": 1,
+          "topics": [
+            4
+          ],
+          "topic_labels": [
+            "Proteinbiosynthese"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 4,
+          "ids": [
+            "B20T_016",
+            "B20T_017",
+            "B20T_018",
+            "B20T_019",
+            "B20T_021",
+            "B20T_022"
+          ],
+          "size": 6,
+          "topics": [
+            5,
+            6
+          ],
+          "topic_labels": [
+            "Vorlesungsskript",
+            "Laborpraktikum"
+          ],
+          "types": [
+            "Kommentar"
+          ]
+        },
+        {
+          "cluster": 5,
+          "ids": [
+            "B20T_023"
+          ],
+          "size": 1,
+          "topics": [
+            6
+          ],
+          "topic_labels": [
+            "Laborpraktikum"
+          ],
+          "types": [
+            "Kommentar"
+          ]
+        }
+      ]
+    },
+    "hac": {
+      "algorithm": "hac",
+      "cluster_count": 5,
+      "ari": 0.8781530568619068,
+      "nmi": 0.9495734587790959,
+      "ami": 0.9191232827559156,
+      "pairwise": {
+        "tp": 26,
+        "fp": 6,
+        "fn": 0,
+        "precision": 0.8125,
+        "recall": 1.0,
+        "f1": 0.896551724137931
+      },
+      "purity": 0.9,
+      "singleton_count": 0,
+      "singleton_ids": [],
+      "split_topics": {},
+      "mixed_clusters": [
+        1
+      ],
+      "clusters": [
+        {
+          "cluster": 0,
+          "ids": [
+            "B20T_001",
+            "B20T_002",
+            "B20T_003"
+          ],
+          "size": 3,
+          "topics": [
+            1
+          ],
+          "topic_labels": [
+            "Zellatmung"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 1,
+          "ids": [
+            "B20T_004",
+            "B20T_005",
+            "B20T_012",
+            "B20T_013",
+            "B20T_014"
+          ],
+          "size": 5,
+          "topics": [
+            2,
+            4
+          ],
+          "topic_labels": [
+            "Genetik/Mendelsche Regeln",
+            "Proteinbiosynthese"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 2,
+          "ids": [
+            "B20T_007",
+            "B20T_008",
+            "B20T_009",
+            "B20T_010",
+            "B20T_011"
+          ],
+          "size": 5,
+          "topics": [
+            3
+          ],
+          "topic_labels": [
+            "Klausur"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 3,
+          "ids": [
+            "B20T_016",
+            "B20T_017",
+            "B20T_018",
+            "B20T_019"
+          ],
+          "size": 4,
+          "topics": [
+            5
+          ],
+          "topic_labels": [
+            "Vorlesungsskript"
+          ],
+          "types": [
+            "Kommentar"
+          ]
+        },
+        {
+          "cluster": 4,
+          "ids": [
+            "B20T_021",
+            "B20T_022",
+            "B20T_023"
+          ],
+          "size": 3,
+          "topics": [
+            6
+          ],
+          "topic_labels": [
+            "Laborpraktikum"
+          ],
+          "types": [
+            "Kommentar"
+          ]
+        }
+      ]
+    },
+    "delta": {
+      "cluster_count": -1,
+      "ari": 0.35157498377220586,
+      "pairwise_f1": 0.2965517241379312,
+      "singleton_count": -2
+    },
+    "live_state": "evaluation/golden_run/results/dev/bio20_6topic_dev_20261025T210139Z/final_state.json",
+    "live_greedy_match": false
+  }
+]

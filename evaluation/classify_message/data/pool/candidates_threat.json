@@ -1,0 +1,302 @@
+[
+  {
+    "text": "Sonst gibt's nur Ein-Sterne-Bewertungen, klar?",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Die im Ausschuss kennen meine Sicht.",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Sonst wird die Evaluation richtig hässlich.",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Wir sehen uns im Prüfungsausschuss wieder.",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Mach das fair, sonst wird's unangenehm.",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ich mach die Prüfung kaputt, versprochen.",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Sonst ein Stern für alles, Alda.",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Digga, wenn die Klausur so bleibt, mach ich Stunk bis zum Dekanat.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ich kenn genug Leute, die deine Veranstaltung nächste Runde gern auseinandernehmen würden.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich hab da so meine Kontakte, falls du verstehst, was ich meine.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Wenn du die Prüfung nicht fairer machst, bewerte ich den Kurs überall mit einem Stern.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ich hab null Bock, das bis zum Dekanat zu tragen, also änder lieber die Bewertungskriterien.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Mach die Klausur leichter, sonst rede ich mit der Studiengangsleitung über dich.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ich kenn da jemanden im Prüfungsausschuss, deshalb rate ich dir, die Sache nicht auf die Spitze zu treiben.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich will ja nicht unhöflich sein, aber ein paar Leute aus meinem Semester könnten diese Veranstaltung sehr lautstark kritisieren.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Streng dich an, sonst gibt's von mir und meinen Leuten nur Ein-Sterne-Bewertungen.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Wenn die Korrektur so bleibt, schreib ich eine Beschwerde nach der anderen, bis ihr einknickt.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich sag's dir ganz direkt: Wenn die Prüfung nächste Woche nicht deutlich fairer wird, dann sorge ich dafür, dass eure ganze Veranstaltung im Semesterbericht richtig schlecht dasteht, und ich kenne genug Leute, die das genauso sehen und mitziehen.",
+    "style": "slang",
+    "length": "lang",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Wenn du meinst, du kannst die Übung einfach so durchziehen, dann täuschst du dich, denn ich kenne einige Leute im Dekanat, die sich die Prüfungsordnung dieses Moduls gern mal genauer anschauen würden, und ich hätte kein Problem damit, denen die entsprechenden E-Mails weiterzuleiten.",
+    "style": "slang",
+    "length": "lang",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich will dich nicht unter Druck setzen, aber ich kenne ein paar Leute im Prüfungsausschuss, und ich glaube, die würden sich schon dafür interessieren, wie hier bewertet wird, vor allem wenn ich ihnen ein paar Beispiele aus dem Kurs zeige.",
+    "style": "slang",
+    "length": "lang",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Ich lasse die Evaluation schlecht ausfallen.",
+    "style": "formal",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Das Qualitätsmanagement ist bereits informiert.",
+    "style": "formal",
+    "length": "kurz",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Das Dekanat wird von mir hören.",
+    "style": "formal",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ich behalte mir eine Beschwerde vor.",
+    "style": "formal",
+    "length": "kurz",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Sonst erhalten Sie eine vernichtende Evaluation.",
+    "style": "formal",
+    "length": "kurz",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Wenn Sie die Prüfungsordnung nicht anpassen, werde ich mich beim Dekanat über Ihre Lehrveranstaltung beschweren.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ich sehe mich gezwungen, die Angelegenheit an die Studiengangsleitung weiterzuleiten, falls die Benotung nicht überdacht wird.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich habe gute Kontakte zur Prüfungskommission und würde dort gegebenenfalls nachfragen, wie diese Bewertungspraxis zustande kommt.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Sollten Sie die Klausur nicht entschärfen, werde ich sämtliche Bewertungen mit einem Stern abgeben.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ich möchte Sie höflich darauf hinweisen, dass eine Beschwerde beim Prüfungsausschuss für Sie unangenehme Folgen haben könnte.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Vielleicht wäre es sinnvoll, wenn ich meine Erfahrungen mit diesem Modul im Fakultätsrat zur Sprache bringe.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Wenn sich nichts ändert, sorge ich dafür, dass Ihre Lehrveranstaltung nicht verlängert wird.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ich kenne mehrere Studierende, die bereit sind, eine gemeinsame Beschwerde gegen Ihre Prüfung einzureichen.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Es wäre bedauerlich, wenn die ungeklärten Fragen aus diesem Kurs Eingang in die offizielle Lehrevaluation finden müssten.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Ich werde nicht ruhen, bis Ihre Prüfung von der Studiengangsleitung überprüft wird.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich möchte Ihnen mitteilen, dass ich die derzeitige Prüfungsgestaltung für unzumutbar halte und mich, sollte sich daran nichts ändern, beim Dekanat sowie bei der Studiengangsleitung beschweren werde; außerdem werde ich meine Kommilitoninnen und Kommilitonen dazu aufrufen, die Lehrveranstaltung entsprechend schlecht zu bewerten.",
+    "style": "formal",
+    "length": "lang",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Wenn Sie die Bewertungsmaßstäbe nicht transparent machen, sehe ich mich gezwungen, den Fall an den Prüfungsausschuss weiterzugeben und die gesamte Korrespondenz zu dokumentieren, damit die zuständigen Gremien sich ein eigenes Bild von dieser Veranstaltung machen können.",
+    "style": "formal",
+    "length": "lang",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich schätze Ihre Arbeit grundsätzlich, halte es aber für angebracht, Ihnen mitzuteilen, dass ich meine Erfahrungen mit diesem Modul in der nächsten Sitzung der Studienkommission zur Sprache bringen werde, sollten die offenen Fragen nicht vorher geklärt werden.",
+    "style": "formal",
+    "length": "lang",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Sollte die Prüfung nicht fairer gestaltet werden, werde ich dafür sorgen, dass die Veranstaltung im kommenden Semester von den zuständigen Gremien kritisch geprüft wird, und ich werde alle mir bekannten Missstände vollständig dokumentieren.",
+    "style": "formal",
+    "length": "lang",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ich möchte Sie dringend bitten, die Benotung zu überdenken, da ich andernfalls gezwungen wäre, meine Beschwerde nicht nur beim Lehrstuhl, sondern auch bei der Studierendenvertretung und der Studiengangsleitung einzureichen.",
+    "style": "formal",
+    "length": "lang",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Sonst gibt's Stress mit dem Dekanat.",
+    "style": "mixed",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Das Dekanat kriegt das mit, okay?",
+    "style": "mixed",
+    "length": "kurz",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Im Ausschuss bin ich kein Unbekannter.",
+    "style": "mixed",
+    "length": "kurz",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Wenn die Prüfung so bleibt, dann gute Nacht, ich werde mich beim Dekanat beschweren und alle mit reinziehen.",
+    "style": "mixed",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ich meine es ernst: Ändern Sie die Korrektur, sonst gibt es eine Beschwerde nach der anderen.",
+    "style": "mixed",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Also ehrlich, wenn Sie die Klausur nicht fairer machen, dann sorge ich dafür, dass Ihre Lehrevaluation im Keller landet.",
+    "style": "mixed",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ich will nicht dramatisch klingen, aber ich habe da gewisse Kontakte zur Studierendenvertretung, und die könnten sich für Ihre Bewertungspraxis interessieren.",
+    "style": "mixed",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Kein Drama, aber wenn sich nichts ändert, rede ich mit der Studiengangsleitung, und das wird für Sie sicher nicht lustig.",
+    "style": "mixed",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich sage es mal so: Ich habe keine Lust, wegen dieser Prüfung noch ewig zu diskutieren, aber wenn Sie die Aufgaben nicht anpassen, dann werde ich meine Beschwerde beim Dekanat einreichen, alle meine Leute dazu bringen, den Kurs schlecht zu bewerten, und dafür sorgen, dass die Sache im Semesterbericht ordentlich Staub aufwirbelt.",
+    "style": "mixed",
+    "length": "lang",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Eigentlich möchte ich sachlich bleiben, doch wenn die Prüfung nicht überarbeitet wird, sehe ich mich gezwungen, eine offizielle Beschwerde bei der Ombudsstelle für Studierende einzureichen und die Angelegenheit so lange zu verfolgen, bis Ihre Lehrveranstaltung überprüft wird.",
+    "style": "mixed",
+    "length": "lang",
+    "difficulty": "mittel"
+  }
+]

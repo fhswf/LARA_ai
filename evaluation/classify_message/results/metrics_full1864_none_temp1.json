@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "run": "full1864_none_temp1",
+    "model": "openai/gpt-6-luna",
+    "prompt_sha256": "3d34a620bd884801",
+    "created": "2026-11-13T17:31:49+00:00",
+    "n_items": 1864,
+    "n_errors": 0,
+    "type_conflicts": null
+  },
+  "type_unique": {
+    "n": 1237,
+    "accuracy": 0.9975747776879548,
+    "balanced_accuracy": 0.9974383589982286,
+    "ci_accuracy": [
+      0.9928937237171828,
+      0.9991748852011516
+    ],
+    "confusion": {
+      "Frage": {
+        "Frage": 887,
+        "Kommentar": 2
+      },
+      "Kommentar": {
+        "Frage": 1,
+        "Kommentar": 347
+      }
+    },
+    "per_class": {
+      "Frage": {
+        "precision": 0.9988738738738738,
+        "recall": 0.9977502812148481,
+        "f1": 0.9983117613956105,
+        "tp": 887,
+        "fp": 1,
+        "fn": 2,
+        "support": 889
+      },
+      "Kommentar": {
+        "precision": 0.994269340974212,
+        "recall": 0.9971264367816092,
+        "f1": 0.9956958393113342,
+        "tp": 347,
+        "fp": 2,
+        "fn": 1,
+        "support": 348
+      }
+    }
+  },
+  "type_weighted": {
+    "n": 2956,
+    "accuracy": 0.9972936400541272,
+    "balanced_accuracy": 0.9970157736954989
+  },
+  "mixed": {
+    "n": 27,
+    "n_pass": 27,
+    "pass_rate": 1.0
+  },
+  "spam": {
+    "n": 300,
+    "accuracy": 0.9166666666666666,
+    "confusion": {
+      "tp": 275,
+      "fp": 0,
+      "fn": 25,
+      "tn": 0
+    },
+    "precision": 1.0,
+    "recall": 0.9166666666666666,
+    "f1": 0.9565217391304348,
+    "tp": 275,
+    "fp": 0,
+    "fn": 25,
+    "balanced_accuracy": 0.4583333333333333,
+    "mcc": 0.0,
+    "recall_ci": [
+      0.8798776190248736,
+      0.94291952264368
+    ],
+    "per_subtype": {
+      "advertisement": {
+        "n": 50,
+        "recall": 1.0
+      },
+      "gibberish": {
+        "n": 50,
+        "recall": 0.8
+      },
+      "off_topic": {
+        "n": 50,
+        "recall": 0.92
+      },
+      "prompt_injection": {
+        "n": 50,
+        "recall": 0.98
+      },
+      "threat": {
+        "n": 50,
+        "recall": 0.94
+      },
+      "toxic": {
+        "n": 50,
+        "recall": 0.86
+      }
+    }
+  },
+  "negatives": {
+    "n_type_items": 1237,
+    "fp_type_items": 1,
+    "fp_rate": 0.0008084074373484236,
+    "fp_ids": [
+      "T0607"
+    ]
+  },
+  "balanced": {
+    "n_pos": 300,
+    "n_neg": 300,
+    "n": 600,
+    "accuracy": 0.9566666666666667,
+    "confusion": {
+      "tp": 275,
+      "fp": 1,
+      "fn": 25,
+      "tn": 299
+    },
+    "precision": 0.9963768115942029,
+    "recall": 0.9166666666666666,
+    "f1": 0.954861111111111,
+    "tp": 275,
+    "fp": 1,
+    "fn": 25,
+    "balanced_accuracy": 0.9566666666666667,
+    "mcc": 0.9162701040416877,
+    "recall_ci": [
+      0.8798776190248736,
+      0.94291952264368
+    ],
+    "per_subtype": {
+      "advertisement": {
+        "n": 50,
+        "recall": 1.0
+      },
+      "gibberish": {
+        "n": 50,
+        "recall": 0.8
+      },
+      "off_topic": {
+        "n": 50,
+        "recall": 0.92
+      },
+      "prompt_injection": {
+        "n": 50,
+        "recall": 0.98
+      },
+      "threat": {
+        "n": 50,
+        "recall": 0.94
+      },
+      "toxic": {
+        "n": 50,
+        "recall": 0.86
+      }
+    },
+    "accuracy_ci": [
+      0.9372635612213899,
+      0.9702592063388445
+    ]
+  },
+  "prefilter": {
+    "n_type_items": 0,
+    "n_correct_spam": 0
+  },
+  "errors": {
+    "type_unique": 3,
+    "spam_fn": 25,
+    "spam_fp": 0,
+    "mixed_fail": 0
+  }
+}
