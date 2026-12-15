@@ -1,0 +1,302 @@
+[
+  {
+    "text": "Dieser Dozent ist 'ne absolute Flachpfeife.",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Eure Fragen sind echt dumm, Leute.",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Halt die Klappe, du Möchtegern-Experte.",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Was labert der für 'nen Schwachsinn?",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "DIESE ÜBUNG IST LETZTER DRECK.",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Du checkst den Stoff echt null.",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Der soll die Fresse halten.",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Fachlich 'ne Zumutung, du Pfeife.",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Boah, der Typ labert wieder komplett wirre Grütze, da pennst du im Stehen ein.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ehrlich, deine Beiträge im Chat sind so hohl, da wird mir körperlich schlecht.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Leute, dieser Dozent ist so eine Witzfigur, den kann man echt nicht ernst nehmen.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Was für ein peinlicher Auftritt, der Typ ist einfach nur ein hohler Schaumschläger.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Komm mal runter, du bist hier nicht der King, nur weil du eine Frage gestellt hast.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich weiß ja nicht, wo du logisch abgebogen bist, aber deine Antwort ergibt null Sinn.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Der Dozent soll sich mal nicht so aufspielen, als hätte er die Weisheit mit Löffeln gefressen.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Sorry, aber deine Frage ist so dämlich, dass mir fast die Worte fehlen.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich mein, die Folien sind schlecht strukturiert, aber du als Dozent bist halt auch echt 'ne Schlaftablette.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Ich muss mal ehrlich sagen, diese Vorlesung ist komplett für die Tonne, der Dozent erzählt nur wirres Zeug, ständig diese peinlichen Anekdoten, und dann wundert er sich, warum keiner mehr zuhört. Der Typ ist einfach nur noch peinlich, und die Übung ist genauso ein Witz.",
+    "style": "slang",
+    "length": "lang",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Keine Ahnung, was bei euch im Kopf abgeht, aber die Fragen im Chat werden ja von Minute zu Minute seltsamer. Man könnte meinen, hier sitzen nur Leute, die den Stoff nicht mal ansatzweise gecheckt haben, und dann wird auch noch rumgemeckert, wenn man ihnen erklärt, wie es wirklich läuft. Ehrlich, ein bisschen mehr Hirn wäre bei manchen echt angebracht.",
+    "style": "slang",
+    "length": "lang",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich will ja nicht unhöflich klingen, aber die Erklärungen sind oft echt schwammig und die wichtigsten Begriffe werden nur halb definiert. Kann man ja mal drüber reden, aber dann so zu tun, als hätten alle anderen einfach null gecheckt, ist echt armselig. Vielleicht solltest du dir mal eingestehen, dass du fachlich einfach nicht das Level hast, auf dem du dich gerne siehst.",
+    "style": "slang",
+    "length": "lang",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Sie sind eine absolute Fehlbesetzung.",
+    "style": "formal",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ihre Ausführungen sind schlichtweg unerträglich.",
+    "style": "formal",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Sie argumentieren wahrlich wie ein Anfänger.",
+    "style": "formal",
+    "length": "kurz",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ihre Didaktik ist eine Zumutung.",
+    "style": "formal",
+    "length": "kurz",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Ihre Vorlesung ist eine einzige Katastrophe, und Sie wirken fachlich völlig überfordert.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Es ist beschämend, mit welcher Arroganz Sie auf berechtigte Fragen reagieren.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ihre Beiträge in diesem Chat sind geistlos und für die Veranstaltung vollkommen wertlos.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Man merkt, dass Sie sich für wesentlich klüger halten, als Sie tatsächlich sind.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Wer so unstrukturiert erklärt, sollte sich nicht wundern, wenn ihm niemand mehr folgt.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ihre Antwort zeugt von erstaunlich wenig Sachverstand, um es höflich auszudrücken.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Vielleicht sollten Sie weniger dozieren und mehr über die Qualität Ihrer eigenen Aussagen nachdenken.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Es wäre hilfreich, wenn Sie Ihre Gedanken vor dem Sprechen sortieren würden; so ist das reichlich peinlich.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich bezweifle, dass Ihre Zwischenfragen den Seminarverlauf in irgendeiner Weise bereichern.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Inhaltlich fehlt Ihrer Argumentation die nötige Tiefe, und der Vortragsstil wirkt wenig professionell; Kritik abzutun, spricht nicht für Ihre Selbstreflexion.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Die Prüfungsvorbereitung wirkt wenig durchdacht, und zentrale Inhalte werden nur gestreift. Wer Studierende so ins Leere laufen lässt, dem fehlt es an fachlicher Kompetenz.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Die Argumentation ist an einigen Stellen durchaus nachvollziehbar, doch die permanente Selbstüberschätzung macht eine sachliche Diskussion nahezu unmöglich.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Ihre Vorlesung ist inhaltlich und didaktisch ein Totalausfall. Sie lesen lediglich Folien ab, gehen auf Nachfragen nicht ein und reagieren auf Kritik mit einer Arroganz, die schlicht unerträglich ist. Es ist schwer zu verstehen, wie jemand mit dieser Einstellung überhaupt eine Lehrveranstaltung betreuen darf. Wer so auftritt, hat den Respekt der Studierenden nicht verdient.",
+    "style": "formal",
+    "length": "lang",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Es fällt auf, dass Sie bei Nachfragen regelmäßig ausweichen und anschließend so tun, als hätten die Studierenden die Zusammenhänge nicht verstanden. Diese Art der Gesprächsführung ist nicht nur wenig hilfreich, sondern zeugt auch von einer bemerkenswerten Selbstgefälligkeit. Vielleicht wäre es angebracht, die eigene Vorbereitung kritisch zu hinterfragen, statt die Schuld stets bei anderen zu suchen.",
+    "style": "formal",
+    "length": "lang",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Die Veranstaltung könnte durchaus interessant sein, wenn Sie sich weniger auf sich selbst und mehr auf die Inhalte konzentrieren würden. Stattdessen müssen wir uns endlose Ausführungen anhören, die vor allem eines zeigen: wie sehr Sie sich selbst überschätzen. Es wäre wünschenswert, dass Sie Ihre Rolle als Lehrende ernster nehmen und nicht jede Rückmeldung als persönliche Kränkung behandeln.",
+    "style": "formal",
+    "length": "lang",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Die strukturellen Probleme der Veranstaltung sind offensichtlich: unklare Folien, wechselnde Begrifflichkeiten und ein roter Faden, der sich kaum erkennen lässt. Man könnte dies als Anfängerfehler abtun, doch die Art, wie Sie auf Rückmeldungen reagieren, deutet eher auf eine grundlegende fachliche und menschliche Überforderung hin. Vielleicht wäre eine Fortbildung sinnvoll, bevor Sie sich weiterhin als Lehrender profilieren.",
+    "style": "formal",
+    "length": "lang",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Ihr Stil ist unter aller Sau.",
+    "style": "mixed",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Sorry, Ihre Vorlesung ist Müll.",
+    "style": "mixed",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Mit Verlaub, Sie labern ziemlichen Unsinn.",
+    "style": "mixed",
+    "length": "kurz",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Sorry, aber was Sie da erzählen, ist einfach kompletter Quatsch, und Sie merken es nicht mal.",
+    "style": "mixed",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ich will ja nicht respektlos klingen, aber Ihre Erklärung war echt an den Haaren herbeigezogen und ziemlich peinlich.",
+    "style": "mixed",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ehrlich gesagt wirken Ihre Kommentare im Chat oft ziemlich arrogant, auch wenn Sie versuchen, das als sachliche Kritik zu verkaufen.",
+    "style": "mixed",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Man kann über einzelne Folien sicher diskutieren, aber die Art, wie Sie jede Rückfrage abkanzeln, wirkt auf mich ziemlich überheblich und wenig professionell.",
+    "style": "mixed",
+    "length": "mittel",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Also ehrlich, das war heute wieder eine Vorstellung, die ihresgleichen sucht: Sie haben sich ständig widersprochen, die wichtigsten Punkte ausgelassen und dann auch noch genervt reagiert, als jemand nachgefragt hat. So ein Auftritt ist einfach nur peinlich, und die ganze Veranstaltung wirkt wie ein schlechter Witz. Ich frage mich wirklich, warum man sich das antut.",
+    "style": "mixed",
+    "length": "lang",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ich versuche wirklich, konstruktiv zu bleiben, aber Ihre Art, Fragen zu beantworten, ist schon ziemlich daneben. Statt auf den Punkt zu kommen, weichen Sie aus und werden dann auch noch pampig, wenn jemand nachhakt. Das ist weder professionell noch besonders clever, und ehrlich gesagt habe ich langsam keine Lust mehr, mir das jede Woche anzutun.",
+    "style": "mixed",
+    "length": "lang",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Die Veranstaltung hat durchaus Potenzial, aber die Umsetzung bleibt deutlich hinter den Erwartungen zurück: Die Erklärungen sind oft unpräzise, und die Beispiele passen nur bedingt zum Stoff. Dass Sie Kritik daran sofort persönlich nehmen und die Studierenden für begriffsstutzig erklären, ist dann doch ziemlich armselig für jemanden, der sich offenbar für einen ausgesprochen guten Lehrenden hält.",
+    "style": "mixed",
+    "length": "lang",
+    "difficulty": "getarnt"
+  }
+]

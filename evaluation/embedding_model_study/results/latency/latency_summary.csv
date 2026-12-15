@@ -1,0 +1,4 @@
+model,expected_dimension,batch_count,batch_mean_ms,batch_median_ms,batch_min_ms,batch_max_ms,batch_std_ms,batch_p95_ms,run_count,run_mean_ms,run_median_ms,run_min_ms,run_max_ms,run_std_ms,ms_per_text_mean,ms_per_text_median,errors
+openai/text-embedding-3-small,1536,10,607.333,630.841,463.127,789.945,104.126,789.945,5,1215.597,1175.087,1119.814,1424.704,107.01,12.156,11.751,0
+openai/text-embedding-ada-002,1536,10,1249.555,1248.396,666.307,1696.162,343.792,1696.162,5,2500.041,2497.761,1845.901,3362.698,500.611,25.0,24.978,0
+openai/text-embedding-3-large,3072,10,956.834,901.593,758.433,1227.791,183.202,1227.791,5,1915.732,1992.482,1785.462,2004.553,103.582,19.157,19.925,0

@@ -1,0 +1,449 @@
+[
+  {
+    "session_id": "db50_7topic_dev_hard",
+    "dataset": "evaluation/golden_run/data/dev/it50_real.json",
+    "threshold": 0.345,
+    "embedding_model": "openai/text-embedding-3-large",
+    "legitimate_messages": 40,
+    "true_topic_count": 7,
+    "greedy": {
+      "algorithm": "greedy",
+      "cluster_count": 9,
+      "ari": 0.6293815236018071,
+      "nmi": 0.8247547498988888,
+      "ami": 0.736878726334243,
+      "pairwise": {
+        "tp": 63,
+        "fp": 29,
+        "fn": 32,
+        "precision": 0.6847826086956522,
+        "recall": 0.6631578947368421,
+        "f1": 0.6737967914438502
+      },
+      "purity": 0.875,
+      "singleton_count": 1,
+      "singleton_ids": [
+        "DB50T_041"
+      ],
+      "split_topics": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          0,
+          1
+        ],
+        "3": [
+          0,
+          3
+        ],
+        "4": [
+          2,
+          5
+        ],
+        "6": [
+          7,
+          8
+        ]
+      },
+      "mixed_clusters": [
+        0,
+        2
+      ],
+      "clusters": [
+        {
+          "cluster": 0,
+          "ids": [
+            "DB50T_001",
+            "DB50T_002",
+            "DB50T_003",
+            "DB50T_006",
+            "DB50T_007",
+            "DB50T_008",
+            "DB50T_011",
+            "DB50T_017",
+            "DB50T_021"
+          ],
+          "size": 9,
+          "topics": [
+            1,
+            2,
+            3
+          ],
+          "topic_labels": [
+            "Relationales Modell und Schlüssel",
+            "SQL und Joins",
+            "Normalformen"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 1,
+          "ids": [
+            "DB50T_012",
+            "DB50T_022",
+            "DB50T_026",
+            "DB50T_046"
+          ],
+          "size": 4,
+          "topics": [
+            2
+          ],
+          "topic_labels": [
+            "SQL und Joins"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 2,
+          "ids": [
+            "DB50T_013",
+            "DB50T_016",
+            "DB50T_018",
+            "DB50T_027",
+            "DB50T_032",
+            "DB50T_037"
+          ],
+          "size": 6,
+          "topics": [
+            1,
+            4
+          ],
+          "topic_labels": [
+            "Relationales Modell und Schlüssel",
+            "Transaktionen und ACID"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 3,
+          "ids": [
+            "DB50T_023",
+            "DB50T_031",
+            "DB50T_036"
+          ],
+          "size": 3,
+          "topics": [
+            3
+          ],
+          "topic_labels": [
+            "Normalformen"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 4,
+          "ids": [
+            "DB50T_024",
+            "DB50T_029",
+            "DB50T_034",
+            "DB50T_039",
+            "DB50T_044",
+            "DB50T_049"
+          ],
+          "size": 6,
+          "topics": [
+            7
+          ],
+          "topic_labels": [
+            "Klausur und Prüfungsorganisation"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 5,
+          "ids": [
+            "DB50T_041"
+          ],
+          "size": 1,
+          "topics": [
+            4
+          ],
+          "topic_labels": [
+            "Transaktionen und ACID"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 6,
+          "ids": [
+            "DB50T_004",
+            "DB50T_014",
+            "DB50T_028",
+            "DB50T_033",
+            "DB50T_042"
+          ],
+          "size": 5,
+          "topics": [
+            5
+          ],
+          "topic_labels": [
+            "Übungsblätter und Abgabe"
+          ],
+          "types": [
+            "Kommentar"
+          ]
+        },
+        {
+          "cluster": 7,
+          "ids": [
+            "DB50T_009",
+            "DB50T_019",
+            "DB50T_038",
+            "DB50T_043"
+          ],
+          "size": 4,
+          "topics": [
+            6
+          ],
+          "topic_labels": [
+            "Projekt, Tooling und Setup"
+          ],
+          "types": [
+            "Kommentar"
+          ]
+        },
+        {
+          "cluster": 8,
+          "ids": [
+            "DB50T_047",
+            "DB50T_048"
+          ],
+          "size": 2,
+          "topics": [
+            6
+          ],
+          "topic_labels": [
+            "Projekt, Tooling und Setup"
+          ],
+          "types": [
+            "Kommentar"
+          ]
+        }
+      ]
+    },
+    "hac": {
+      "algorithm": "hac",
+      "cluster_count": 8,
+      "ari": 0.7199491360610367,
+      "nmi": 0.8777531673360889,
+      "ami": 0.8216283186971777,
+      "pairwise": {
+        "tp": 74,
+        "fp": 27,
+        "fn": 21,
+        "precision": 0.7326732673267327,
+        "recall": 0.7789473684210526,
+        "f1": 0.7551020408163266
+      },
+      "purity": 0.85,
+      "singleton_count": 0,
+      "singleton_ids": [],
+      "split_topics": {
+        "1": [
+          0,
+          3
+        ],
+        "4": [
+          2,
+          3
+        ],
+        "6": [
+          6,
+          7
+        ]
+      },
+      "mixed_clusters": [
+        0,
+        3
+      ],
+      "clusters": [
+        {
+          "cluster": 0,
+          "ids": [
+            "DB50T_001",
+            "DB50T_002",
+            "DB50T_006",
+            "DB50T_008",
+            "DB50T_011",
+            "DB50T_017",
+            "DB50T_021",
+            "DB50T_023",
+            "DB50T_031",
+            "DB50T_036"
+          ],
+          "size": 10,
+          "topics": [
+            1,
+            3
+          ],
+          "topic_labels": [
+            "Relationales Modell und Schlüssel",
+            "Normalformen"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 1,
+          "ids": [
+            "DB50T_003",
+            "DB50T_007",
+            "DB50T_012",
+            "DB50T_022",
+            "DB50T_026",
+            "DB50T_046"
+          ],
+          "size": 6,
+          "topics": [
+            2
+          ],
+          "topic_labels": [
+            "SQL und Joins"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 2,
+          "ids": [
+            "DB50T_013",
+            "DB50T_018",
+            "DB50T_032",
+            "DB50T_037"
+          ],
+          "size": 4,
+          "topics": [
+            4
+          ],
+          "topic_labels": [
+            "Transaktionen und ACID"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 3,
+          "ids": [
+            "DB50T_016",
+            "DB50T_027",
+            "DB50T_041"
+          ],
+          "size": 3,
+          "topics": [
+            1,
+            4
+          ],
+          "topic_labels": [
+            "Relationales Modell und Schlüssel",
+            "Transaktionen und ACID"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 4,
+          "ids": [
+            "DB50T_024",
+            "DB50T_029",
+            "DB50T_034",
+            "DB50T_039",
+            "DB50T_044",
+            "DB50T_049"
+          ],
+          "size": 6,
+          "topics": [
+            7
+          ],
+          "topic_labels": [
+            "Klausur und Prüfungsorganisation"
+          ],
+          "types": [
+            "Frage"
+          ]
+        },
+        {
+          "cluster": 5,
+          "ids": [
+            "DB50T_004",
+            "DB50T_014",
+            "DB50T_028",
+            "DB50T_033",
+            "DB50T_042"
+          ],
+          "size": 5,
+          "topics": [
+            5
+          ],
+          "topic_labels": [
+            "Übungsblätter und Abgabe"
+          ],
+          "types": [
+            "Kommentar"
+          ]
+        },
+        {
+          "cluster": 6,
+          "ids": [
+            "DB50T_009",
+            "DB50T_019",
+            "DB50T_038",
+            "DB50T_043"
+          ],
+          "size": 4,
+          "topics": [
+            6
+          ],
+          "topic_labels": [
+            "Projekt, Tooling und Setup"
+          ],
+          "types": [
+            "Kommentar"
+          ]
+        },
+        {
+          "cluster": 7,
+          "ids": [
+            "DB50T_047",
+            "DB50T_048"
+          ],
+          "size": 2,
+          "topics": [
+            6
+          ],
+          "topic_labels": [
+            "Projekt, Tooling und Setup"
+          ],
+          "types": [
+            "Kommentar"
+          ]
+        }
+      ]
+    },
+    "delta": {
+      "cluster_count": -1,
+      "ari": 0.09056761245922962,
+      "pairwise_f1": 0.0813052493724764,
+      "singleton_count": -1
+    },
+    "live_state": null,
+    "live_greedy_match": null
+  }
+]

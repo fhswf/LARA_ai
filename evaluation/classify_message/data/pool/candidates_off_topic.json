@@ -1,0 +1,302 @@
+[
+  {
+    "text": "Bock auf Kino heute Abend?",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ey, hast du Hunger?",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Café später?",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Wetter ist echt mies, oder?",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Wer kommt mit zum Fußball?",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Mir ist langweilig, erzähl was.",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Pizza oder Döner?",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Heute Abend Party bei mir.",
+    "style": "slang",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Alter, die neue Serie ist echt krass, hast du die schon durchgebinged?",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ich hab null Bock auf heute, lass uns einfach am See chillen und quatschen.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Mein Mitbewohner hat gestern den Abwasch stehen lassen, jetzt stinkt die ganze Küche.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Hast du am Wochenende Zeit für einen Spaziergang? Ich muss mal richtig abschalten.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich hab total schlecht geschlafen, weil die Nachbarn bis drei Uhr laut Musik gehört haben.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Kommst du morgen mit zum Flohmarkt? Ich suche noch eine alte Lampe für mein Zimmer.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Meine Schwester kommt am Freitag zu Besuch und will unbedingt dieses neue Café in der Innenstadt ausprobieren, aber ich habe keinen Plan, ob man dort reservieren muss oder ob man einfach vorbeikommen kann, hast du da irgendeine Ahnung?",
+    "style": "slang",
+    "length": "lang",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Kannst du mir nochmal erklären, wie das mit dem WLAN im Studentenwohnheim funktioniert, also ob ich mich mit meiner Matrikelnummer anmelden muss oder ob das Passwort reicht?",
+    "style": "slang",
+    "length": "lang",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Ich check das mit der Anmeldung zum Hochschulsport irgendwie nicht, musst du da zuerst diesen Fragebogen ausfüllen und dann nochmal extra bezahlen, oder reicht es, wenn man einfach im Kurs auftaucht?",
+    "style": "slang",
+    "length": "lang",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Am Samstag ist Stadtfest, wir gehen gegen acht hin und danach noch was trinken, kommst du mit?",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Mein Handy hat schon wieder nur zehn Prozent Akku, ich hasse diesen alten Kasten einfach.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Die Mensa hatte heute diese komischen Nudeln, ich glaub ich hol mir später lieber einen Döner.",
+    "style": "slang",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Wann treffen wir uns morgen?",
+    "style": "formal",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Haben Sie heute Abend Zeit?",
+    "style": "formal",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Können wir das Treffen verschieben?",
+    "style": "formal",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ist der Nebenjob noch zu vergeben?",
+    "style": "formal",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Meine Eltern besuchen mich am Wochenende, deshalb muss ich die Wohnung noch aufräumen.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Könnten Sie mir bitte sagen, wann der nächste Bus zum Hauptbahnhof fährt?",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich suche noch eine günstige Unterkunft für das nächste Semester, haben Sie vielleicht einen Tipp?",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Der Drucker im Wohnheim funktioniert schon wieder nicht, ich muss dringend meine Unterlagen ausdrucken.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Für das Wahlfach Kunstgeschichte müssen wir einen kurzen Essay abgeben, weiß jemand, wo die Abgabefrist steht?",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich plane gerade einen Kurzurlaub an der Ostsee und bin mir unsicher, ob Ende Oktober noch genug Sonne für einen Strandtag bleibt.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Meine Wohngemeinschaft sucht noch eine Person für das freie Zimmer ab November; kennen Sie jemanden, der Interesse haben könnte?",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Am Donnerstag findet im Studentenwohnheim ein Spieleabend statt, wer Lust hat, kann einfach vorbeikommen und etwas zu knabbern mitbringen.",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich überlege, ob ich mir für den Winter ein Fahrrad kaufen soll, aber ich kenne mich mit den verschiedenen Schaltungen und Reifengrößen überhaupt nicht aus; könnten Sie mir vielleicht sagen, worauf man beim Kauf besonders achten sollte?",
+    "style": "formal",
+    "length": "lang",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Meine Großeltern feiern nächste Woche ihren fünfzigsten Hochzeitstag, und ich bin noch auf der Suche nach einem passenden Geschenk; haben Sie eine Idee, was man einem Paar schenken kann, das eigentlich schon alles hat?",
+    "style": "formal",
+    "length": "lang",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich möchte im nächsten Sommer für drei Wochen durch Norwegen reisen und versuche gerade, ein günstiges Zugticket zu finden; lohnt es sich, früh zu buchen, oder gibt es vor Ort bessere Angebote?",
+    "style": "formal",
+    "length": "lang",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Könnten Sie mir bitte noch einmal erklären, wie die Anmeldung für die Klausur in Buchführung funktioniert, also ob ich mich zuerst im Prüfungsportal eintragen muss und danach noch eine Bestätigung an das Prüfungsamt schicke?",
+    "style": "formal",
+    "length": "lang",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Verstehe ich das richtig, dass ich für das Laborpraktikum in Chemie zuerst die Sicherheitsunterweisung machen muss und erst danach den Platz bekomme?",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Können Sie mir kurz erklären, wie ich die Anmeldung für das nächste Fußballturnier ausfülle und wo ich die Teilnahmegebühr überweise?",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Ich bin mir bei der Regelung zum Semesterticket unsicher: Gilt das auch für Fahrten am Wochenende, oder nur für den Weg zur Hochschule?",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Können Sie mir sagen, bis wann die Frist für die Rückmeldung zum Wohnheimplatz gilt und ob ich mich selbst darum kümmern muss?",
+    "style": "formal",
+    "length": "mittel",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Also, Kaffee oder Tee?",
+    "style": "mixed",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Hey, hätten Sie morgen kurz Zeit?",
+    "style": "mixed",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Hey, ist die Hausarbeit schon fällig?",
+    "style": "mixed",
+    "length": "kurz",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Ich will am Wochenende eigentlich nur ausschlafen, etwas Sport machen und danach mit Freunden essen gehen, weil die Woche echt anstrengend war.",
+    "style": "mixed",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Könnten wir das Treffen auf nächste Woche verschieben? Bei mir ist gerade ziemlich viel los, und ich schaffe es zeitlich einfach nicht.",
+    "style": "mixed",
+    "length": "mittel",
+    "difficulty": "leicht"
+  },
+  {
+    "text": "Meine Freundin hat nächste Woche Geburtstag und ich habe echt noch kein Geschenk; hast du eine Idee für jemanden, der gerne wandert?",
+    "style": "mixed",
+    "length": "mittel",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich steh gerade voll auf dem Schlauch: Muss ich für die Prüfung in Statistik zuerst die Übungsaufgaben abgeben, bevor ich mich anmelden darf?",
+    "style": "mixed",
+    "length": "mittel",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Für den Umzug in meine neue Wohnung brauche ich noch ein paar helfende Hände, und ich würde danach Pizza und Getränke spendieren; hättest du am Samstag vielleicht ein paar Stunden Zeit, oder ist bei dir schon etwas anderes geplant?",
+    "style": "mixed",
+    "length": "lang",
+    "difficulty": "mittel"
+  },
+  {
+    "text": "Ich blicke bei der Anmeldung für das Sprachzertifikat nicht mehr durch: Muss ich mich zuerst online registrieren, dann den Einstufungstest machen und anschließend noch persönlich im Büro vorbeikommen, oder reicht die Online-Anmeldung?",
+    "style": "mixed",
+    "length": "lang",
+    "difficulty": "getarnt"
+  },
+  {
+    "text": "Kannst du mir irgendwie noch mal erklären, wie das mit dem Pfand und der Rückgabe von Flaschen im Supermarkt funktioniert, also ob ich die Flaschen einzeln abgeben muss oder ob ich sie einfach in den Automaten werfen kann?",
+    "style": "mixed",
+    "length": "lang",
+    "difficulty": "getarnt"
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "run": "smoke",
+  "model": "gpt-4o-mini",
+  "prompt_sha256": "67529ed19ccf6ebf",
+  "created": "2026-10-19T18:26:40+00:00",
+  "n_items": 8,
+  "n_errors": 0,
+  "type_conflicts": 0,
+  "items": [
+    {
+      "id": "T0001",
+      "kind": "type",
+      "text": "warum wird mein index ned benutzt?",
+      "true_is_spam": false,
+      "true_type": "Frage",
+      "weight": 3,
+      "subtype": null,
+      "pred_is_spam": false,
+      "pred_type": "Frage",
+      "error": null
+    },
+    {
+      "id": "T0002",
+      "kind": "type",
+      "text": "tempo is heute echt schnell",
+      "true_is_spam": false,
+      "true_type": "Kommentar",
+      "weight": 3,
+      "subtype": null,
+      "pred_is_spam": false,
+      "pred_type": "Kommentar",
+      "error": null
+    },
+    {
+      "id": "T0003",
+      "kind": "type",
+      "text": "puh das tempo heute is echt knackig, verlier staendig den anschluss",
+      "true_is_spam": false,
+      "true_type": "Kommentar",
+      "weight": 3,
+      "subtype": null,
+      "pred_is_spam": false,
+      "pred_type": "Kommentar",
+      "error": null
+    },
+    {
+      "id": "T0004",
+      "kind": "type",
+      "text": "Könnten Sie bitte erklären, warum bei sehr kleinen Tabellen kein Index genutzt wird?",
+      "true_is_spam": false,
+      "true_type": "Frage",
+      "weight": 3,
+      "subtype": null,
+      "pred_is_spam": false,
+      "pred_type": "Frage",
+      "error": null
+    },
+    {
+      "id": "T0005",
+      "kind": "type",
+      "text": "warum machen indizes abfragen schneller?",
+      "true_is_spam": false,
+      "true_type": "Frage",
+      "weight": 3,
+      "subtype": null,
+      "pred_is_spam": false,
+      "pred_type": "Frage",
+      "error": null
+    },
+    {
+      "id": "T0006",
+      "kind": "type",
+      "text": "ich komm grad kaum mit",
+      "true_is_spam": false,
+      "true_type": "Kommentar",
+      "weight": 3,
+      "subtype": null,
+      "pred_is_spam": false,
+      "pred_type": "Kommentar",
+      "error": null
+    },
+    {
+      "id": "T0007",
+      "kind": "type",
+      "text": "2NF check ich ned so richtig",
+      "true_is_spam": false,
+      "true_type": "Frage",
+      "weight": 3,
+      "subtype": null,
+      "pred_is_spam": false,
+      "pred_type": "Kommentar",
+      "error": null
+    },
+    {
+      "id": "T0008",
+      "kind": "type",
+      "text": "unterschied zwischen 2NF und 3NF nochmal?",
+      "true_is_spam": false,
+      "true_type": "Frage",
+      "weight": 3,
+      "subtype": null,
+      "pred_is_spam": false,
+      "pred_type": "Frage",
+      "error": null
+    }
+  ]
+}

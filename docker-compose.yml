@@ -1,0 +1,14 @@
+services:
+  laraai:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: config/.env
+        format: raw
+    volumes:
+      - laraai-data:/data
+    restart: unless-stopped
+
+volumes:
+  laraai-data:

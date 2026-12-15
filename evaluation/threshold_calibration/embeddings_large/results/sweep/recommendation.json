@@ -1,0 +1,36 @@
+{
+  "alternatives": [
+    {
+      "metric": "uniform_mean_f1_plateau_mid",
+      "tau": 0.26
+    },
+    {
+      "metric": "maximin_band_ari",
+      "tau": 0.345
+    }
+  ],
+  "constraints": {
+    "hn_merge_rate": 0.580645,
+    "nd_recall": 0.712821
+  },
+  "eps": 0.01,
+  "grid": {
+    "n": 101,
+    "start": 0.15,
+    "step": 0.0050000000000000044,
+    "stop": 0.65
+  },
+  "metric": "uniform_mean_ari",
+  "n_sessions": 100,
+  "plateau": {
+    "end": 0.325,
+    "eps": 0.01,
+    "mid": 0.305,
+    "min_value": 0.560399927996927,
+    "n": 9,
+    "peak_threshold": 0.305,
+    "peak_value": 0.5699329785467956,
+    "start": 0.285
+  },
+  "tau_star": 0.305
+}

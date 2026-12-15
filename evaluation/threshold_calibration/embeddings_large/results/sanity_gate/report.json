@@ -1,0 +1,46 @@
+{
+  "centroid_share_ge_035": 0.9993,
+  "duplicate_texts": 0,
+  "hn_median_sim": 0.5442,
+  "hn_pairs": 31,
+  "inter_median_sim": 0.3023,
+  "intra_median_sim": 0.4154,
+  "max_reuse": 5,
+  "n_messages": 2956,
+  "n_topics": 19,
+  "nd_groups": 38,
+  "nd_median_sim": 0.7092,
+  "reused_texts": 978,
+  "same_type_pairs": 2378144,
+  "separation": 0.1131,
+  "status": "ok",
+  "topic_centroid_top5": [
+    {
+      "sim": 0.9022,
+      "topic_a": 3,
+      "topic_b": 6
+    },
+    {
+      "sim": 0.8718,
+      "topic_a": 3,
+      "topic_b": 4
+    },
+    {
+      "sim": 0.8662,
+      "topic_a": 14,
+      "topic_b": 18
+    },
+    {
+      "sim": 0.8594,
+      "topic_a": 6,
+      "topic_b": 7
+    },
+    {
+      "sim": 0.8508,
+      "topic_a": 4,
+      "topic_b": 5
+    }
+  ],
+  "topic_median_sim": 0.3092,
+  "warnings": []
+}

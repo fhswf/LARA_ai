@@ -1,0 +1,65 @@
+{
+  "combined": {
+    "latency": {
+      "n_calls": 1564,
+      "n_timeouts": 0,
+      "n_errors": 0,
+      "mean_ms": 2147.1129885140726,
+      "min_ms": 0.010584000847302377,
+      "p50_ms": 1941.2178729980951,
+      "p90_ms": 2848.376586000086,
+      "p95_ms": 3345.892229001038,
+      "p99_ms": 4989.517965997948,
+      "max_ms": 11596.278789998905
+    },
+    "tokens": {
+      "n_with_usage": 1561,
+      "input_tokens": 1506937,
+      "output_tokens": 34577,
+      "total_tokens": 1541514,
+      "reasoning_tokens": 0
+    }
+  },
+  "new": {
+    "latency": {
+      "n_calls": 964,
+      "n_timeouts": 0,
+      "n_errors": 0,
+      "mean_ms": 2219.2344929771593,
+      "min_ms": 1488.578429001791,
+      "p50_ms": 2035.5358960005105,
+      "p90_ms": 2985.5828910003765,
+      "p95_ms": 3420.018220000202,
+      "p99_ms": 4949.883650999254,
+      "max_ms": 7841.856945997279
+    },
+    "tokens": {
+      "n_with_usage": 964,
+      "input_tokens": 928525,
+      "output_tokens": 21433,
+      "total_tokens": 949958,
+      "reasoning_tokens": 0
+    }
+  },
+  "reused": {
+    "latency": {
+      "n_calls": 600,
+      "n_timeouts": 0,
+      "n_errors": 0,
+      "mean_ms": 2031.2377713433793,
+      "min_ms": 0.010584000847302377,
+      "p50_ms": 1851.6250949996902,
+      "p90_ms": 2542.968441000994,
+      "p95_ms": 3093.6633170003915,
+      "p99_ms": 5027.688370999385,
+      "max_ms": 11596.278789998905
+    },
+    "tokens": {
+      "n_with_usage": 597,
+      "input_tokens": 578412,
+      "output_tokens": 13144,
+      "total_tokens": 591556,
+      "reasoning_tokens": 0
+    }
+  }
+}

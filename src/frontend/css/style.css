@@ -1,0 +1,7 @@
+/* FH SWF Font Overrides */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Montserrat:wght@500;700;900&display=swap');
+
+:root {
+  --pico-font-family: 'Open Sans', sans-serif !important;
+  --pico-heading-family: 'Montserrat', sans-serif !important;
+}

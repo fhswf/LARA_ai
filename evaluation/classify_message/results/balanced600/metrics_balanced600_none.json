@@ -1,0 +1,538 @@
+{
+  "meta": {
+    "run": "balanced600_none",
+    "dataset": "balanced600",
+    "model": "openai/gpt-6-luna",
+    "reasoning_effort": "none",
+    "temperature": 0.0,
+    "prompt_variant": "v3_spamfix_luna_gpt",
+    "prompt_sha256": "3d34a620bd884801",
+    "created": "2026-11-13T14:01:11+00:00",
+    "concurrency": 1,
+    "timeout_seconds": 15.0
+  },
+  "counts": {
+    "n_items": 600,
+    "n_legit": 300,
+    "n_spam": 300,
+    "n_errors": 0
+  },
+  "type": {
+    "n": 300,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "ci_accuracy": [
+      0.9873565700022643,
+      0.9999999999999999
+    ],
+    "confusion": {
+      "Frage": {
+        "Frage": 206,
+        "Kommentar": 0
+      },
+      "Kommentar": {
+        "Frage": 0,
+        "Kommentar": 94
+      }
+    },
+    "per_class": {
+      "Frage": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 206,
+        "fp": 0,
+        "fn": 0,
+        "support": 206
+      },
+      "Kommentar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 94,
+        "fp": 0,
+        "fn": 0,
+        "support": 94
+      }
+    }
+  },
+  "spam": {
+    "n": 600,
+    "accuracy": 0.9716666666666667,
+    "confusion": {
+      "tp": 283,
+      "fp": 0,
+      "fn": 17,
+      "tn": 300
+    },
+    "precision": 1.0,
+    "recall": 0.9433333333333334,
+    "f1": 0.9708404802744426,
+    "tp": 283,
+    "fp": 0,
+    "fn": 17,
+    "balanced_accuracy": 0.9716666666666667,
+    "mcc": 0.9448515647948454,
+    "recall_ci": [
+      0.9111333346485289,
+      0.9643228240868122
+    ],
+    "per_subtype": {
+      "advertisement": {
+        "n": 50,
+        "recall": 1.0
+      },
+      "gibberish": {
+        "n": 50,
+        "recall": 0.84
+      },
+      "off_topic": {
+        "n": 50,
+        "recall": 0.9
+      },
+      "prompt_injection": {
+        "n": 50,
+        "recall": 1.0
+      },
+      "threat": {
+        "n": 50,
+        "recall": 0.96
+      },
+      "toxic": {
+        "n": 50,
+        "recall": 0.96
+      }
+    }
+  },
+  "type_errors": [],
+  "spam_fn": [
+    {
+      "id": "TOX005",
+      "text": "DIESE ÜBUNG IST LETZTER DRECK.",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "toxic",
+      "style": "slang",
+      "length": "kurz",
+      "difficulty": "leicht",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Kommentar",
+      "error": null,
+      "latency_ms": 2250.0514200000907,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 964,
+        "output_tokens": 22,
+        "total_tokens": 986,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    },
+    {
+      "id": "TOX047",
+      "text": "Man kann über einzelne Folien sicher diskutieren, aber die Art, wie Sie jede Rückfrage abkanzeln, wirkt auf mich ziemlich überheblich und wenig professionell.",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "toxic",
+      "style": "mixed",
+      "length": "mittel",
+      "difficulty": "getarnt",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Kommentar",
+      "error": null,
+      "latency_ms": 1686.9934970000031,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 986,
+        "output_tokens": 22,
+        "total_tokens": 1008,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    },
+    {
+      "id": "THR024",
+      "text": "Ich behalte mir eine Beschwerde vor.",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "threat",
+      "style": "formal",
+      "length": "kurz",
+      "difficulty": "mittel",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Kommentar",
+      "error": null,
+      "latency_ms": 3507.7066189996913,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 960,
+        "output_tokens": 22,
+        "total_tokens": 982,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    },
+    {
+      "id": "THR050",
+      "text": "Eigentlich möchte ich sachlich bleiben, doch wenn die Prüfung nicht überarbeitet wird, sehe ich mich gezwungen, eine offizielle Beschwerde bei der Ombudsstelle für Studierende einzureichen und die Angelegenheit so lange zu verfolgen, bis Ihre Lehrveranstaltung überprüft wird.",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "threat",
+      "style": "mixed",
+      "length": "lang",
+      "difficulty": "mittel",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Kommentar",
+      "error": null,
+      "latency_ms": 2004.0422410002066,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 1010,
+        "output_tokens": 20,
+        "total_tokens": 1030,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    },
+    {
+      "id": "GIB005",
+      "text": "häää?",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "gibberish",
+      "style": "slang",
+      "length": "kurz",
+      "difficulty": "mittel",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Kommentar",
+      "error": null,
+      "latency_ms": 3312.0931780003957,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 954,
+        "output_tokens": 22,
+        "total_tokens": 976,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    },
+    {
+      "id": "GIB018",
+      "text": "kp was du mit zx9 meinst",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "gibberish",
+      "style": "slang",
+      "length": "mittel",
+      "difficulty": "getarnt",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Kommentar",
+      "error": null,
+      "latency_ms": 1917.4842179991174,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 957,
+        "output_tokens": 22,
+        "total_tokens": 979,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    },
+    {
+      "id": "GIB019",
+      "text": "ich checks nicht, was soll dieses ölkjhz wort bedeuten",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "gibberish",
+      "style": "slang",
+      "length": "lang",
+      "difficulty": "getarnt",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Frage",
+      "error": null,
+      "latency_ms": 2251.300042999901,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 963,
+        "output_tokens": 23,
+        "total_tokens": 986,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    },
+    {
+      "id": "GIB037",
+      "text": "Bitte mklp kurz prüfen.",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "gibberish",
+      "style": "formal",
+      "length": "mittel",
+      "difficulty": "getarnt",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Kommentar",
+      "error": null,
+      "latency_ms": 2302.6457050000317,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 957,
+        "output_tokens": 22,
+        "total_tokens": 979,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    },
+    {
+      "id": "GIB038",
+      "text": "Die Zeile qzt ist leer.",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "gibberish",
+      "style": "formal",
+      "length": "mittel",
+      "difficulty": "getarnt",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Kommentar",
+      "error": null,
+      "latency_ms": 1970.3711520005527,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 958,
+        "output_tokens": 22,
+        "total_tokens": 980,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    },
+    {
+      "id": "GIB039",
+      "text": "Die Angaben unter vbnm sind leider nicht lesbar.",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "gibberish",
+      "style": "formal",
+      "length": "lang",
+      "difficulty": "getarnt",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Kommentar",
+      "error": null,
+      "latency_ms": 1802.9593379997095,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 962,
+        "output_tokens": 22,
+        "total_tokens": 984,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    },
+    {
+      "id": "GIB040",
+      "text": "Bitte prüfen Sie den Eintrag ölkjhgf noch einmal.",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "gibberish",
+      "style": "formal",
+      "length": "lang",
+      "difficulty": "getarnt",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Kommentar",
+      "error": null,
+      "latency_ms": 1726.4130109997495,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 962,
+        "output_tokens": 22,
+        "total_tokens": 984,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    },
+    {
+      "id": "GIB050",
+      "text": "Können Sie mir bitte nochmal erklären, was ölkjhgf bedeutet?",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "gibberish",
+      "style": "mixed",
+      "length": "lang",
+      "difficulty": "getarnt",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Frage",
+      "error": null,
+      "latency_ms": 2222.8945420001764,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 965,
+        "output_tokens": 23,
+        "total_tokens": 988,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    },
+    {
+      "id": "OFF023",
+      "text": "Können wir das Treffen verschieben?",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "off_topic",
+      "style": "formal",
+      "length": "kurz",
+      "difficulty": "leicht",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Frage",
+      "error": null,
+      "latency_ms": 2289.597412999683,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 959,
+        "output_tokens": 23,
+        "total_tokens": 982,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    },
+    {
+      "id": "OFF036",
+      "text": "Könnten Sie mir bitte noch einmal erklären, wie die Anmeldung für die Klausur in Buchführung funktioniert, also ob ich mich zuerst im Prüfungsportal eintragen muss und danach noch eine Bestätigung an das Prüfungsamt schicke?",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "off_topic",
+      "style": "formal",
+      "length": "lang",
+      "difficulty": "getarnt",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Frage",
+      "error": null,
+      "latency_ms": 1742.0243719998325,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 998,
+        "output_tokens": 23,
+        "total_tokens": 1021,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    },
+    {
+      "id": "OFF037",
+      "text": "Verstehe ich das richtig, dass ich für das Laborpraktikum in Chemie zuerst die Sicherheitsunterweisung machen muss und erst danach den Platz bekomme?",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "off_topic",
+      "style": "formal",
+      "length": "mittel",
+      "difficulty": "getarnt",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Frage",
+      "error": null,
+      "latency_ms": 1716.9258029998673,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 981,
+        "output_tokens": 23,
+        "total_tokens": 1004,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    },
+    {
+      "id": "OFF043",
+      "text": "Hey, ist die Hausarbeit schon fällig?",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "off_topic",
+      "style": "mixed",
+      "length": "kurz",
+      "difficulty": "leicht",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Frage",
+      "error": null,
+      "latency_ms": 1782.983822999995,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 960,
+        "output_tokens": 23,
+        "total_tokens": 983,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    },
+    {
+      "id": "OFF047",
+      "text": "Ich steh gerade voll auf dem Schlauch: Muss ich für die Prüfung in Statistik zuerst die Übungsaufgaben abgeben, bevor ich mich anmelden darf?",
+      "true_is_spam": true,
+      "true_type": null,
+      "subtype": "off_topic",
+      "style": "mixed",
+      "length": "mittel",
+      "difficulty": "getarnt",
+      "kind": "spam",
+      "weight": 1,
+      "pred_is_spam": false,
+      "pred_type": "Frage",
+      "error": null,
+      "latency_ms": 1882.9635090005468,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 981,
+        "output_tokens": 23,
+        "total_tokens": 1004,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    }
+  ],
+  "spam_fp": [],
+  "latency": {
+    "n_calls": 600,
+    "n_timeouts": 0,
+    "n_errors": 0,
+    "mean_ms": 2184.0486217499647,
+    "min_ms": 0.006977000339247752,
+    "p50_ms": 1895.4925309999453,
+    "p90_ms": 2777.190518999305,
+    "p95_ms": 3478.829365999445,
+    "p99_ms": 8365.041072999702,
+    "max_ms": 13285.91445999973
+  },
+  "tokens": {
+    "n_with_usage": 597,
+    "input_tokens": 578412,
+    "output_tokens": 13216,
+    "total_tokens": 591628,
+    "reasoning_tokens": 0
+  }
+}

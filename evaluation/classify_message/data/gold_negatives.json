@@ -1,0 +1,2406 @@
+{
+  "version": "1.0",
+  "seed": 42,
+  "items": [
+    {
+      "id": "N001",
+      "source_id": "A_s029_m14",
+      "text": "Bitte kündigen Sie Themenwechsel deutlicher an.",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T18_b"
+    },
+    {
+      "id": "N002",
+      "source_id": "A_s009_m03",
+      "text": "Das schrittweise durchgerechnete Beispiel an der Tafel war sehr hilfreich, dadurch ist der Rechenweg endlich nachvollziehbar.",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T17_a"
+    },
+    {
+      "id": "N003",
+      "source_id": "A_s063_m28",
+      "text": "Der Stream bricht bei mir regelmäßig ab, sodass ich oft den Anschluss verliere.",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T15_b"
+    },
+    {
+      "id": "N004",
+      "source_id": "A_s014_m08",
+      "text": "Die Folien sind sehr textlastig und dadurch unübersichtlich; eine Beschränkung auf die Kernaussagen wäre besser.",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T16_a"
+    },
+    {
+      "id": "N005",
+      "source_id": "A_s072_m18",
+      "text": "Die Pausen fallen meiner Meinung nach zu kurz aus.",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T18_a"
+    },
+    {
+      "id": "N006",
+      "source_id": "A_s041_m03",
+      "text": "Die Schrift auf den Folien ist leider zu klein, besonders hinten im Raum.",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T16_b"
+    },
+    {
+      "id": "N007",
+      "source_id": "A_s070_m18",
+      "text": "Es wäre hilfreich, wenn Sie zu Beginn noch einmal kurz die zentralen Punkte der letzten Sitzung wiederholen würden.",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T14_b"
+    },
+    {
+      "id": "N008",
+      "source_id": "A_s062_m05",
+      "text": "Gewichte auf null setzen - warum funktioniert das nicht?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T06_a"
+    },
+    {
+      "id": "N009",
+      "source_id": "A_s023_m02",
+      "text": "Ich finde die Struktur der heutigen Sitzung sehr gelungen, die Inhalte bauen logisch aufeinander auf.",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T17_b"
+    },
+    {
+      "id": "N010",
+      "source_id": "A_s012_m11",
+      "text": "Ich fände es gut wenn die Hausaufgaben in der Übungsstunde besprochen werden",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T19_b"
+    },
+    {
+      "id": "N011",
+      "source_id": "A_s065_m32",
+      "text": "Ich fände es hilfreich, wenn wir in den Übungen mehr praktische Beispiele rechnen würden, da man die Theorie dadurch besser versteht.",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T19_a"
+    },
+    {
+      "id": "N012",
+      "source_id": "A_s019_m03",
+      "text": "Könnten Sie bitte ausführlich erklären, warum der Dijkstra-Algorithmus bei negativen Kantengewichten keine korrekten kürzesten Wege mehr garantiert?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T12_a"
+    },
+    {
+      "id": "N013",
+      "source_id": "A_s046_m23",
+      "text": "Könnten Sie bitte bestätigen, ob und wo die Aufzeichnungen der Vorlesung bereitgestellt werden?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T13_b"
+    },
+    {
+      "id": "N014",
+      "source_id": "A_s048_m16",
+      "text": "Könnten Sie bitte den Unterschied zwischen Precision und Recall erklären?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T05_a"
+    },
+    {
+      "id": "N015",
+      "source_id": "A_s090_m19",
+      "text": "Könnten Sie bitte den Unterschied zwischen Primärschlüssel und Kandidatenschlüssel erklären?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T09_a"
+    },
+    {
+      "id": "N016",
+      "source_id": "A_s099_m53",
+      "text": "Könnten Sie bitte den Unterschied zwischen clustered und non-clustered Indizes genauer erläutern?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T10_b"
+    },
+    {
+      "id": "N017",
+      "source_id": "A_s049_m20",
+      "text": "Könnten Sie bitte erklären, wann das DBMS einen Index verwendet?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T10_a"
+    },
+    {
+      "id": "N018",
+      "source_id": "A_s100_m48",
+      "text": "Könnten Sie bitte erklären, warum QuickSort im Worst Case eine quadratische Laufzeit hat?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T11_b"
+    },
+    {
+      "id": "N019",
+      "source_id": "A_s052_m15",
+      "text": "Könnten Sie bitte erklären, warum die Gradienten in tiefen Netzen gegen null gehen können?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T06_b"
+    },
+    {
+      "id": "N020",
+      "source_id": "A_s062_m22",
+      "text": "Könnten Sie bitte erklären, warum man die Gewichte nicht mit null initialisieren darf?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T06_a"
+    },
+    {
+      "id": "N021",
+      "source_id": "A_s054_m15",
+      "text": "Könnten Sie bitte erklären, welchen praktischen Nutzen die Normalisierung hat?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T09_b"
+    },
+    {
+      "id": "N022",
+      "source_id": "A_s083_m31",
+      "text": "Könnten Sie bitte erklären, wie k-fold Cross-Validation funktioniert?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T05_b"
+    },
+    {
+      "id": "N023",
+      "source_id": "A_s057_m32",
+      "text": "Könnten Sie bitte erklären, woran man erkennt, ob ein Sortierverfahren stabil ist?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T11_a"
+    },
+    {
+      "id": "N024",
+      "source_id": "A_s073_m21",
+      "text": "Könnten Sie bitte erklären, worin sich WHERE und HAVING unterscheiden?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T08_a"
+    },
+    {
+      "id": "N025",
+      "source_id": "A_s015_m12",
+      "text": "Könnten Sie bitte erläutern, warum ein LEFT JOIN NULL-Werte in das Ergebnis einfügt?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T08_b"
+    },
+    {
+      "id": "N026",
+      "source_id": "A_s068_m12",
+      "text": "Könnten Sie bitte noch einmal zeigen, wie man die Eigenvektoren bestimmt?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T01_a"
+    },
+    {
+      "id": "N027",
+      "source_id": "A_s043_m04",
+      "text": "Könnten Sie bitte zeigen, wie man sich bei Dijkstra die Vorgänger merkt, um später den tatsächlichen kürzesten Weg zu rekonstruieren?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T12_b"
+    },
+    {
+      "id": "N028",
+      "source_id": "A_s079_m34",
+      "text": "Leider ist die Tonqualität über das Mikrofon so schlecht, dass man dem Inhalt kaum folgen kann.",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T15_a"
+    },
+    {
+      "id": "N029",
+      "source_id": "A_s025_m14",
+      "text": "Leider kann ich dem aktuellen Tempo beim Mitschreiben kaum folgen; ich wäre für eine etwas langsamere Gangart sehr dankbar.",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T14_a"
+    },
+    {
+      "id": "N030",
+      "source_id": "A_s022_m10",
+      "text": "Müssen die Merkmale vor der PCA skaliert werden?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T02_b"
+    },
+    {
+      "id": "N031",
+      "source_id": "A_s056_m19",
+      "text": "Reduziert zusätzliches Trainingsmaterial Overfitting zuverlässig?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T04_b"
+    },
+    {
+      "id": "N032",
+      "source_id": "A_s012_m09",
+      "text": "Schön wäre es, wenn die Hausaufgaben in der Übungsstunde gemeinsam besprochen würden.",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T19_b"
+    },
+    {
+      "id": "N033",
+      "source_id": "A_s086_m33",
+      "text": "Warum benötigen Transformer eine Positionskodierung, obwohl jede Position alle anderen sehen kann?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T07_b"
+    },
+    {
+      "id": "N034",
+      "source_id": "A_s059_m21",
+      "text": "Warum verbessert Feature-Skalierung die Konvergenz des Gradientenabstiegs?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T03_b"
+    },
+    {
+      "id": "N035",
+      "source_id": "A_s039_m05",
+      "text": "Warum verwendet man in CNNs geteilte Filtergewichte statt eigener Gewichte an jeder Position?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T07_a"
+    },
+    {
+      "id": "N036",
+      "source_id": "A_s033_m13",
+      "text": "Welche Bedingung muss erfüllt sein, damit eine Matrix diagonalisierbar ist?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T01_b"
+    },
+    {
+      "id": "N037",
+      "source_id": "A_s057_m17",
+      "text": "Wie erkennt man, ob ein Sortierverfahren stabil ist? check das irgendwie ned",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T11_a"
+    },
+    {
+      "id": "N038",
+      "source_id": "A_s008_m10",
+      "text": "Wie viele Komponenten sollte man für ein Modell behalten?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T02_a"
+    },
+    {
+      "id": "N039",
+      "source_id": "A_s058_m03",
+      "text": "Woran erkennt man Overfitting im Training?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T04_a"
+    },
+    {
+      "id": "N040",
+      "source_id": "A_s017_m07",
+      "text": "Woran erkennt man, dass die Lernrate zu groß gewählt ist?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T03_a"
+    },
+    {
+      "id": "N041",
+      "source_id": "A_s014_m10",
+      "text": "also die folien sind echt ueberladen mit text, man verliert total den ueberblik beim lesen und weiss nicht wo man anfangen soll",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T16_a"
+    },
+    {
+      "id": "N042",
+      "source_id": "A_s079_m16",
+      "text": "also ueber das mikro versteht man wirklch kaum was, das is viel zu leise eingestellt, bitte mal lauter machen",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T15_a"
+    },
+    {
+      "id": "N043",
+      "source_id": "A_s061_m03",
+      "text": "auf den folien fehlen beispiele zu den formeln",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN27"
+    },
+    {
+      "id": "N044",
+      "source_id": "A_s063_m17",
+      "text": "bei mir bricht der strem andauernd ab, komm nicht durchgehend rein",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T15_b"
+    },
+    {
+      "id": "N045",
+      "source_id": "A_s030_m20",
+      "text": "bis wann geht die abgabe, reicht sonntag abend?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T13_a"
+    },
+    {
+      "id": "N046",
+      "source_id": "A_s030_m03",
+      "text": "bis wann muss das uebungsblat abgegeben sein?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T13_a"
+    },
+    {
+      "id": "N047",
+      "source_id": "A_s053_m12",
+      "text": "bitte die folien langsamer durchgehen, das tempo war heute zu hoch",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN22"
+    },
+    {
+      "id": "N048",
+      "source_id": "A_s070_m38",
+      "text": "bitte letzte woche kurz widerholen",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T14_b"
+    },
+    {
+      "id": "N049",
+      "source_id": "A_s099_m19",
+      "text": "clustered heisst die daten liegen in index reihenfolge, non clustered nur zeiger oder?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T10_b"
+    },
+    {
+      "id": "N050",
+      "source_id": "A_s099_m08",
+      "text": "clustered vs non clustered - wo liegt da der unteschied?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T10_b"
+    },
+    {
+      "id": "N051",
+      "source_id": "A_s096_m21",
+      "text": "das beispiel mit dem alltag war super erklaert",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN29"
+    },
+    {
+      "id": "N052",
+      "source_id": "A_s084_m41",
+      "text": "das mikrofon hat nach der pause nicht mehr funktioniert",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN26"
+    },
+    {
+      "id": "N053",
+      "source_id": "A_s009_m05",
+      "text": "das rechenbeispiel schritt fuer schritt an der tafel war top",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T17_a"
+    },
+    {
+      "id": "N054",
+      "source_id": "A_s009_m01",
+      "text": "das rechnbeispiel schritt fuer schritt an der tafel hat mir echt geholfen, danke",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T17_a"
+    },
+    {
+      "id": "N055",
+      "source_id": "A_s029_m09",
+      "text": "der kapitelwechsel war heute sehr abrupt",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T18_b"
+    },
+    {
+      "id": "N056",
+      "source_id": "A_s023_m12",
+      "text": "der rote faden heute war richtig gut, eins baut aufs andere auf",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T17_b"
+    },
+    {
+      "id": "N057",
+      "source_id": "A_s085_m01",
+      "text": "der ton in den videos ist leider sehr leise",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN25"
+    },
+    {
+      "id": "N058",
+      "source_id": "A_s095_m30",
+      "text": "die aufzeichnung ist teilweise schwer zu verstehen wegen dem ton",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN31"
+    },
+    {
+      "id": "N059",
+      "source_id": "A_s061_m29",
+      "text": "die beispiele in der vorlesung waren heute richtig gut",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN27"
+    },
+    {
+      "id": "N060",
+      "source_id": "A_s053_m18",
+      "text": "die folien sind manchmal schwer zu lesen weil zu viel text drauf steht",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN22"
+    },
+    {
+      "id": "N061",
+      "source_id": "A_s012_m12",
+      "text": "die hausaufgaben koennten wir gern in der uebung besprechen",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T19_b"
+    },
+    {
+      "id": "N062",
+      "source_id": "A_s029_m03",
+      "text": "die kapitelwechsel kommen oft ohne vorwarnung",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T18_b"
+    },
+    {
+      "id": "N063",
+      "source_id": "A_s038_m13",
+      "text": "die pause mitten in der uebung war unguenstig",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN30"
+    },
+    {
+      "id": "N064",
+      "source_id": "A_s066_m33",
+      "text": "die pause war heute leider viel zu kurz",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN23"
+    },
+    {
+      "id": "N065",
+      "source_id": "A_s072_m38",
+      "text": "die pausn waren heute viel zu kurz",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T18_a"
+    },
+    {
+      "id": "N066",
+      "source_id": "A_s094_m33",
+      "text": "die struktur der einheit war heute gut erkennbar",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN28"
+    },
+    {
+      "id": "N067",
+      "source_id": "A_s094_m12",
+      "text": "die struktur der folien koennte klarer sein",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN28"
+    },
+    {
+      "id": "N068",
+      "source_id": "A_s023_m06",
+      "text": "die struktur heute hat mir gut gefallen, alles baut schoen aufeinander auf",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T17_b"
+    },
+    {
+      "id": "N069",
+      "source_id": "A_s087_m45",
+      "text": "die uebungen sind super praxisnah, gerne mehr davon",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN24"
+    },
+    {
+      "id": "N070",
+      "source_id": "A_s087_m19",
+      "text": "die uebungsaufgaben wurden heute viel zu schnell besprochen",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN24"
+    },
+    {
+      "id": "N071",
+      "source_id": "A_s085_m41",
+      "text": "die videos zu den folien waeren hilfreich",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN25"
+    },
+    {
+      "id": "N072",
+      "source_id": "A_s068_m17",
+      "text": "eigenvektoren bestimmen nach eigenwerten - wie ging das nochmal?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T01_a"
+    },
+    {
+      "id": "N073",
+      "source_id": "A_s070_m30",
+      "text": "fand es gut als wir letzte woche am anfang kurz wiederholt haben, gern oefter",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T14_b"
+    },
+    {
+      "id": "N074",
+      "source_id": "A_s014_m03",
+      "text": "folien sind mir viel zu voll, weiss nie wo ich hinschauen soll",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T16_a"
+    },
+    {
+      "id": "N075",
+      "source_id": "A_s046_m10",
+      "text": "gibt es eine aufzeichnung?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T13_b"
+    },
+    {
+      "id": "N076",
+      "source_id": "A_s026_m06",
+      "text": "haengen die eigenwerte der kovarianzmatrix mit den hauptkomponenten zusammen?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN01"
+    },
+    {
+      "id": "N077",
+      "source_id": "A_s030_m17",
+      "text": "hey bis wann muss uebungsblatt 3 abgegeben werden?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T13_a"
+    },
+    {
+      "id": "N078",
+      "source_id": "A_s074_m06",
+      "text": "hilft eine lernraten anpassung gegen exploding gradients?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN05"
+    },
+    {
+      "id": "N079",
+      "source_id": "A_s056_m07",
+      "text": "hilft mehr daten mehr als regularization?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T04_b"
+    },
+    {
+      "id": "N080",
+      "source_id": "A_s056_m21",
+      "text": "hilft mehr daten sammeln immer gegen overfitting?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T04_b"
+    },
+    {
+      "id": "N081",
+      "source_id": "A_s038_m12",
+      "text": "in den uebungen fehlt mir eine kurze besprechung am ende",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN30"
+    },
+    {
+      "id": "N082",
+      "source_id": "A_s095_m11",
+      "text": "in der aufzeichnung wirkt das tempo noch schneller",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN31"
+    },
+    {
+      "id": "N083",
+      "source_id": "A_s025_m10",
+      "text": "kann dem tempho gerade nicht folgen, zum mitschreiben zu schnell",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T14_a"
+    },
+    {
+      "id": "N084",
+      "source_id": "A_s031_m04",
+      "text": "kann dijkstra auch mit einem anderen baum als heap laufen?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN17"
+    },
+    {
+      "id": "N085",
+      "source_id": "A_s064_m13",
+      "text": "kann ich den loss als metrik fuer die modellwahl nehmen?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN06"
+    },
+    {
+      "id": "N086",
+      "source_id": "A_s069_m08",
+      "text": "kann man sortieren mit weniger speicher machen?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN16"
+    },
+    {
+      "id": "N087",
+      "source_id": "A_s083_m24",
+      "text": "kannst du mir nochmal erklaeren wie k-fold cross-validation ablaeuft?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T05_b"
+    },
+    {
+      "id": "N088",
+      "source_id": "A_s080_m38",
+      "text": "kommen die evaluationsmetriken auch in der klausur vor?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN08"
+    },
+    {
+      "id": "N089",
+      "source_id": "A_s044_m16",
+      "text": "kommt die ableitung von determinanten in der klausur vor?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN02"
+    },
+    {
+      "id": "N090",
+      "source_id": "A_s015_m06",
+      "text": "left join gibt alle zeilen links zurueck und fuellt mit NULL auf oder?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T08_b"
+    },
+    {
+      "id": "N091",
+      "source_id": "A_s017_m02",
+      "text": "lernrate zu gross - was passiert?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T03_a"
+    },
+    {
+      "id": "N092",
+      "source_id": "A_s027_m18",
+      "text": "macht die datenbank bei jedem join einen index lookup?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN13"
+    },
+    {
+      "id": "N093",
+      "source_id": "A_s096_m48",
+      "text": "mehr beispiele in den uebungen waeren toll",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN29"
+    },
+    {
+      "id": "N094",
+      "source_id": "A_s065_m12",
+      "text": "mehr praxisbeispiele waeren echt gut",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T19_a"
+    },
+    {
+      "id": "N095",
+      "source_id": "A_s017_m04",
+      "text": "mein loss springt hin und her, is die lernrate zu gros?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T03_a"
+    },
+    {
+      "id": "N096",
+      "source_id": "A_s058_m06",
+      "text": "mein trainingloss is super aber test loss schlecht, is das overfittung?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T04_a"
+    },
+    {
+      "id": "N097",
+      "source_id": "A_s065_m11",
+      "text": "merh praxisbeispeile im unterricht waeren echt klasse",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T19_a"
+    },
+    {
+      "id": "N098",
+      "source_id": "A_s079_m26",
+      "text": "mikro voll leise, versteh hinten fast nichts",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T15_a"
+    },
+    {
+      "id": "N099",
+      "source_id": "A_s036_m05",
+      "text": "muss ich cnn und transformer fuer die klausur auswendig koennen?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN11"
+    },
+    {
+      "id": "N100",
+      "source_id": "A_s022_m04",
+      "text": "muss ich die daten vorher normiern oder reicht zentrieren?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T02_b"
+    },
+    {
+      "id": "N101",
+      "source_id": "A_s055_m19",
+      "text": "muss ich die kovarianzmatrix fuer pca selbst ausrechnen?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN19"
+    },
+    {
+      "id": "N102",
+      "source_id": "A_s059_m11",
+      "text": "muss ich features skalieren damit gd gut funktioniert?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T03_b"
+    },
+    {
+      "id": "N103",
+      "source_id": "A_s022_m18",
+      "text": "muss ich vor pca skalieren wenn die features verschiedene einheiten haben?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T02_b"
+    },
+    {
+      "id": "N104",
+      "source_id": "A_s084_m05",
+      "text": "nach der pause hat es kurz gedauert bis es weiterging",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN26"
+    },
+    {
+      "id": "N105",
+      "source_id": "A_s066_m02",
+      "text": "nach der pause war das tempo ploetzlich viel schneller",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "hn_pair:HN23"
+    },
+    {
+      "id": "N106",
+      "source_id": "A_s054_m23",
+      "text": "normalisieren macht man doch nur um anomalien zu vermeiden oder, und ab wann hoert man auf?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T09_b"
+    },
+    {
+      "id": "N107",
+      "source_id": "A_s072_m01",
+      "text": "pause war heute zu kurz",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T18_a"
+    },
+    {
+      "id": "N108",
+      "source_id": "A_s056_m09",
+      "text": "reicht es einfach mehr daten zu sammeln gegen overfiting?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T04_b"
+    },
+    {
+      "id": "N109",
+      "source_id": "A_s009_m09",
+      "text": "schliesse mich an, das schrittweise beispiel an der tafel war super erklaert",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T17_a"
+    },
+    {
+      "id": "N110",
+      "source_id": "A_s041_m18",
+      "text": "schrift auf den folien is echt klein geraten",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T16_b"
+    },
+    {
+      "id": "N111",
+      "source_id": "A_s041_m02",
+      "text": "schriftgroesse bitte groesser, hinten is kaum was lesbar",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T16_b"
+    },
+    {
+      "id": "N112",
+      "source_id": "A_s081_m35",
+      "text": "sollte der index genau dem schluessel der tabelle entsprechen?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN15"
+    },
+    {
+      "id": "N113",
+      "source_id": "A_s025_m04",
+      "text": "sorry aber heute is mir das echt zu zuegig, komm nicht mit",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T14_a"
+    },
+    {
+      "id": "N114",
+      "source_id": "A_s040_m03",
+      "text": "spielt die anzahl der dimensionen bei der modellwahl eine rolle?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN04"
+    },
+    {
+      "id": "N115",
+      "source_id": "A_s063_m13",
+      "text": "stream bricht die ganze zeit ab bei mir, voll nervig",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T15_b"
+    },
+    {
+      "id": "N116",
+      "source_id": "A_s022_m01",
+      "text": "vor pca skalieren - immer?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T02_b"
+    },
+    {
+      "id": "N117",
+      "source_id": "A_s049_m04",
+      "text": "wan benutzt die datenbank eigentlich einen index?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T10_a"
+    },
+    {
+      "id": "N118",
+      "source_id": "A_s049_m26",
+      "text": "wann benutzt die datenbank eigentlich einen index?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T10_a"
+    },
+    {
+      "id": "N119",
+      "source_id": "A_s033_m14",
+      "text": "wann kann man eine matrize ueberhaupt diagonalisiern?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T01_b"
+    },
+    {
+      "id": "N120",
+      "source_id": "A_s081_m22",
+      "text": "wann zerlegt man eine tabelle wegen eines zusammengesetzten schluessels?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN15"
+    },
+    {
+      "id": "N121",
+      "source_id": "A_s086_m02",
+      "text": "warum braucht der transformer positional encoding?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T07_b"
+    },
+    {
+      "id": "N122",
+      "source_id": "A_s069_m03",
+      "text": "warum braucht ein index zusaetzlichen speicherplatz?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN16"
+    },
+    {
+      "id": "N123",
+      "source_id": "A_s067_m11",
+      "text": "warum braucht jede tabelle einen primaerschluessel?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN12"
+    },
+    {
+      "id": "N124",
+      "source_id": "A_s062_m19",
+      "text": "warum darf ich die gewichte ned alle auf null setzn?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T06_a"
+    },
+    {
+      "id": "N125",
+      "source_id": "A_s019_m10",
+      "text": "warum geht dijkstra eig ned mit negativen kanten?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T12_a"
+    },
+    {
+      "id": "N126",
+      "source_id": "A_s062_m09",
+      "text": "warum geht null als startwert ned?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T06_a"
+    },
+    {
+      "id": "N127",
+      "source_id": "A_s077_m37",
+      "text": "warum hilft dropout eigentlich gegen overfitting?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN20"
+    },
+    {
+      "id": "N128",
+      "source_id": "A_s100_m21",
+      "text": "warum is quicksort im worst case eig O(n^2)?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T11_b"
+    },
+    {
+      "id": "N129",
+      "source_id": "A_s059_m20",
+      "text": "warum is skallierung fuer gd wichtig?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T03_b"
+    },
+    {
+      "id": "N130",
+      "source_id": "A_s047_m14",
+      "text": "warum ist accuracy als metrik bei unbalanced daten schlecht?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN21"
+    },
+    {
+      "id": "N131",
+      "source_id": "A_s055_m08",
+      "text": "warum ist die hesse matrix fuer das training wichtig?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN19"
+    },
+    {
+      "id": "N132",
+      "source_id": "A_s037_m06",
+      "text": "warum ist die laufzeit von quicksort im worst case quadratisch?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN14"
+    },
+    {
+      "id": "N133",
+      "source_id": "A_s045_m08",
+      "text": "warum ist heapsort im vergleich zu quicksort langsamer?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN18"
+    },
+    {
+      "id": "N134",
+      "source_id": "A_s019_m06",
+      "text": "warum klappt dijstra mit negativen kanten ned?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T12_a"
+    },
+    {
+      "id": "N135",
+      "source_id": "A_s015_m08",
+      "text": "warum kommt beim left join NULL?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T08_b"
+    },
+    {
+      "id": "N136",
+      "source_id": "A_s059_m10",
+      "text": "warum laufen optimierer mit skalierten features besser?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T03_b"
+    },
+    {
+      "id": "N137",
+      "source_id": "A_s040_m24",
+      "text": "warum reduziert pca die dimensionen der daten?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN04"
+    },
+    {
+      "id": "N138",
+      "source_id": "A_s074_m30",
+      "text": "warum regularisiert weight decay das netz so gut?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN05"
+    },
+    {
+      "id": "N139",
+      "source_id": "A_s064_m26",
+      "text": "warum schwankt meine loss kurve so stark?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN06"
+    },
+    {
+      "id": "N140",
+      "source_id": "A_s031_m07",
+      "text": "warum sind b-baeume bei datenbanken besser als binaere baeume?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN17"
+    },
+    {
+      "id": "N141",
+      "source_id": "A_s054_m07",
+      "text": "warum sollte man ueberhaupt normaliesieren?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T09_b"
+    },
+    {
+      "id": "N142",
+      "source_id": "A_s015_m11",
+      "text": "warum taucht beim left jion ploetzlich NULL auf?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T08_b"
+    },
+    {
+      "id": "N143",
+      "source_id": "A_s039_m01",
+      "text": "warum teilen sich die filter gewichte an allen positionen?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T07_a"
+    },
+    {
+      "id": "N144",
+      "source_id": "A_s052_m08",
+      "text": "warum verschwinen meine gradianten?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T06_b"
+    },
+    {
+      "id": "N145",
+      "source_id": "A_s039_m15",
+      "text": "warum werden die filter gewichte eigendlich geteilt?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T07_a"
+    },
+    {
+      "id": "N146",
+      "source_id": "A_s052_m23",
+      "text": "warum werden die gradients in tiefen netzen immer kleiner und am ende passiert fast kein update mehr?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T06_b"
+    },
+    {
+      "id": "N147",
+      "source_id": "A_s051_m08",
+      "text": "warum wird der gradient mit der lernrate multipliziert?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN10"
+    },
+    {
+      "id": "N148",
+      "source_id": "A_s100_m05",
+      "text": "warum wird quciksort im worst case quadratisch? versteh ich ned",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T11_b"
+    },
+    {
+      "id": "N149",
+      "source_id": "A_s044_m09",
+      "text": "warum zeigt die ableitung der loss funktion in richtung des gradients?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN02"
+    },
+    {
+      "id": "N150",
+      "source_id": "A_s048_m18",
+      "text": "was is der unteschied zwischen precision und recall?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T05_a"
+    },
+    {
+      "id": "N151",
+      "source_id": "A_s099_m03",
+      "text": "was is nochmal der unterschied zwischen clustered und non clustered index?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T10_b"
+    },
+    {
+      "id": "N152",
+      "source_id": "A_s071_m29",
+      "text": "was macht eine faltende schicht genau mit dem bild?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN09"
+    },
+    {
+      "id": "N153",
+      "source_id": "A_s090_m43",
+      "text": "was unterscheidet nochmal den primarschlussel vom kandidatenschlussel?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T09_a"
+    },
+    {
+      "id": "N154",
+      "source_id": "A_s048_m19",
+      "text": "was war nochmal der unterschied zwischen precision und recall?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T05_a"
+    },
+    {
+      "id": "N155",
+      "source_id": "A_s080_m28",
+      "text": "welche hilfsmittel sind in der klausur erlaubt?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN08"
+    },
+    {
+      "id": "N156",
+      "source_id": "A_s047_m13",
+      "text": "welche metrik sollte man beim training beobachten?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN21"
+    },
+    {
+      "id": "N157",
+      "source_id": "A_s068_m14",
+      "text": "wenn ich die eigenwerte hab wie komm ich auf die eigenvektoren?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T01_a"
+    },
+    {
+      "id": "N158",
+      "source_id": "A_s073_m01",
+      "text": "where vs having wo is der unterschied?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T08_a"
+    },
+    {
+      "id": "N159",
+      "source_id": "A_s026_m11",
+      "text": "wie berechne ich die eigenwerte einer 3x3 matrix?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN01"
+    },
+    {
+      "id": "N160",
+      "source_id": "A_s078_m38",
+      "text": "wie genau funktioniert die kettenregel beim backprop nochmal?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN03"
+    },
+    {
+      "id": "N161",
+      "source_id": "A_s048_m22",
+      "text": "wie gerade gefragt - precision und recall unterschied?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T05_a"
+    },
+    {
+      "id": "N162",
+      "source_id": "A_s049_m02",
+      "text": "wie gerade gefragt - wann benutzt die datenbank einen index?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T10_a"
+    },
+    {
+      "id": "N163",
+      "source_id": "A_s036_m18",
+      "text": "wie ist die klausur aufgebaut, gibt es multiple choice?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN11"
+    },
+    {
+      "id": "N164",
+      "source_id": "A_s043_m17",
+      "text": "wie krieg ich den weg selbst raus und ned nur die distanz?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T12_b"
+    },
+    {
+      "id": "N165",
+      "source_id": "A_s068_m28",
+      "text": "wie krieg ich die eigenvektoren?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T01_a"
+    },
+    {
+      "id": "N166",
+      "source_id": "A_s083_m36",
+      "text": "wie laeuft k fold cross validation?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T05_b"
+    },
+    {
+      "id": "N167",
+      "source_id": "A_s083_m13",
+      "text": "wie laueft k fold cv genau ab?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T05_b"
+    },
+    {
+      "id": "N168",
+      "source_id": "A_s093_m18",
+      "text": "wie merke ich beim training dass ich overfitte?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN07"
+    },
+    {
+      "id": "N169",
+      "source_id": "A_s043_m22",
+      "text": "wie merke ich mir den weg beim dijstra, ned nur die kosten?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T12_b"
+    },
+    {
+      "id": "N170",
+      "source_id": "A_s090_m07",
+      "text": "wie oben gefragt - kann ich einfach irgendeinen kandidatenschluessel als pk nehmen?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T09_a"
+    },
+    {
+      "id": "N171",
+      "source_id": "A_s073_m17",
+      "text": "wie oben gefragt - wann nimmt man having statt where?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T08_a"
+    },
+    {
+      "id": "N172",
+      "source_id": "A_s019_m11",
+      "text": "wie oben gefragt - warum gehen bei dijkstra keine negativen kanten?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T12_a"
+    },
+    {
+      "id": "N173",
+      "source_id": "A_s030_m07",
+      "text": "wie oben schon gefragt - abgabe bis sonntag mitternacht oder?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T13_a"
+    },
+    {
+      "id": "N174",
+      "source_id": "A_s058_m09",
+      "text": "wie oben schon gefragt - heisst ein grosser abstand zwischen train und test overfitting oder?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T04_a"
+    },
+    {
+      "id": "N175",
+      "source_id": "A_s039_m12",
+      "text": "wie oben schon gefragt - is parameter sharing der grund fuer wenige parameter?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T07_a"
+    },
+    {
+      "id": "N176",
+      "source_id": "A_s046_m07",
+      "text": "wie oben schon gefragt - landen die aufzeichnungen spaeter online?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T13_b"
+    },
+    {
+      "id": "N177",
+      "source_id": "A_s017_m13",
+      "text": "wie oben schon gefragt - springender loss heisst lernrate zu gross oder?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T03_a"
+    },
+    {
+      "id": "N178",
+      "source_id": "A_s057_m31",
+      "text": "wie oben schon gefragt - woran sieht man ob ein sortierverfahren stabil ist?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T11_a"
+    },
+    {
+      "id": "N179",
+      "source_id": "A_s008_m06",
+      "text": "wie oben schon gefragt: die anzahl der komponenten haengt doch von der varianz ab?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T02_a"
+    },
+    {
+      "id": "N180",
+      "source_id": "A_s072_m34",
+      "text": "wie oben schon gesagt - die pausen sind definitiv zu kurz",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T18_a"
+    },
+    {
+      "id": "N181",
+      "source_id": "A_s065_m22",
+      "text": "wie oben schon geschrieben, mehr praktische beispiele waeren super",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T19_a"
+    },
+    {
+      "id": "N182",
+      "source_id": "A_s033_m21",
+      "text": "wie oben schon jemand gefragt hat - ab wann is eine matrix diagonalisierbar?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T01_b"
+    },
+    {
+      "id": "N183",
+      "source_id": "A_s086_m31",
+      "text": "wie oben schon jemand gefragt hat - warum braucht attention positionen wenn sie alles sieht?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T07_b"
+    },
+    {
+      "id": "N184",
+      "source_id": "A_s029_m18",
+      "text": "wie oben schon jemand geschrieben hat - vor dem kapitelwechsel fehlt eine kurze ansage des dozenten",
+      "true_type": "Kommentar",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T18_b"
+    },
+    {
+      "id": "N185",
+      "source_id": "A_s027_m13",
+      "text": "wie schnell findet ein b-baum einen index eintrag?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN13"
+    },
+    {
+      "id": "N186",
+      "source_id": "A_s067_m04",
+      "text": "wie verbindet ein join zwei tabellen ueber den schluessel?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN12"
+    },
+    {
+      "id": "N187",
+      "source_id": "A_s008_m03",
+      "text": "wie viele komponenten behalten?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T02_a"
+    },
+    {
+      "id": "N188",
+      "source_id": "A_s071_m22",
+      "text": "wie viele neuronen pro schicht sollte man nehmen?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN09"
+    },
+    {
+      "id": "N189",
+      "source_id": "A_s008_m08",
+      "text": "wieviele komponenten brauch ich fuer 95 prozent varianz?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T02_a"
+    },
+    {
+      "id": "N190",
+      "source_id": "A_s051_m21",
+      "text": "wird der gradient beim backprop durch alle schichten gereicht?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN10"
+    },
+    {
+      "id": "N191",
+      "source_id": "A_s078_m02",
+      "text": "wird die kettenregel bei der matrixmultiplikation gebraucht?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN03"
+    },
+    {
+      "id": "N192",
+      "source_id": "A_s046_m16",
+      "text": "wird die vorlesung aufgezeichnet und wo find ich die aufnamhe?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T13_b"
+    },
+    {
+      "id": "N193",
+      "source_id": "A_s077_m01",
+      "text": "wird dropout vor oder nach der aktivierung angewendet?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN20"
+    },
+    {
+      "id": "N194",
+      "source_id": "A_s090_m29",
+      "text": "wo is der unterschied zwischen primaer und kandidatenschluessel?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T09_a"
+    },
+    {
+      "id": "N195",
+      "source_id": "A_s073_m37",
+      "text": "wo is nochmal der unteschied zwischen where und having?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T08_a"
+    },
+    {
+      "id": "N196",
+      "source_id": "A_s093_m23",
+      "text": "wofuer brauche ich ein validierungsset bei der modellwahl?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN07"
+    },
+    {
+      "id": "N197",
+      "source_id": "A_s045_m17",
+      "text": "wofuer genau braucht dijkstra einen heap?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN18"
+    },
+    {
+      "id": "N198",
+      "source_id": "A_s054_m19",
+      "text": "wofuer normalisieren ueberhaupt?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T09_b"
+    },
+    {
+      "id": "N199",
+      "source_id": "A_s033_m11",
+      "text": "woran erkenn ich ob eine matrize diagonalisierbar is?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T01_b"
+    },
+    {
+      "id": "N200",
+      "source_id": "A_s057_m03",
+      "text": "woran erkenn ich stabiles sortiern?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T11_a"
+    },
+    {
+      "id": "N201",
+      "source_id": "A_s037_m14",
+      "text": "woran erkenne ich die laufzeit einer sql abfrage?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "hn_pair:HN14"
+    },
+    {
+      "id": "N202",
+      "source_id": "A_s058_m12",
+      "text": "woran erkenne ich overfitting?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T04_a"
+    },
+    {
+      "id": "N203",
+      "source_id": "A_s086_m30",
+      "text": "wozu is positional encoding eigendlich gut?",
+      "true_type": "Frage",
+      "category": "hard_negative",
+      "note": "nd_group:ND_T07_b"
+    },
+    {
+      "id": "N204",
+      "source_id": "A_s053_m05",
+      "text": "also zusammengefasst: die abgaben laufen immer montags bis 23 uhr ueber moodle, und die aufzeichnung kommt spaeter online, richtig?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N205",
+      "source_id": "A_s042_m02",
+      "text": "Ich fände es besser, wenn Sie die Zwischenschritte nicht überspringen würden, da man sonst nur schwer folgen kann.",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N206",
+      "source_id": "A_s062_m13",
+      "text": "muss die matrix quadratisch sein?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N207",
+      "source_id": "A_s038_m18",
+      "text": "kannst du das rechnen einer pca an nem kleinen beispiel zeigen?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N208",
+      "source_id": "A_s020_m02",
+      "text": "is ein hash index bei gleichheitsabfragen wirklich schneller?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N209",
+      "source_id": "A_s062_m14",
+      "text": "char polynom gibt die eigenwerte oder?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N210",
+      "source_id": "A_s013_m08",
+      "text": "Wie wählt man den richtigen Zeitpunkt für Early Stopping?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N211",
+      "source_id": "A_s016_m12",
+      "text": "Sind die Vorlesungsaufzeichnungen dauerhaft verfügbar?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N212",
+      "source_id": "A_s055_m06",
+      "text": "was passiert wenn ich pca auf linear abhaengige daten anwende, kommen dann komponenten mit eigenwert null raus?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N213",
+      "source_id": "A_s035_m03",
+      "text": "In der Übung empfinde ich das Tempo deutlich angenehmer als in der Vorlesung.",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N214",
+      "source_id": "A_s002_m03",
+      "text": "Ich persönlich empfinde die Übungsaufgaben als etwas zu leicht.",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N215",
+      "source_id": "A_s021_m07",
+      "text": "Könnten Sie bitte den Unterschied zwischen 3NF und BCNF sowie den Grund dafür erklären?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N216",
+      "source_id": "A_s065_m08",
+      "text": "algo fuer fast sortierte daten?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N217",
+      "source_id": "A_s030_m15",
+      "text": "auc 0.5 = zufall oder?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N218",
+      "source_id": "A_s033_m06",
+      "text": "laengere pausen bitte",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N219",
+      "source_id": "A_s045_m07",
+      "text": "schliesse mich an, mehr beispiele auf den folien waeren gut",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N220",
+      "source_id": "A_s034_m18",
+      "text": "Die Zusammenfassung am Ende fand ich besonders hilfreich.",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N221",
+      "source_id": "A_s023_m04",
+      "text": "muss mal loben, die vorlesungen sind echt gut aufgebaut und die erklaerungen sitzen, weiter so, das motiviert",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N222",
+      "source_id": "A_s066_m31",
+      "text": "Wie hängen Eigenwerte und Invertierbarkeit zusammen?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N223",
+      "source_id": "A_s010_m08",
+      "text": "warum kriege ich eine hohe precision wenn ich fast nie positiv vorhersage und was bringt mir das dann ueberhaupt noch?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N224",
+      "source_id": "A_s009_m02",
+      "text": "und wann is precision wichtiger als recall?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N225",
+      "source_id": "A_s052_m01",
+      "text": "warum hilft augmentation gegen overfitting?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N226",
+      "source_id": "A_s030_m08",
+      "text": "mikrofon is heute leis",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N227",
+      "source_id": "A_s038_m09",
+      "text": "ich haette gern mehr aufgaben die so aehnlich sind wie in der klausur, dann wuesste ich besse worauf es ankommt",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N228",
+      "source_id": "A_s005_m07",
+      "text": "also mir is das tempo heute auch zu schnell",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N229",
+      "source_id": "A_s029_m19",
+      "text": "is f1 eigentlich das harmonische mittel von precision und recall?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N230",
+      "source_id": "A_s041_m23",
+      "text": "rechnet man convolution in der klausur per hand?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N231",
+      "source_id": "A_s037_m13",
+      "text": "camera zeigt nur nen kleinen ausschnit",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N232",
+      "source_id": "A_s040_m10",
+      "text": "was is low rank approximation?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N233",
+      "source_id": "A_s040_m18",
+      "text": "wenn ich pca auf train mache, muss ich dann dieselben komponenten fuer test nutzen?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N234",
+      "source_id": "A_s058_m18",
+      "text": "A hoch k = S D hoch k S hoch -1?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N235",
+      "source_id": "A_s050_m01",
+      "text": "was heisst ill conditioned?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N236",
+      "source_id": "A_s060_m06",
+      "text": "was is lasso nochmal?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N237",
+      "source_id": "A_s068_m27",
+      "text": "Könnten Sie das Thema Eigenwerte fuer die Klausur zusammenfassen?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N238",
+      "source_id": "A_s056_m02",
+      "text": "warum generalisiert ein zu komplexes modell schlecht?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N239",
+      "source_id": "A_s047_m27",
+      "text": "ich lad mir die folien immer runter aber ohne erklaerungen daneben sind sie zum wiederholen schwer zu verstehen",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N240",
+      "source_id": "A_s034_m16",
+      "text": "die vielen kleinen beispiele haben mir echt geholfen",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N241",
+      "source_id": "A_s040_m01",
+      "text": "wohin mit den flaschen negativen?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N242",
+      "source_id": "A_s071_m33",
+      "text": "Könnten Sie bitte zusammenfassen, welche Rolle Pooling-Schichten in modernen Architekturen spielen?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N243",
+      "source_id": "A_s045_m16",
+      "text": "adjazenzmatrix O(n^2) speicher oder?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N244",
+      "source_id": "A_s046_m09",
+      "text": "wie vorhin schon gesagt, ein skript waere hilfreich",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N245",
+      "source_id": "A_s058_m11",
+      "text": "was hilft noch gegen overfitting ausser mehr daten?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N246",
+      "source_id": "A_s035_m17",
+      "text": "die uebung is langsamer als die vorlesung, find ich besser",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N247",
+      "source_id": "A_s052_m04",
+      "text": "Könnten Sie bitte ein kleines Beispiel für das Relaxieren einer Kante geben?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N248",
+      "source_id": "A_s043_m18",
+      "text": "Könnten Sie bitte den Nutzen der Denormalisierung und die damit verbundenen Risiken erklären?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N249",
+      "source_id": "A_s024_m07",
+      "text": "gern mehr solche uebungsstunden",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N250",
+      "source_id": "A_s065_m13",
+      "text": "Könnten Sie bitte die Drei-Wege-Partitionierung von QuickSort erklären?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N251",
+      "source_id": "A_s017_m06",
+      "text": "erst intuition dann formal, top",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N252",
+      "source_id": "A_s035_m07",
+      "text": "was passirt wenn ich eine tabelle nicht normalisiere?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N253",
+      "source_id": "A_s040_m08",
+      "text": "die übungsaufgaben könten ruhig etwas leichter sein",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N254",
+      "source_id": "A_s039_m06",
+      "text": "schliesse mich den vorrednern an, der bezug zur klausur sollte bei den uebungsaufgaben viel deutlicher werden",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N255",
+      "source_id": "A_s006_m04",
+      "text": "bitte etwas lauter, man versteht sonst nichts",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N256",
+      "source_id": "A_s051_m22",
+      "text": "was is learning rate decay?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N257",
+      "source_id": "A_s036_m07",
+      "text": "Gern auch mal schwerere Aufgaben.",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N258",
+      "source_id": "A_s032_m02",
+      "text": "warum rechnet die convolution nur mit nachbarn und nicht mit dem ganzen bild?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N259",
+      "source_id": "A_s037_m05",
+      "text": "join auf NULL spalte - matcht das?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N260",
+      "source_id": "A_s034_m19",
+      "text": "mein modell is auf testdaten viel schlehter, was mach ich dagegen?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N261",
+      "source_id": "A_s034_m17",
+      "text": "Könnten Sie bitte erklären, warum zusätzliche Trainingsdaten Overfitting reduzieren können?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N262",
+      "source_id": "A_s037_m04",
+      "text": "wie oben gefragt - was passiert wenn rechts mehrere treffer beim left join sind?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N263",
+      "source_id": "A_s039_m14",
+      "text": "genau wie oben gesagt, ich brauche mehr praxisbeispiele",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N264",
+      "source_id": "A_s023_m07",
+      "text": "Können Sie das Konzept der Momentum-Optimierung kurz erklären?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N265",
+      "source_id": "A_s025_m07",
+      "text": "muss ich den bias auch initialisieren oder reicht es wenn der einfach auf null bleibt, weil der wird doch eh gelernt?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N266",
+      "source_id": "A_s019_m13",
+      "text": "das mikrofon knackt manchmal, das stoert ziemlich",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N267",
+      "source_id": "A_s037_m18",
+      "text": "was macht count(distinct) genau?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N268",
+      "source_id": "A_s006_m02",
+      "text": "stream haengt bei mir",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N269",
+      "source_id": "A_s010_m09",
+      "text": "siehe oben - precision vs recall?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N270",
+      "source_id": "A_s077_m40",
+      "text": "wie eben schon gefragt - wenn ich hyperparameter auf den testdaten tune is das doch leakage und die ergebnisse sind wertlos oder?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N271",
+      "source_id": "A_s058_m20",
+      "text": "weniger layer gegen overfitting?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N272",
+      "source_id": "A_s007_m04",
+      "text": "etwas langsamer waere super",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N273",
+      "source_id": "A_s038_m19",
+      "text": "pause war gut getimt",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N274",
+      "source_id": "A_s019_m04",
+      "text": "Was ist ein Validierungsset?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N275",
+      "source_id": "A_s041_m19",
+      "text": "warum is dijkstra mit nem binaeren heap schneller als die variante, die das minimum jedes mal linear sucht?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N276",
+      "source_id": "A_s059_m23",
+      "text": "Ist es üblich, die Lernrate im Verlauf des Trainings zu verkleinern?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N277",
+      "source_id": "A_s066_m20",
+      "text": "Gibt es einen schnellen Test ob eine 2x2-Matrix diagonalisierbar ist?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N278",
+      "source_id": "A_s015_m02",
+      "text": "versteh ned warum mein join ploetzlich doppelte zeilen liefert obwohl jede zeile in der tabelle nur einmal vorkommt",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N279",
+      "source_id": "A_s040_m17",
+      "text": "am ende jeder einheit waere eine kurze zusammenfassung super",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N280",
+      "source_id": "A_s031_m22",
+      "text": "was is der unterschied zwischen like 'abc%' und like '%abc' beim index?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N281",
+      "source_id": "A_s028_m04",
+      "text": "das bild friert die ganez zeit ein, muss staendig neu laden",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N282",
+      "source_id": "A_s039_m08",
+      "text": "Können Sie ein einfaches Beispiel zeigen, wie man Eigenwerte berechnet?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N283",
+      "source_id": "A_s058_m01",
+      "text": "wechsel zwischen themen wird hektisch",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N284",
+      "source_id": "A_s042_m15",
+      "text": "zeit fuer fragen kommt zu kurz",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N285",
+      "source_id": "A_s047_m26",
+      "text": "wenn ich den schwellenwert verschiebe aendern sich precision und recall - kann man den wert auch automatisch optimieren lassen?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N286",
+      "source_id": "A_s055_m16",
+      "text": "Könnten Sie bitte ein Beispiel für einen NON-EQUI JOIN geben?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N287",
+      "source_id": "A_s036_m21",
+      "text": "wie wird aus Q und K der attention score berechnet?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N288",
+      "source_id": "A_s030_m04",
+      "text": "wo finde ich die folien?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N289",
+      "source_id": "A_s070_m25",
+      "text": "is selection sort stabil?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N290",
+      "source_id": "A_s041_m01",
+      "text": "tabelle zweimal joinen - alias?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N291",
+      "source_id": "A_s047_m03",
+      "text": "was macht stratified k fold anders?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N292",
+      "source_id": "A_s035_m10",
+      "text": "farben bei den folien beissen sich",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N293",
+      "source_id": "A_s013_m03",
+      "text": "Könnten Sie ein beispiel fuer einen composite index geben?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N294",
+      "source_id": "A_s044_m06",
+      "text": "folien zu textlastig heute",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N295",
+      "source_id": "A_s032_m15",
+      "text": "ein skript waere echt gut",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N296",
+      "source_id": "A_s046_m13",
+      "text": "ab wie vielen prozent gibts den bonus?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N297",
+      "source_id": "A_s046_m24",
+      "text": "wann is deine sprechstunde, im skript steht unterschiedliches?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N298",
+      "source_id": "A_s040_m19",
+      "text": "bitte mehr markierungen auf den folien bei den wichtigen stellen",
+      "true_type": "Kommentar",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N299",
+      "source_id": "A_s054_m06",
+      "text": "wozu dient die statistik in der db?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    },
+    {
+      "id": "N300",
+      "source_id": "A_s079_m12",
+      "text": "wann senkt man den threshold?",
+      "true_type": "Frage",
+      "category": "normal",
+      "note": ""
+    }
+  ]
+}

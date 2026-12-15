@@ -1,0 +1,39 @@
+{
+  "passed": false,
+  "threshold": 0.275,
+  "min_margin": 0.03,
+  "messages": 40,
+  "types": 2,
+  "per_type": {
+    "Frage": {
+      "passed": false,
+      "within_min": 0.33298349380493164,
+      "within_pair": "DB50T_037/DB50T_041",
+      "cross_max": 0.5944242477416992,
+      "cross_pair": "DB50T_001/DB50T_023",
+      "margin": -0.2614407539367676,
+      "violations": [
+        "Frage: cross-topic pair DB50T_001/DB50T_023 has similarity 0.594424 >= threshold 0.275000",
+        "Frage: margin -0.261441 < required 0.030000 (within_min 0.332983, cross_max 0.594424)"
+      ]
+    },
+    "Kommentar": {
+      "passed": false,
+      "within_min": 0.320002019405365,
+      "within_pair": "DB50T_043/DB50T_048",
+      "cross_max": 0.473268061876297,
+      "cross_pair": "DB50T_028/DB50T_048",
+      "margin": -0.153266042470932,
+      "violations": [
+        "Kommentar: cross-topic pair DB50T_028/DB50T_048 has similarity 0.473268 >= threshold 0.275000",
+        "Kommentar: margin -0.153266 < required 0.030000 (within_min 0.320002, cross_max 0.473268)"
+      ]
+    }
+  },
+  "violations": [
+    "Frage: cross-topic pair DB50T_001/DB50T_023 has similarity 0.594424 >= threshold 0.275000",
+    "Frage: margin -0.261441 < required 0.030000 (within_min 0.332983, cross_max 0.594424)",
+    "Kommentar: cross-topic pair DB50T_028/DB50T_048 has similarity 0.473268 >= threshold 0.275000",
+    "Kommentar: margin -0.153266 < required 0.030000 (within_min 0.320002, cross_max 0.473268)"
+  ]
+}

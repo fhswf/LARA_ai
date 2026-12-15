@@ -1,0 +1,4 @@
+model,dim,peak_threshold,peak_ari,cv_mean,cv_std,mean_f1,pooled_nd_recall,pooled_hn_merge_rate,mean_clusters,rank,tie
+text-embedding-3-large,3072,0.305,0.5699,0.5905,0.0453,0.6463,0.7128,0.5806,7.25,1,False
+text-embedding-3-small,1536,0.28,0.5222,0.5343,0.0362,0.6082,0.6513,0.5484,7.30,2,False
+text-embedding-ada-002,1536,0.775,0.5036,0.5099,0.0235,0.5920,0.6821,0.5484,7.52,3,False

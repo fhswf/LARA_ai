@@ -1,0 +1,1573 @@
+{
+  "seed": 42,
+  "strata": [
+    [
+      "2-3",
+      12
+    ],
+    [
+      "4-5",
+      13
+    ],
+    [
+      "6-7",
+      12
+    ],
+    [
+      "8",
+      13
+    ]
+  ],
+  "clusters": [
+    {
+      "cluster_id": "S01_T14",
+      "session": 1,
+      "topic_id": 14,
+      "topic_label": "Vorlesungstempo",
+      "size": 3,
+      "messages": [
+        {
+          "message_id": "A_s001_m02",
+          "text": "tempo is heute echt schnell"
+        },
+        {
+          "message_id": "A_s001_m03",
+          "text": "puh das tempo heute is echt knackig, verlier staendig den anschluss"
+        },
+        {
+          "message_id": "A_s001_m06",
+          "text": "ich komm grad kaum mit"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S02_T19",
+      "session": 2,
+      "topic_id": 19,
+      "topic_label": "Übungen & Praxisbezug",
+      "size": 2,
+      "messages": [
+        {
+          "message_id": "A_s002_m03",
+          "text": "Ich persönlich empfinde die Übungsaufgaben als etwas zu leicht."
+        },
+        {
+          "message_id": "A_s002_m05",
+          "text": "mehr uebungsaufgaben waeren super"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S04_T15",
+      "session": 4,
+      "topic_id": 15,
+      "topic_label": "Akustik & Technik",
+      "size": 3,
+      "messages": [
+        {
+          "message_id": "A_s004_m03",
+          "text": "tonqualitaet gerade eher meh, bitte mal checken"
+        },
+        {
+          "message_id": "A_s004_m06",
+          "text": "Der Ton ist heute leider sehr schwer zu verstehen."
+        },
+        {
+          "message_id": "A_s004_m08",
+          "text": "lautstaerke bitte hoch"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S05_T08",
+      "session": 5,
+      "topic_id": 8,
+      "topic_label": "SQL Joins & Abfragen",
+      "size": 3,
+      "messages": [
+        {
+          "message_id": "A_s005_m01",
+          "text": "left join reicht fuer die meisten faelle oder?"
+        },
+        {
+          "message_id": "A_s005_m02",
+          "text": "hey was is nochmal genau der unterschied zwischen inner und left join?"
+        },
+        {
+          "message_id": "A_s005_m04",
+          "text": "right join = spiegel vom left join?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S05_T14",
+      "session": 5,
+      "topic_id": 14,
+      "topic_label": "Vorlesungstempo",
+      "size": 3,
+      "messages": [
+        {
+          "message_id": "A_s005_m03",
+          "text": "zu schnell grad"
+        },
+        {
+          "message_id": "A_s005_m06",
+          "text": "Das Tempo ist heute leider sehr hoch, ein etwas ruhigeres Vorgehen wäre hilfreich."
+        },
+        {
+          "message_id": "A_s005_m07",
+          "text": "also mir is das tempo heute auch zu schnell"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S06_T13",
+      "session": 6,
+      "topic_id": 13,
+      "topic_label": "Organisatorisches zur Vorlesung",
+      "size": 5,
+      "messages": [
+        {
+          "message_id": "A_s006_m01",
+          "text": "was passiert wenn ich eine woche nicht abgebe?"
+        },
+        {
+          "message_id": "A_s006_m03",
+          "text": "Wo genau werden die Übungsabgaben hochgeladen?"
+        },
+        {
+          "message_id": "A_s006_m05",
+          "text": "wie muss die abgabe heissen?"
+        },
+        {
+          "message_id": "A_s006_m06",
+          "text": "Können Sie bitte den Abgabetermin für das aktuelle Übungsblatt bestätigen?"
+        },
+        {
+          "message_id": "A_s006_m07",
+          "text": "geht abgabe auch per mail?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S06_T15",
+      "session": 6,
+      "topic_id": 15,
+      "topic_label": "Akustik & Technik",
+      "size": 3,
+      "messages": [
+        {
+          "message_id": "A_s006_m02",
+          "text": "stream haengt bei mir"
+        },
+        {
+          "message_id": "A_s006_m04",
+          "text": "bitte etwas lauter, man versteht sonst nichts"
+        },
+        {
+          "message_id": "A_s006_m08",
+          "text": "Ich fände es besser, wenn Sie in das Mikrofon etwas lauter sprechen würden, da man sonst kaum etwas versteht."
+        }
+      ]
+    },
+    {
+      "cluster_id": "S07_T14",
+      "session": 7,
+      "topic_id": 14,
+      "topic_label": "Vorlesungstempo",
+      "size": 4,
+      "messages": [
+        {
+          "message_id": "A_s007_m01",
+          "text": "Ich fände es besser, wenn Sie das Tempo an einigen Stellen etwas drosseln würden, damit man die Zwischenschritte nachvollziehen kann."
+        },
+        {
+          "message_id": "A_s007_m04",
+          "text": "etwas langsamer waere super"
+        },
+        {
+          "message_id": "A_s007_m07",
+          "text": "letzte minuten zu schnell"
+        },
+        {
+          "message_id": "A_s007_m10",
+          "text": "bitte langsamer beim mitschreiben"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S100_T02",
+      "session": 100,
+      "topic_id": 2,
+      "topic_label": "SVD & PCA",
+      "size": 6,
+      "messages": [
+        {
+          "message_id": "A_s100_m03",
+          "text": "Was ist die Konditionszahl einer Matrix?"
+        },
+        {
+          "message_id": "A_s100_m26",
+          "text": "muss ich die kovarianzmatrix selbst ausrechnen?"
+        },
+        {
+          "message_id": "A_s100_m31",
+          "text": "kannst du das rechnen einer pca an nem kleinen beispiel zeigen?"
+        },
+        {
+          "message_id": "A_s100_m37",
+          "text": "wofuer is die kovarianzmatrix gut?"
+        },
+        {
+          "message_id": "A_s100_m38",
+          "text": "wenn A rechteckig ist, wie viele singularwerte hab ich dann genau - so viele wie min(n,m) oder?"
+        },
+        {
+          "message_id": "A_s100_m55",
+          "text": "wofuer braucht man die pseudoinverse in der praxis?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S10_T05",
+      "session": 10,
+      "topic_id": 5,
+      "topic_label": "Evaluationsmetriken & Modellwahl",
+      "size": 3,
+      "messages": [
+        {
+          "message_id": "A_s010_m01",
+          "text": "Könnten Sie bitte erklären, was ein Recall von 0.8 in der Praxis bedeutet?"
+        },
+        {
+          "message_id": "A_s010_m08",
+          "text": "warum kriege ich eine hohe precision wenn ich fast nie positiv vorhersage und was bringt mir das dann ueberhaupt noch?"
+        },
+        {
+          "message_id": "A_s010_m09",
+          "text": "siehe oben - precision vs recall?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S11_T11",
+      "session": 11,
+      "topic_id": 11,
+      "topic_label": "Laufzeit & Sortieralgorithmen",
+      "size": 3,
+      "messages": [
+        {
+          "message_id": "A_s011_m02",
+          "text": "warum darf man bei der O-Notation eigentlich die konstanten Faktoren weglassen? Das erschliesst sich mir nicht ganz"
+        },
+        {
+          "message_id": "A_s011_m06",
+          "text": "Könnten Sie bitte erklären, was die O-Notation anschaulich bedeutet?"
+        },
+        {
+          "message_id": "A_s011_m12",
+          "text": "was heisst O(n) denn genau?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S13_T10",
+      "session": 13,
+      "topic_id": 10,
+      "topic_label": "Indizes & B-Bäume",
+      "size": 4,
+      "messages": [
+        {
+          "message_id": "A_s013_m02",
+          "text": "index (a,b) - nutzt der bei b allein?"
+        },
+        {
+          "message_id": "A_s013_m03",
+          "text": "Könnten Sie ein beispiel fuer einen composite index geben?"
+        },
+        {
+          "message_id": "A_s013_m04",
+          "text": "warum nur ein clustered index?"
+        },
+        {
+          "message_id": "A_s013_m06",
+          "text": "warum zaehlt die spaltenreihenfolge im composite index?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S14_T11",
+      "session": 14,
+      "topic_id": 11,
+      "topic_label": "Laufzeit & Sortieralgorithmen",
+      "size": 3,
+      "messages": [
+        {
+          "message_id": "A_s014_m05",
+          "text": "O(n log n) ist besser als O(n^2), aber wie viel macht das bei 1000 Elementen wirklich aus?"
+        },
+        {
+          "message_id": "A_s014_m06",
+          "text": "quicksort worst case nochmal?"
+        },
+        {
+          "message_id": "A_s014_m11",
+          "text": "was beduetet O(n^2) genau?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S22_T06",
+      "session": 22,
+      "topic_id": 6,
+      "topic_label": "Backprop & Netztraining",
+      "size": 5,
+      "messages": [
+        {
+          "message_id": "A_s022_m03",
+          "text": "warum killt sigmoid den gradienten?"
+        },
+        {
+          "message_id": "A_s022_m06",
+          "text": "xavier oder he - was nehm ich?"
+        },
+        {
+          "message_id": "A_s022_m09",
+          "text": "was is der unteschied zwischen xaviar und he initialisirung?"
+        },
+        {
+          "message_id": "A_s022_m12",
+          "text": "Könnten Sie bitte den Ablauf des Backward Pass Schritt für Schritt erklären?"
+        },
+        {
+          "message_id": "A_s022_m17",
+          "text": "Könnten Sie bitte erklären, warum Gewichte entgegen dem Gradienten angepasst werden?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S23_T17",
+      "session": 23,
+      "topic_id": 17,
+      "topic_label": "Lob & Beispiele",
+      "size": 8,
+      "messages": [
+        {
+          "message_id": "A_s023_m02",
+          "text": "Ich finde die Struktur der heutigen Sitzung sehr gelungen, die Inhalte bauen logisch aufeinander auf."
+        },
+        {
+          "message_id": "A_s023_m04",
+          "text": "muss mal loben, die vorlesungen sind echt gut aufgebaut und die erklaerungen sitzen, weiter so, das motiviert"
+        },
+        {
+          "message_id": "A_s023_m05",
+          "text": "Die Zwischenschritte wurden verständlich erläutert, das erleichtert das Mitrechnen."
+        },
+        {
+          "message_id": "A_s023_m06",
+          "text": "die struktur heute hat mir gut gefallen, alles baut schoen aufeinander auf"
+        },
+        {
+          "message_id": "A_s023_m11",
+          "text": "Gute Beispiele heute."
+        },
+        {
+          "message_id": "A_s023_m12",
+          "text": "der rote faden heute war richtig gut, eins baut aufs andere auf"
+        },
+        {
+          "message_id": "A_s023_m17",
+          "text": "fand gut dass du das beispiel zweimal erklaert hast"
+        },
+        {
+          "message_id": "A_s023_m18",
+          "text": "angenehm erklaert heute"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S24_T19",
+      "session": 24,
+      "topic_id": 19,
+      "topic_label": "Übungen & Praxisbezug",
+      "size": 7,
+      "messages": [
+        {
+          "message_id": "A_s024_m01",
+          "text": "aufgaben sind mir zu schwer"
+        },
+        {
+          "message_id": "A_s024_m04",
+          "text": "zu wenig praxisbeispiele bisher"
+        },
+        {
+          "message_id": "A_s024_m06",
+          "text": "Ich fände es hilfreich wenn die Aufgaben klausurnäher wären"
+        },
+        {
+          "message_id": "A_s024_m07",
+          "text": "gern mehr solche uebungsstunden"
+        },
+        {
+          "message_id": "A_s024_m09",
+          "text": "mehr aufgaben zum anwenden"
+        },
+        {
+          "message_id": "A_s024_m12",
+          "text": "Der Bezug zur Klausur könnte bei den Übungsaufgaben deutlicher herausgearbeitet werden."
+        },
+        {
+          "message_id": "A_s024_m16",
+          "text": "Ich wünsche mir mehr Aufgaben zur Klausurvorbereitung."
+        }
+      ]
+    },
+    {
+      "cluster_id": "S26_T18",
+      "session": 26,
+      "topic_id": 18,
+      "topic_label": "Pausen & Struktur",
+      "size": 3,
+      "messages": [
+        {
+          "message_id": "A_s026_m02",
+          "text": "Ich fände es hilfreich, wenn nach jedem größeren Abschnitt eine kurze Zusammenfassung käme."
+        },
+        {
+          "message_id": "A_s026_m03",
+          "text": "zu viel stoff pro block"
+        },
+        {
+          "message_id": "A_s026_m14",
+          "text": "die abschnitte sind mir oft zu lang, kurze bloecke waeren besser"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S28_T15",
+      "session": 28,
+      "topic_id": 15,
+      "topic_label": "Akustik & Technik",
+      "size": 5,
+      "messages": [
+        {
+          "message_id": "A_s028_m04",
+          "text": "das bild friert die ganez zeit ein, muss staendig neu laden"
+        },
+        {
+          "message_id": "A_s028_m05",
+          "text": "das bild is so verpixelt, kann die folien kaum lesen"
+        },
+        {
+          "message_id": "A_s028_m07",
+          "text": "ton kommt bei mir verzoegert an"
+        },
+        {
+          "message_id": "A_s028_m13",
+          "text": "die kamera quali is eher so naja, bisschen matschig"
+        },
+        {
+          "message_id": "A_s028_m18",
+          "text": "audio und video out of sync"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S30_T15",
+      "session": 30,
+      "topic_id": 15,
+      "topic_label": "Akustik & Technik",
+      "size": 4,
+      "messages": [
+        {
+          "message_id": "A_s030_m08",
+          "text": "mikrofon is heute leis"
+        },
+        {
+          "message_id": "A_s030_m13",
+          "text": "Die Verbindung ist instabil."
+        },
+        {
+          "message_id": "A_s030_m14",
+          "text": "hinten is es viel zu leise"
+        },
+        {
+          "message_id": "A_s030_m19",
+          "text": "wie oben schon geschrieben, der stream stockt dauernd"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S32_T16",
+      "session": 32,
+      "topic_id": 16,
+      "topic_label": "Folien & Material",
+      "size": 6,
+      "messages": [
+        {
+          "message_id": "A_s032_m08",
+          "text": "beispiel auf folie fehlt"
+        },
+        {
+          "message_id": "A_s032_m09",
+          "text": "Das Skript fehlt."
+        },
+        {
+          "message_id": "A_s032_m14",
+          "text": "ich faende ein skript zum nachlesen besser als nur die folien"
+        },
+        {
+          "message_id": "A_s032_m15",
+          "text": "ein skript waere echt gut"
+        },
+        {
+          "message_id": "A_s032_m17",
+          "text": "mehr beispiele auf den folien waeren gut"
+        },
+        {
+          "message_id": "A_s032_m22",
+          "text": "wie oben schon erwaehnt, ein skript waere super"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S32_T18",
+      "session": 32,
+      "topic_id": 18,
+      "topic_label": "Pausen & Struktur",
+      "size": 2,
+      "messages": [
+        {
+          "message_id": "A_s032_m06",
+          "text": "wechsel zwischen theorie und uebung oefter waere gut"
+        },
+        {
+          "message_id": "A_s032_m12",
+          "text": "die einheit war heute richtig gut durchgetaktet"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S33_T01",
+      "session": 33,
+      "topic_id": 1,
+      "topic_label": "Eigenwerte & Diagonalisierung",
+      "size": 5,
+      "messages": [
+        {
+          "message_id": "A_s033_m01",
+          "text": "versteh den unterschied zw algebraischer und geometrischer vielfachheit nicht"
+        },
+        {
+          "message_id": "A_s033_m11",
+          "text": "woran erkenn ich ob eine matrize diagonalisierbar is?"
+        },
+        {
+          "message_id": "A_s033_m13",
+          "text": "Welche Bedingung muss erfüllt sein, damit eine Matrix diagonalisierbar ist?"
+        },
+        {
+          "message_id": "A_s033_m14",
+          "text": "wann kann man eine matrize ueberhaupt diagonalisiern?"
+        },
+        {
+          "message_id": "A_s033_m21",
+          "text": "wie oben schon jemand gefragt hat - ab wann is eine matrix diagonalisierbar?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S33_T02",
+      "session": 33,
+      "topic_id": 2,
+      "topic_label": "SVD & PCA",
+      "size": 6,
+      "messages": [
+        {
+          "message_id": "A_s033_m05",
+          "text": "was is der reconstruction error?"
+        },
+        {
+          "message_id": "A_s033_m09",
+          "text": "wie gerade gefragt - kann ich pca auch nur zur visualisierung in 2d nutzen?"
+        },
+        {
+          "message_id": "A_s033_m16",
+          "text": "die komponenten sind doch nach varianz sortiert oder?"
+        },
+        {
+          "message_id": "A_s033_m17",
+          "text": "Ist PCA auch für kategoriale Merkmale geeignet?"
+        },
+        {
+          "message_id": "A_s033_m18",
+          "text": "kann ich mit svd bilder komprimieren, also low rank approximation?"
+        },
+        {
+          "message_id": "A_s033_m19",
+          "text": "wann ist pca keine gute idee?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S35_T09",
+      "session": 35,
+      "topic_id": 9,
+      "topic_label": "Normalformen & Schlüssel",
+      "size": 8,
+      "messages": [
+        {
+          "message_id": "A_s035_m02",
+          "text": "normalisieren = nur zerlegen?"
+        },
+        {
+          "message_id": "A_s035_m07",
+          "text": "was passirt wenn ich eine tabelle nicht normalisiere?"
+        },
+        {
+          "message_id": "A_s035_m08",
+          "text": "erst 1nf dann 2nf dann 3nf - immer in der reihenfolge?"
+        },
+        {
+          "message_id": "A_s035_m13",
+          "text": "wie zerlege ich eine tabelle mit zusammengesetztem pk in 2NF?"
+        },
+        {
+          "message_id": "A_s035_m14",
+          "text": "Könnten Sie bitte die Schritte von der ersten bis zur dritten Normalform zusammenfassen?"
+        },
+        {
+          "message_id": "A_s035_m15",
+          "text": "3NF merkregel nochmal?"
+        },
+        {
+          "message_id": "A_s035_m16",
+          "text": "merkregel fuer 3NF: jedes nichtschluesselattribut haengt direkt vom schluessel ab oder?"
+        },
+        {
+          "message_id": "A_s035_m20",
+          "text": "was zaehlt als nichtschluesselattribut?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S35_T15",
+      "session": 35,
+      "topic_id": 15,
+      "topic_label": "Akustik & Technik",
+      "size": 2,
+      "messages": [
+        {
+          "message_id": "A_s035_m09",
+          "text": "ich versteh zuhause ueber den stream kaum was, der ton is leise und dann bricht es immer wieder ab"
+        },
+        {
+          "message_id": "A_s035_m19",
+          "text": "schliesse mich an, ton is heute wirklich schlecht"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S36_T07",
+      "session": 36,
+      "topic_id": 7,
+      "topic_label": "CNN & Transformer",
+      "size": 8,
+      "messages": [
+        {
+          "message_id": "A_s036_m02",
+          "text": "Was passiert, wenn man Transformer ohne Positionskodierung trainiert?"
+        },
+        {
+          "message_id": "A_s036_m03",
+          "text": "was is ein token?"
+        },
+        {
+          "message_id": "A_s036_m05",
+          "text": "muss ich cnn und transformer fuer die klausur auswendig koennen?"
+        },
+        {
+          "message_id": "A_s036_m08",
+          "text": "attention heisst jeder schaut auf jeden oder?"
+        },
+        {
+          "message_id": "A_s036_m11",
+          "text": "Könnten Sie bitte den Ablauf von Self-Attention mit Query, Key und Value Schritt für Schritt erklären?"
+        },
+        {
+          "message_id": "A_s036_m13",
+          "text": "wozu dienen Q K V?"
+        },
+        {
+          "message_id": "A_s036_m16",
+          "text": "warum skaliert man die attachtion scores mit wurzel dk?"
+        },
+        {
+          "message_id": "A_s036_m21",
+          "text": "wie wird aus Q und K der attention score berechnet?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S36_T13",
+      "session": 36,
+      "topic_id": 13,
+      "topic_label": "Organisatorisches zur Vorlesung",
+      "size": 5,
+      "messages": [
+        {
+          "message_id": "A_s036_m12",
+          "text": "welche hilfsmittel sind erlaubt, taschenrechner?"
+        },
+        {
+          "message_id": "A_s036_m14",
+          "text": "open book oder geschlossen?"
+        },
+        {
+          "message_id": "A_s036_m18",
+          "text": "wie ist die klausur aufgebaut, gibt es multiple choice?"
+        },
+        {
+          "message_id": "A_s036_m19",
+          "text": "Muss ich mich zur Vorlesung anmelden oder passiert das automatisch?"
+        },
+        {
+          "message_id": "A_s036_m20",
+          "text": "wo findet die klausur statt, gleicher raum wie vorlesung?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S40_T02",
+      "session": 40,
+      "topic_id": 2,
+      "topic_label": "SVD & PCA",
+      "size": 6,
+      "messages": [
+        {
+          "message_id": "A_s040_m09",
+          "text": "die hauptcomponenten sind die richtungen mit der groessten varianz oder?"
+        },
+        {
+          "message_id": "A_s040_m10",
+          "text": "was is low rank approximation?"
+        },
+        {
+          "message_id": "A_s040_m11",
+          "text": "warum sind komponenten orthogonal?"
+        },
+        {
+          "message_id": "A_s040_m14",
+          "text": "Können Hauptkomponenten negativ sein und wie interpretiert man das?"
+        },
+        {
+          "message_id": "A_s040_m18",
+          "text": "wenn ich pca auf train mache, muss ich dann dieselben komponenten fuer test nutzen?"
+        },
+        {
+          "message_id": "A_s040_m24",
+          "text": "warum reduziert pca die dimensionen der daten?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S42_T01",
+      "session": 42,
+      "topic_id": 1,
+      "topic_label": "Eigenwerte & Diagonalisierung",
+      "size": 4,
+      "messages": [
+        {
+          "message_id": "A_s042_m04",
+          "text": "wie gerade gefragt - wie normalisiere ich eigenvektoren richtig?"
+        },
+        {
+          "message_id": "A_s042_m14",
+          "text": "muss ich die eigenvektoren fuer die diagonalmatrix normalisiern?"
+        },
+        {
+          "message_id": "A_s042_m20",
+          "text": "Kann eine Matrix mit doppeltem Eigenwert trotzdem diagonalisierbar sein?"
+        },
+        {
+          "message_id": "A_s042_m21",
+          "text": "was passiert bei einer doppelten nullstelle im char polynom?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S46_T16",
+      "session": 46,
+      "topic_id": 16,
+      "topic_label": "Folien & Material",
+      "size": 6,
+      "messages": [
+        {
+          "message_id": "A_s046_m04",
+          "text": "die abbildungen auf den folien sind oft zu klein"
+        },
+        {
+          "message_id": "A_s046_m05",
+          "text": "markierungen feheln"
+        },
+        {
+          "message_id": "A_s046_m06",
+          "text": "mehr uebungsmateiral waere echt hilfreich fuer die klausurvorbereitung"
+        },
+        {
+          "message_id": "A_s046_m09",
+          "text": "wie vorhin schon gesagt, ein skript waere hilfreich"
+        },
+        {
+          "message_id": "A_s046_m15",
+          "text": "wichtige sachen koennten markiert werden auf den folien"
+        },
+        {
+          "message_id": "A_s046_m28",
+          "text": "Eine kompakte Zusammenfassung am Kapitelende wäre sehr hilfreich."
+        }
+      ]
+    },
+    {
+      "cluster_id": "S49_T13",
+      "session": 49,
+      "topic_id": 13,
+      "topic_label": "Organisatorisches zur Vorlesung",
+      "size": 6,
+      "messages": [
+        {
+          "message_id": "A_s049_m03",
+          "text": "kann ich ein verpasstes blatt nachreichen?"
+        },
+        {
+          "message_id": "A_s049_m09",
+          "text": "kommt die aufnahme auch mit video?"
+        },
+        {
+          "message_id": "A_s049_m14",
+          "text": "was is bei kranmeldung?"
+        },
+        {
+          "message_id": "A_s049_m16",
+          "text": "kann ich die uebungsgruppe wechseln?"
+        },
+        {
+          "message_id": "A_s049_m17",
+          "text": "Ist ein Wechsel der Übungsgruppe noch möglich?"
+        },
+        {
+          "message_id": "A_s049_m27",
+          "text": "Bieten Sie eine Fragestunde vor der Klausur an?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S53_T14",
+      "session": 53,
+      "topic_id": 14,
+      "topic_label": "Vorlesungstempo",
+      "size": 5,
+      "messages": [
+        {
+          "message_id": "A_s053_m08",
+          "text": "schliesse mich den vorrednern an, tempo is heute zu schnell"
+        },
+        {
+          "message_id": "A_s053_m11",
+          "text": "nach der pause direkt vollgas"
+        },
+        {
+          "message_id": "A_s053_m12",
+          "text": "bitte die folien langsamer durchgehen, das tempo war heute zu hoch"
+        },
+        {
+          "message_id": "A_s053_m17",
+          "text": "wenn neue fachbegriffe kommen gehts mir zu schnell"
+        },
+        {
+          "message_id": "A_s053_m23",
+          "text": "tempo passt heute"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S54_T14",
+      "session": 54,
+      "topic_id": 14,
+      "topic_label": "Vorlesungstempo",
+      "size": 4,
+      "messages": [
+        {
+          "message_id": "A_s054_m03",
+          "text": "wie oben schon erwaehnt wurde, am ende wird das tempo immer schneller"
+        },
+        {
+          "message_id": "A_s054_m14",
+          "text": "nach pause zu scnhell weiter"
+        },
+        {
+          "message_id": "A_s054_m26",
+          "text": "die letzten beispile gingen mir zu schnell"
+        },
+        {
+          "message_id": "A_s054_m30",
+          "text": "ich hab das gefuehl dass das tempo in den letzten vorlesungen immer weiter angezogen wurde, das macht es schwer dranzubleiben"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S55_T08",
+      "session": 55,
+      "topic_id": 8,
+      "topic_label": "SQL Joins & Abfragen",
+      "size": 7,
+      "messages": [
+        {
+          "message_id": "A_s055_m02",
+          "text": "wird order by vor oder nach limit ausgewertet?"
+        },
+        {
+          "message_id": "A_s055_m04",
+          "text": "was is der unterschid zwischen join und union?"
+        },
+        {
+          "message_id": "A_s055_m14",
+          "text": "having count > 1 - wie schreib ich das?"
+        },
+        {
+          "message_id": "A_s055_m16",
+          "text": "Könnten Sie bitte ein Beispiel für einen NON-EQUI JOIN geben?"
+        },
+        {
+          "message_id": "A_s055_m20",
+          "text": "order by kommt ganz zum schluss oder?"
+        },
+        {
+          "message_id": "A_s055_m21",
+          "text": "is ein join immer schneller als ne subquery?"
+        },
+        {
+          "message_id": "A_s055_m23",
+          "text": "Könnten Sie bitte erklären, was bei ORDER BY mit NULL-Werten passiert?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S62_T18",
+      "session": 62,
+      "topic_id": 18,
+      "topic_label": "Pausen & Struktur",
+      "size": 8,
+      "messages": [
+        {
+          "message_id": "A_s062_m04",
+          "text": "agenda hat gefehlt heute"
+        },
+        {
+          "message_id": "A_s062_m07",
+          "text": "pause nach der haelfte am besten"
+        },
+        {
+          "message_id": "A_s062_m11",
+          "text": "ich verliere manchmal den faden wenn es schnell weitergeht"
+        },
+        {
+          "message_id": "A_s062_m23",
+          "text": "die doppelstunde ohne unterbrechung is echt lang"
+        },
+        {
+          "message_id": "A_s062_m24",
+          "text": "wechsel zwischen theorie und uebung oefter waere gut"
+        },
+        {
+          "message_id": "A_s062_m25",
+          "text": "bei den uebungen am ende wird die zeit immer knapp, das koennte man deutlich besser einplanen"
+        },
+        {
+          "message_id": "A_s062_m28",
+          "text": "die strukur der einheit war heute richtig gut durchdacht"
+        },
+        {
+          "message_id": "A_s062_m29",
+          "text": "Ein klarer Fahrplan für jede Einheit wäre wünschenswert."
+        }
+      ]
+    },
+    {
+      "cluster_id": "S63_T19",
+      "session": 63,
+      "topic_id": 19,
+      "topic_label": "Übungen & Praxisbezug",
+      "size": 5,
+      "messages": [
+        {
+          "message_id": "A_s063_m05",
+          "text": "sehe ich auch so, mehr praxis"
+        },
+        {
+          "message_id": "A_s063_m09",
+          "text": "ich wuerde mir wuenschen dass die uebungsaufgaben noch staerker zeigen wofuer man das spaeter im beruf braucht"
+        },
+        {
+          "message_id": "A_s063_m11",
+          "text": "ich fands super dass heute mal ein richtiges anwendungsbeispiel kam, solche praktischen sachen gerne oefter einbauen"
+        },
+        {
+          "message_id": "A_s063_m15",
+          "text": "wie schon mehrfach angesprochen, ich wuensche mir mehr aufgaben mit klausurbezug und praxisbeispielen"
+        },
+        {
+          "message_id": "A_s063_m26",
+          "text": "mehr uebungsaufgaben waeren super"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S70_T14",
+      "session": 70,
+      "topic_id": 14,
+      "topic_label": "Vorlesungstempo",
+      "size": 8,
+      "messages": [
+        {
+          "message_id": "A_s070_m06",
+          "text": "mehr zeit fuer rueckfragen am ende"
+        },
+        {
+          "message_id": "A_s070_m13",
+          "text": "zeit fuer fragen kommt zu kurz"
+        },
+        {
+          "message_id": "A_s070_m16",
+          "text": "Für Fragen wäre etwas mehr Zeit im Ablauf wünschenswert."
+        },
+        {
+          "message_id": "A_s070_m18",
+          "text": "Es wäre hilfreich, wenn Sie zu Beginn noch einmal kurz die zentralen Punkte der letzten Sitzung wiederholen würden."
+        },
+        {
+          "message_id": "A_s070_m22",
+          "text": "am ende wirds immer schneller"
+        },
+        {
+          "message_id": "A_s070_m26",
+          "text": "mehr zeit fuer fragen waere gut, oft bleibt nur eine minute"
+        },
+        {
+          "message_id": "A_s070_m30",
+          "text": "fand es gut als wir letzte woche am anfang kurz wiederholt haben, gern oefter"
+        },
+        {
+          "message_id": "A_s070_m38",
+          "text": "bitte letzte woche kurz widerholen"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S71_T07",
+      "session": 71,
+      "topic_id": 7,
+      "topic_label": "CNN & Transformer",
+      "size": 8,
+      "messages": [
+        {
+          "message_id": "A_s071_m10",
+          "text": "warum sind transformer so gross?"
+        },
+        {
+          "message_id": "A_s071_m14",
+          "text": "was is der unterschied zwischen self attention und cross attention, kommt cross attention auch in der klausur?"
+        },
+        {
+          "message_id": "A_s071_m16",
+          "text": "kann man pooling auch weglassen?"
+        },
+        {
+          "message_id": "A_s071_m19",
+          "text": "Was ist der Unterschied zwischen lokaler Faltung und globaler Attention?"
+        },
+        {
+          "message_id": "A_s071_m27",
+          "text": "kommt vision transformer in der klausur?"
+        },
+        {
+          "message_id": "A_s071_m29",
+          "text": "was macht eine faltende schicht genau mit dem bild?"
+        },
+        {
+          "message_id": "A_s071_m33",
+          "text": "Könnten Sie bitte zusammenfassen, welche Rolle Pooling-Schichten in modernen Architekturen spielen?"
+        },
+        {
+          "message_id": "A_s071_m34",
+          "text": "verbindet man cnn und transformer irgendwie?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S73_T12",
+      "session": 73,
+      "topic_id": 12,
+      "topic_label": "Graphen & Dijkstra",
+      "size": 8,
+      "messages": [
+        {
+          "message_id": "A_s073_m05",
+          "text": "Könnten Sie bitte erklären, wie sich Dijkstra von BFS unterscheidet, wenn alle Kantengewichte genau eins betragen?"
+        },
+        {
+          "message_id": "A_s073_m06",
+          "text": "Könnten Sie bitte erklären, warum DFS mit Rekursion bei großen Graphen scheitern kann?"
+        },
+        {
+          "message_id": "A_s073_m07",
+          "text": "muss ich fuer bfs immer bei nem startknoten anfangen?"
+        },
+        {
+          "message_id": "A_s073_m18",
+          "text": "beim dijkstra initialisiere ich alle distanzen mit unendlich oder?"
+        },
+        {
+          "message_id": "A_s073_m28",
+          "text": "ich checks ned mit dem mehrfach besuchen: warum kann ein knoten im heap zweimal drin sein wenn ich beim entspannen ne bessere distanz finde?"
+        },
+        {
+          "message_id": "A_s073_m30",
+          "text": "wann is ein graph zusammenhaengend?"
+        },
+        {
+          "message_id": "A_s073_m32",
+          "text": "wie gerade besprochen - macht die reihenfolge im heap bei gleichen distanzen was aus?"
+        },
+        {
+          "message_id": "A_s073_m35",
+          "text": "dfs rekursiv oder mit stack?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S77_T18",
+      "session": 77,
+      "topic_id": 18,
+      "topic_label": "Pausen & Struktur",
+      "size": 8,
+      "messages": [
+        {
+          "message_id": "A_s077_m04",
+          "text": "Es wäre hilfreich, wenn zu Beginn jeder Einheit die geplanten Inhalte kurz vorgestellt würden."
+        },
+        {
+          "message_id": "A_s077_m07",
+          "text": "wie oben schon gesagt - die einheiten brauchen eine klare struktur mit sichtbaren uebergaengen"
+        },
+        {
+          "message_id": "A_s077_m08",
+          "text": "pause war gut getimt"
+        },
+        {
+          "message_id": "A_s077_m12",
+          "text": "dem ablauf heute war schwer zu folgen"
+        },
+        {
+          "message_id": "A_s077_m22",
+          "text": "die pause nach 60 minuten war perfekt"
+        },
+        {
+          "message_id": "A_s077_m35",
+          "text": "die reihenfolge der kapitel war heute logisch"
+        },
+        {
+          "message_id": "A_s077_m38",
+          "text": "eher zwei kurze pausen als eine lange"
+        },
+        {
+          "message_id": "A_s077_m39",
+          "text": "rueckblick auf letzte woche am anfang fehlt"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S82_T04",
+      "session": 82,
+      "topic_id": 4,
+      "topic_label": "Overfitting & Regularisierung",
+      "size": 7,
+      "messages": [
+        {
+          "message_id": "A_s082_m02",
+          "text": "weniger layer gegen overfitting?"
+        },
+        {
+          "message_id": "A_s082_m21",
+          "text": "is early stopping klausurrelevant?"
+        },
+        {
+          "message_id": "A_s082_m22",
+          "text": "was hilft noch gegen overfitting ausser mehr daten?"
+        },
+        {
+          "message_id": "A_s082_m25",
+          "text": "Könnten Sie bitte zusammenfassen, welche Regularisierungstechniken es in der Vorlesung gibt?"
+        },
+        {
+          "message_id": "A_s082_m28",
+          "text": "wie waehlt man die dropout rate ueberhaubt?"
+        },
+        {
+          "message_id": "A_s082_m38",
+          "text": "in der vorlesung kam bias variance tradeoff, worum gehts da genau?"
+        },
+        {
+          "message_id": "A_s082_m42",
+          "text": "wie oben schon gefragt - is dropout im prinzip auch regularisierung?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S83_T01",
+      "session": 83,
+      "topic_id": 1,
+      "topic_label": "Eigenwerte & Diagonalisierung",
+      "size": 8,
+      "messages": [
+        {
+          "message_id": "A_s083_m01",
+          "text": "was is eine transformationsmatrix?"
+        },
+        {
+          "message_id": "A_s083_m05",
+          "text": "dreiecksmatrizen - eigenwerte ablesen?"
+        },
+        {
+          "message_id": "A_s083_m08",
+          "text": "eigenraum = kern von A - lambda I?"
+        },
+        {
+          "message_id": "A_s083_m10",
+          "text": "warum heisst das char polynom?"
+        },
+        {
+          "message_id": "A_s083_m11",
+          "text": "Wie prüft man Diagonalisierbarkeit?"
+        },
+        {
+          "message_id": "A_s083_m26",
+          "text": "S hoch -1 A S gleich D, oder?"
+        },
+        {
+          "message_id": "A_s083_m32",
+          "text": "selbe frage wie gerade - wie berechnet man den eigenraum nochmal?"
+        },
+        {
+          "message_id": "A_s083_m38",
+          "text": "wenn die geometrische vielfachheit kleiner is als die algebraische fehlen eigenvektoren und sie is nicht diagonalisierbar oder?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S84_T16",
+      "session": 84,
+      "topic_id": 16,
+      "topic_label": "Folien & Material",
+      "size": 5,
+      "messages": [
+        {
+          "message_id": "A_s084_m09",
+          "text": "ich faende ein skript zum nachlesen besser als nur die folien"
+        },
+        {
+          "message_id": "A_s084_m12",
+          "text": "die fohlen sind schwer zu lesen"
+        },
+        {
+          "message_id": "A_s084_m15",
+          "text": "waere gut wenn die wichtigsten punkte auf den folien stehen, der rest kann ins skript"
+        },
+        {
+          "message_id": "A_s084_m38",
+          "text": "skript waere hilfreich"
+        },
+        {
+          "message_id": "A_s084_m42",
+          "text": "manche folien sind layoutmaessig etwas schwer zu erfassen"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S87_T08",
+      "session": 87,
+      "topic_id": 8,
+      "topic_label": "SQL Joins & Abfragen",
+      "size": 8,
+      "messages": [
+        {
+          "message_id": "A_s087_m07",
+          "text": "wie gerade gefragt - warum gibt sum() eigentlich NULL zurueck wenn in der spalte alle werte NULL sind?"
+        },
+        {
+          "message_id": "A_s087_m09",
+          "text": "count(*) vs count(spalte) unterschied?"
+        },
+        {
+          "message_id": "A_s087_m14",
+          "text": "kommt HAVING vor oder nach ORDER BY in der ausfuerung?"
+        },
+        {
+          "message_id": "A_s087_m16",
+          "text": "Könnten Sie bitte zeigen, wie man ein kartesisches Produkt vermeidet?"
+        },
+        {
+          "message_id": "A_s087_m34",
+          "text": "zählt count(*) eigentlich auch zeilen mit, in denen eine spalte NULL ist, oder muss ich das anders machen?"
+        },
+        {
+          "message_id": "A_s087_m37",
+          "text": "was is ein cross join?"
+        },
+        {
+          "message_id": "A_s087_m40",
+          "text": "Könnten Sie bitte erklären, was passiert, wenn man Aggregate ohne GROUP BY verwendet?"
+        },
+        {
+          "message_id": "A_s087_m42",
+          "text": "in welcher reihenfolge wird ne sql abfrage eigentlich ausgefuehrt?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S88_T10",
+      "session": 88,
+      "topic_id": 10,
+      "topic_label": "Indizes & B-Bäume",
+      "size": 7,
+      "messages": [
+        {
+          "message_id": "A_s088_m06",
+          "text": "Könnten Sie bitte erklären, warum bei sehr kleinen Tabellen kein Index genutzt wird?"
+        },
+        {
+          "message_id": "A_s088_m08",
+          "text": "wie fiele non clustered indizes sind moeglich?"
+        },
+        {
+          "message_id": "A_s088_m09",
+          "text": "was is ein clustered index?"
+        },
+        {
+          "message_id": "A_s088_m14",
+          "text": "warum nur ein clustered index?"
+        },
+        {
+          "message_id": "A_s088_m26",
+          "text": "kann ich den clustered index einer tabelle wechseln?"
+        },
+        {
+          "message_id": "A_s088_m33",
+          "text": "warum zaehlt die spaltenreihenfolge im composite index?"
+        },
+        {
+          "message_id": "A_s088_m37",
+          "text": "warum wird mein index ned benutzt?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S91_T14",
+      "session": 91,
+      "topic_id": 14,
+      "topic_label": "Vorlesungstempo",
+      "size": 7,
+      "messages": [
+        {
+          "message_id": "A_s091_m06",
+          "text": "letzte minuten zu schnell"
+        },
+        {
+          "message_id": "A_s091_m12",
+          "text": "wie gerade schon geschrieben wurde, tempo is heute zu hoch"
+        },
+        {
+          "message_id": "A_s091_m16",
+          "text": "Bei neuen Themen wäre es besser, das Tempo bewusst etwas zu verringern."
+        },
+        {
+          "message_id": "A_s091_m26",
+          "text": "temppo heute viel zu hoch"
+        },
+        {
+          "message_id": "A_s091_m27",
+          "text": "vorhin war das tempo besser"
+        },
+        {
+          "message_id": "A_s091_m35",
+          "text": "mehr wiederholung waere nice"
+        },
+        {
+          "message_id": "A_s091_m41",
+          "text": "zu viele neue sachen auf einmal, das is echt viel"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S94_T18",
+      "session": 94,
+      "topic_id": 18,
+      "topic_label": "Pausen & Struktur",
+      "size": 8,
+      "messages": [
+        {
+          "message_id": "A_s094_m05",
+          "text": "pausenzeit ist ok so"
+        },
+        {
+          "message_id": "A_s094_m08",
+          "text": "Die Aufteilung der Doppelstunde in klar erkennbare Abschnitte mit Übergängen hat heute gut funktioniert."
+        },
+        {
+          "message_id": "A_s094_m09",
+          "text": "der ablauf wirkt manchmal ungeplant"
+        },
+        {
+          "message_id": "A_s094_m20",
+          "text": "die pause nach 60 minuten war perfekt"
+        },
+        {
+          "message_id": "A_s094_m33",
+          "text": "die struktur der einheit war heute gut erkennbar"
+        },
+        {
+          "message_id": "A_s094_m34",
+          "text": "die bloecke sind manchmal zu lang am stueck"
+        },
+        {
+          "message_id": "A_s094_m36",
+          "text": "laengere pausen bitte"
+        },
+        {
+          "message_id": "A_s094_m44",
+          "text": "dem ablauf heute war schwer zu folgen"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S95_T03",
+      "session": 95,
+      "topic_id": 3,
+      "topic_label": "Gradient Descent & Loss-Funktionen",
+      "size": 8,
+      "messages": [
+        {
+          "message_id": "A_s095_m07",
+          "text": "lernrate 0.01 als default ok?"
+        },
+        {
+          "message_id": "A_s095_m08",
+          "text": "wie berechne ich den gradianten von x hoch 2?"
+        },
+        {
+          "message_id": "A_s095_m12",
+          "text": "zeigt der gradient immer in richtung des steilsten abstiegs?"
+        },
+        {
+          "message_id": "A_s095_m14",
+          "text": "kannst du das update bei gd an nem mini beispiel vorrechnen?"
+        },
+        {
+          "message_id": "A_s095_m16",
+          "text": "Könnten Sie bitte erklären, warum neuronale Netze im Gegensatz zur linearen Regression nicht konvex sind?"
+        },
+        {
+          "message_id": "A_s095_m35",
+          "text": "muss die funktion konvex sein fuer gd?"
+        },
+        {
+          "message_id": "A_s095_m45",
+          "text": "was is ein konvexes problem?"
+        },
+        {
+          "message_id": "A_s095_m52",
+          "text": "warum is lineare regression konvex und neurale netze nicht?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S97_T04",
+      "session": 97,
+      "topic_id": 4,
+      "topic_label": "Overfitting & Regularisierung",
+      "size": 7,
+      "messages": [
+        {
+          "message_id": "A_s097_m01",
+          "text": "Ist Weight Decay dasselbe wie L2-Regularisierung?"
+        },
+        {
+          "message_id": "A_s097_m13",
+          "text": "was is schlimmer, overfitting oder underfitting - oder ist das je nach anwendung unterschiedlich?"
+        },
+        {
+          "message_id": "A_s097_m19",
+          "text": "wie waehle ich den wert fuer alpha beim regularisieren?"
+        },
+        {
+          "message_id": "A_s097_m24",
+          "text": "kann ein modell zu einfach sein?"
+        },
+        {
+          "message_id": "A_s097_m27",
+          "text": "was macht alpha bei ridge?"
+        },
+        {
+          "message_id": "A_s097_m31",
+          "text": "was is weight decay?"
+        },
+        {
+          "message_id": "A_s097_m55",
+          "text": "was passiert wenn ich zu viele parameter hab?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "S98_T06",
+      "session": 98,
+      "topic_id": 6,
+      "topic_label": "Backprop & Netztraining",
+      "size": 8,
+      "messages": [
+        {
+          "message_id": "A_s098_m07",
+          "text": "was is der unteschied zwischen xaviar und he initialisirung?"
+        },
+        {
+          "message_id": "A_s098_m09",
+          "text": "ich versteh den ablauf vom backward pass ned ganz - erst durchs netz nach vorne, dann rueckwaerts die ableitungen und am ende alle gewichte anpassen, oder?"
+        },
+        {
+          "message_id": "A_s098_m25",
+          "text": "leaky relu - was bringt das?"
+        },
+        {
+          "message_id": "A_s098_m26",
+          "text": "wie viele epochen braucht man so?"
+        },
+        {
+          "message_id": "A_s098_m32",
+          "text": "xavier oder he - was nehm ich?"
+        },
+        {
+          "message_id": "A_s098_m49",
+          "text": "Kannst du bitte nochmal den Unterschied zwischen Epoche und Batch erklaeren?"
+        },
+        {
+          "message_id": "A_s098_m56",
+          "text": "warum killt sigmoid den gradienten?"
+        },
+        {
+          "message_id": "A_s098_m57",
+          "text": "muss ich den bias auch initialisieren oder reicht es wenn der einfach auf null bleibt, weil der wird doch eh gelernt?"
+        }
+      ]
+    }
+  ]
+}

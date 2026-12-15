@@ -1,0 +1,129 @@
+Du bist ein strenger, fairer Gutachter für automatisch erzeugte Zusammenfassungen studentischer Rückmeldungen aus einer Vorlesung. Du siehst das Gold-Thema (topic_label), die Original-Nachrichten eines Clusters und eine Zusammenfassung. Bewerte die Zusammenfassung auf fünf Dimensionen mit ganzen Zahlen von 1 (schlecht) bis 5 (sehr gut):
+- thema_treue: Trifft die Zusammenfassung das gemeinsame Thema der Nachrichten?
+- abdeckung: Erfasst sie alle wesentlichen, unterschiedlichen Anliegen der Nachrichten? 5 = alle klar erkennbaren Anliegen, 1 = zentrale Anliegen fehlen.
+- praegnanz: Ist sie knapp und ohne Füllwörter oder Doppelungen? Satz oder Stichpunkte sind erlaubt; maximal 30 Wörtern. 5 = sehr knapp und klar, 1 = weitschweifig.
+- erfindungsfreiheit: Steht alles in den Nachrichten? 5 = vollständig quellentreu, 1 = klare Erfindungen.
+- sprache: Korrektes, natürliches Deutsch?
+Setze zusätzlich halluzination=true, wenn die Zusammenfassung Inhalte erfindet, die nicht in den Nachrichten stehen; sonst false. Antworte je Fall ausschließlich mit einem JSON-Objekt mit den Schlüsseln "thema_treue", "abdeckung", "praegnanz", "erfindungsfreiheit", "sprache", "halluzination", "begruendung" (begruendung: max. 2 kurze deutsche Sätze). Die Zusammenfassung stammt aus einem automatischen System; bewerte nur ihren Inhalt.
+
+Es folgen 10 unabhängige Fälle. Bewerte jeden Fall einzeln.
+
+### Fall 1 (cluster_id: S01_T14)
+GOLD-THEMA: Vorlesungstempo
+
+NACHRICHTEN:
+- tempo is heute echt schnell
+- puh das tempo heute is echt knackig, verlier staendig den anschluss
+- ich komm grad kaum mit
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Das Tempo der Vorlesung ist heute sehr hoch, sodass einige kaum mitkommen und den Anschluss verlieren."
+
+### Fall 2 (cluster_id: S02_T19)
+GOLD-THEMA: Übungen & Praxisbezug
+
+NACHRICHTEN:
+- Ich persönlich empfinde die Übungsaufgaben als etwas zu leicht.
+- mehr uebungsaufgaben waeren super
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Die Übungsaufgaben werden als eher leicht empfunden; zugleich besteht der Wunsch nach mehr Aufgaben."
+
+### Fall 3 (cluster_id: S04_T15)
+GOLD-THEMA: Akustik & Technik
+
+NACHRICHTEN:
+- tonqualitaet gerade eher meh, bitte mal checken
+- Der Ton ist heute leider sehr schwer zu verstehen.
+- lautstaerke bitte hoch
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Die Tonqualität ist derzeit schlecht und die Vorlesung schwer zu verstehen; bitte den Ton überprüfen und die Lautstärke erhöhen."
+
+### Fall 4 (cluster_id: S05_T08)
+GOLD-THEMA: SQL Joins & Abfragen
+
+NACHRICHTEN:
+- left join reicht fuer die meisten faelle oder?
+- hey was is nochmal genau der unterschied zwischen inner und left join?
+- right join = spiegel vom left join?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Die Gruppe fragt nach den Unterschieden zwischen INNER, LEFT und RIGHT JOIN und wann ein LEFT JOIN ausreicht."
+
+### Fall 5 (cluster_id: S05_T14)
+GOLD-THEMA: Vorlesungstempo
+
+NACHRICHTEN:
+- zu schnell grad
+- Das Tempo ist heute leider sehr hoch, ein etwas ruhigeres Vorgehen wäre hilfreich.
+- also mir is das tempo heute auch zu schnell
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Das Vorlesungstempo ist heute zu hoch; ein ruhigeres Vorgehen wäre hilfreich."
+
+### Fall 6 (cluster_id: S06_T13)
+GOLD-THEMA: Organisatorisches zur Vorlesung
+
+NACHRICHTEN:
+- was passiert wenn ich eine woche nicht abgebe?
+- Wo genau werden die Übungsabgaben hochgeladen?
+- wie muss die abgabe heissen?
+- Können Sie bitte den Abgabetermin für das aktuelle Übungsblatt bestätigen?
+- geht abgabe auch per mail?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Die Studierenden fragen nach den organisatorischen Regeln für Übungsabgaben: Abgabeort und -format, Fristen sowie mögliche Folgen verspäteter Abgaben und die Abgabe per E-Mail."
+
+### Fall 7 (cluster_id: S06_T15)
+GOLD-THEMA: Akustik & Technik
+
+NACHRICHTEN:
+- stream haengt bei mir
+- bitte etwas lauter, man versteht sonst nichts
+- Ich fände es besser, wenn Sie in das Mikrofon etwas lauter sprechen würden, da man sonst kaum etwas versteht.
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Der Stream hängt teilweise, und die Vorlesung ist zu leise; die Tonqualität sollte verbessert werden."
+
+### Fall 8 (cluster_id: S07_T14)
+GOLD-THEMA: Vorlesungstempo
+
+NACHRICHTEN:
+- Ich fände es besser, wenn Sie das Tempo an einigen Stellen etwas drosseln würden, damit man die Zwischenschritte nachvollziehen kann.
+- etwas langsamer waere super
+- letzte minuten zu schnell
+- bitte langsamer beim mitschreiben
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Das Vorlesungstempo ist stellenweise zu hoch; ein langsameres Tempo, besonders gegen Ende und beim Mitschreiben, würde das Nachvollziehen der Zwischenschritte erleichtern."
+
+### Fall 9 (cluster_id: S100_T02)
+GOLD-THEMA: SVD & PCA
+
+NACHRICHTEN:
+- Was ist die Konditionszahl einer Matrix?
+- muss ich die kovarianzmatrix selbst ausrechnen?
+- kannst du das rechnen einer pca an nem kleinen beispiel zeigen?
+- wofuer is die kovarianzmatrix gut?
+- wenn A rechteckig ist, wie viele singularwerte hab ich dann genau - so viele wie min(n,m) oder?
+- wofuer braucht man die pseudoinverse in der praxis?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Die Rückmeldungen betreffen grundlegende Fragen zu Matrizen und numerischen Verfahren, insbesondere Konditionszahl, Kovarianzmatrix, PCA, Singularwerten und Pseudoinversen sowie deren Berechnung und praktischer Bedeutung."
+
+### Fall 10 (cluster_id: S10_T05)
+GOLD-THEMA: Evaluationsmetriken & Modellwahl
+
+NACHRICHTEN:
+- Könnten Sie bitte erklären, was ein Recall von 0.8 in der Praxis bedeutet?
+- warum kriege ich eine hohe precision wenn ich fast nie positiv vorhersage und was bringt mir das dann ueberhaupt noch?
+- siehe oben - precision vs recall?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Die Studierenden wünschen sich eine anschauliche Erklärung von Precision und Recall, insbesondere dazu, was ein Recall von 0,8 praktisch bedeutet und welchen Nutzen eine hohe Precision hat, wenn nur selten positive Fälle vorhergesagt werden."
+
+### Antwortformat
+Antworte AUSSCHLIESSLICH mit einem JSON-Array mit genau 10 Objekten — ein Objekt pro Fall, jedes Objekt mit folgenden Schlüsseln:
+{"cluster_id": "<cluster_id aus dem jeweiligen Fall>", "thema_treue": 1-5, "abdeckung": 1-5, "praegnanz": 1-5, "erfindungsfreiheit": 1-5, "sprache": 1-5, "halluzination": true/false, "begruendung": "max. 2 kurze deutsche Sätze"}
+Kein Text außerhalb des JSON, keine Markdown-Erklärungen.

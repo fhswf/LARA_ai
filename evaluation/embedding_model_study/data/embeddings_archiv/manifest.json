@@ -1,0 +1,10 @@
+{
+  "text-embedding-3-large": {
+    "bytes": 188013391,
+    "sha256": "3828f16aa207052f3765dd02bec10d980cd0aafc43fde32267eb90bde869fc69"
+  },
+  "text-embedding-ada-002": {
+    "bytes": 101778673,
+    "sha256": "d3799ce907b5d30957d7a49f4e378e053b34f9bc18d872d3c8d5d5d59702c365"
+  }
+}

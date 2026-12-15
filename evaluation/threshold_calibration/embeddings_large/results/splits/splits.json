@@ -1,0 +1,71 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "n_train_sessions": 79,
+      "n_val_sessions": 21,
+      "tau_star_fold": 0.3025,
+      "val_ari_at_fold_tau": 0.529979,
+      "val_ari_at_global_tau": 0.565778
+    },
+    {
+      "fold": 1,
+      "n_train_sessions": 80,
+      "n_val_sessions": 20,
+      "tau_star_fold": 0.285,
+      "val_ari_at_fold_tau": 0.607062,
+      "val_ari_at_global_tau": 0.649634
+    },
+    {
+      "fold": 2,
+      "n_train_sessions": 80,
+      "n_val_sessions": 20,
+      "tau_star_fold": 0.3125,
+      "val_ari_at_fold_tau": 0.51712,
+      "val_ari_at_global_tau": 0.515031
+    },
+    {
+      "fold": 3,
+      "n_train_sessions": 80,
+      "n_val_sessions": 20,
+      "tau_star_fold": 0.3125,
+      "val_ari_at_fold_tau": 0.475572,
+      "val_ari_at_global_tau": 0.499114
+    },
+    {
+      "fold": 4,
+      "n_train_sessions": 81,
+      "n_val_sessions": 19,
+      "tau_star_fold": 0.305,
+      "val_ari_at_fold_tau": 0.622968,
+      "val_ari_at_global_tau": 0.622968
+    }
+  ],
+  "n_test_sessions": 31,
+  "n_train_sessions": 69,
+  "seed": 42,
+  "tau_star_fold_distribution": [
+    0.285,
+    0.3025,
+    0.305,
+    0.3125,
+    0.3125
+  ],
+  "tau_star_global": 0.305,
+  "tau_star_train": 0.3125,
+  "test_at_global_tau": {
+    "mean_ari": 0.587153,
+    "mean_n_clusters": 7.2903,
+    "n_sessions": 31,
+    "pooled_hn_merge_rate": 0.36363636363636365,
+    "pooled_nd_recall": 0.6666666666666666
+  },
+  "test_at_train_tau": {
+    "mean_ari": 0.591253,
+    "mean_n_clusters": 7.5161,
+    "n_sessions": 31,
+    "pooled_hn_merge_rate": 0.2727272727272727,
+    "pooled_nd_recall": 0.746031746031746
+  },
+  "train_frac": 0.7
+}

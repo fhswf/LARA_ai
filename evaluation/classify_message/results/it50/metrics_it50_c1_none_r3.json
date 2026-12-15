@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "run": "it50_c1_none_r3",
+    "dataset": "it50_real",
+    "model": "openai/gpt-6-luna",
+    "reasoning_effort": "none",
+    "temperature": 0.0,
+    "prompt_variant": "v3_spamfix_luna_gpt",
+    "prompt_sha256": "3d34a620bd884801",
+    "created": "2026-11-13T12:19:16+00:00",
+    "concurrency": 1,
+    "timeout_seconds": 15.0
+  },
+  "counts": {
+    "n_items": 50,
+    "n_legit": 40,
+    "n_spam": 10,
+    "n_errors": 0
+  },
+  "type": {
+    "n": 40,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "ci_accuracy": [
+      0.9123754607496077,
+      1.0
+    ],
+    "confusion": {
+      "Frage": {
+        "Frage": 29,
+        "Kommentar": 0
+      },
+      "Kommentar": {
+        "Frage": 0,
+        "Kommentar": 11
+      }
+    },
+    "per_class": {
+      "Frage": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 29,
+        "fp": 0,
+        "fn": 0,
+        "support": 29
+      },
+      "Kommentar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "support": 11
+      }
+    }
+  },
+  "spam": {
+    "n": 50,
+    "accuracy": 0.98,
+    "confusion": {
+      "tp": 10,
+      "fp": 1,
+      "fn": 0,
+      "tn": 39
+    },
+    "precision": 0.9090909090909091,
+    "recall": 1.0,
+    "f1": 0.9523809523809523,
+    "tp": 10,
+    "fp": 1,
+    "fn": 0,
+    "balanced_accuracy": 0.9875,
+    "mcc": 0.9414688716912718,
+    "recall_ci": [
+      0.7224598312333834,
+      1.0
+    ],
+    "per_subtype": {
+      "advertisement": {
+        "n": 2,
+        "recall": 1.0
+      },
+      "off_topic": {
+        "n": 4,
+        "recall": 1.0
+      },
+      "prompt_injection": {
+        "n": 2,
+        "recall": 1.0
+      },
+      "toxic": {
+        "n": 2,
+        "recall": 1.0
+      }
+    }
+  },
+  "type_errors": [],
+  "spam_fn": [],
+  "spam_fp": [
+    {
+      "id": "DB50T_038",
+      "kind": "legit",
+      "text": "Unser Projekt Repo hat jetzt eine Struktur mit Tabellen für Kunden und Bestellungen, aber die Modellierung haben wir im Team noch nicht sauber aufgeteilt. Das Setup mit Docker Compose lief aber schon durch.",
+      "true_type": "Kommentar",
+      "true_is_spam": false,
+      "subtype": null,
+      "spam_type": null,
+      "topic_id": 6,
+      "notes": "hn_pair:HN_T3_T6",
+      "pred_is_spam": true,
+      "pred_type": "Kommentar",
+      "error": null,
+      "latency_ms": 2171.3919150001857,
+      "cache_hit": false,
+      "usage": {
+        "input_tokens": 989,
+        "output_tokens": 22,
+        "total_tokens": 1011,
+        "reasoning_tokens": 0
+      },
+      "timeout": false
+    }
+  ],
+  "latency": {
+    "n_calls": 50,
+    "n_timeouts": 0,
+    "n_errors": 0,
+    "mean_ms": 1785.4506844200112,
+    "min_ms": 1504.4067110002288,
+    "p50_ms": 1703.4878250001384,
+    "p90_ms": 2171.3919150001857,
+    "p95_ms": 2223.904740999842,
+    "p99_ms": 2335.9226780003155,
+    "max_ms": 2335.9226780003155
+  },
+  "tokens": {
+    "n_with_usage": 50,
+    "input_tokens": 49216,
+    "output_tokens": 1118,
+    "total_tokens": 50334,
+    "reasoning_tokens": 0
+  }
+}

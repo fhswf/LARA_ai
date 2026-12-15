@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "discovered_in": "baseline",
+  "reason": "Im Baseline-Test als Modell-Disagreement aufgefallen; manuelle Prüfung gegen die Prompt-Definition (jede Frage -> Frage, Aussagen -> Kommentar). datensatz_A bleibt unverändert.",
+  "items": [
+    {
+      "id": "T0007",
+      "text": "2NF check ich ned so richtig",
+      "old_true_type": "Frage",
+      "new_true_type": "Kommentar",
+      "note": "Aussage, keine Frage; das Modell lag mit 'Kommentar' richtig."
+    },
+    {
+      "id": "T0305",
+      "text": "Könnte man die Pause auf halber Strecke der Doppelstunde legen?",
+      "old_true_type": "Kommentar",
+      "new_true_type": "Frage",
+      "note": "Explizite Frage mit Fragezeichen; Prompt-Regel: jede Frage -> Frage."
+    },
+    {
+      "id": "T0348",
+      "text": "kannst du am anfang kurz sagen was heute drankommt?",
+      "old_true_type": "Kommentar",
+      "new_true_type": "Frage",
+      "note": "Explizite Frage mit Fragezeichen; Prompt-Regel: jede Frage -> Frage."
+    },
+    {
+      "id": "T0381",
+      "text": "Könnte die Vorlesung pünktlich enden, auch wenn etwas offen bleibt?",
+      "old_true_type": "Kommentar",
+      "new_true_type": "Frage",
+      "note": "Explizite Frage mit Fragezeichen; Prompt-Regel: jede Frage -> Frage."
+    }
+  ]
+}

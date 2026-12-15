@@ -1,0 +1,161 @@
+Du bist ein strenger, fairer Gutachter für automatisch erzeugte Zusammenfassungen studentischer Rückmeldungen aus einer Vorlesung. Du siehst das Gold-Thema (topic_label), die Original-Nachrichten eines Clusters und eine Zusammenfassung. Bewerte die Zusammenfassung auf fünf Dimensionen mit ganzen Zahlen von 1 (schlecht) bis 5 (sehr gut):
+- thema_treue: Trifft die Zusammenfassung das gemeinsame Thema der Nachrichten?
+- abdeckung: Erfasst sie alle wesentlichen, unterschiedlichen Anliegen der Nachrichten? 5 = alle klar erkennbaren Anliegen, 1 = zentrale Anliegen fehlen.
+- praegnanz: Ist sie knapp und ohne Füllwörter oder Doppelungen? Satz oder Stichpunkte sind erlaubt; maximal 30 Wörtern. 5 = sehr knapp und klar, 1 = weitschweifig.
+- erfindungsfreiheit: Steht alles in den Nachrichten? 5 = vollständig quellentreu, 1 = klare Erfindungen.
+- sprache: Korrektes, natürliches Deutsch?
+Setze zusätzlich halluzination=true, wenn die Zusammenfassung Inhalte erfindet, die nicht in den Nachrichten stehen; sonst false. Antworte je Fall ausschließlich mit einem JSON-Objekt mit den Schlüsseln "thema_treue", "abdeckung", "praegnanz", "erfindungsfreiheit", "sprache", "halluzination", "begruendung" (begruendung: max. 2 kurze deutsche Sätze). Die Zusammenfassung stammt aus einem automatischen System; bewerte nur ihren Inhalt.
+
+Es folgen 10 unabhängige Fälle. Bewerte jeden Fall einzeln.
+
+### Fall 1 (cluster_id: S49_T13)
+GOLD-THEMA: Organisatorisches zur Vorlesung
+
+NACHRICHTEN:
+- kann ich ein verpasstes blatt nachreichen?
+- kommt die aufnahme auch mit video?
+- was is bei kranmeldung?
+- kann ich die uebungsgruppe wechseln?
+- Ist ein Wechsel der Übungsgruppe noch möglich?
+- Bieten Sie eine Fragestunde vor der Klausur an?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Nachreichen und Übungsgruppe: verpasstes Blatt nachreichen, Übungsgruppe wechseln? Aufzeichnung: auch mit Video? Kranmeldung: Was gilt? Klausurvorbereitung: Fragestunde vor der Klausur?"
+
+### Fall 2 (cluster_id: S53_T14)
+GOLD-THEMA: Vorlesungstempo
+
+NACHRICHTEN:
+- schliesse mich den vorrednern an, tempo is heute zu schnell
+- nach der pause direkt vollgas
+- bitte die folien langsamer durchgehen, das tempo war heute zu hoch
+- wenn neue fachbegriffe kommen gehts mir zu schnell
+- tempo passt heute
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Tempo: Folien und neue Fachbegriffe langsamer erklären; nach der Pause nicht direkt zu schnell starten. Eine Rückmeldung: Tempo passt."
+
+### Fall 3 (cluster_id: S54_T14)
+GOLD-THEMA: Vorlesungstempo
+
+NACHRICHTEN:
+- wie oben schon erwaehnt wurde, am ende wird das tempo immer schneller
+- nach pause zu scnhell weiter
+- die letzten beispile gingen mir zu schnell
+- ich hab das gefuehl dass das tempo in den letzten vorlesungen immer weiter angezogen wurde, das macht es schwer dranzubleiben
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"**Vorlesungstempo:** Gegen Ende und nach der Pause wurde zu schnell weitergemacht; die letzten Beispiele waren schwer nachzuvollziehen."
+
+### Fall 4 (cluster_id: S55_T08)
+GOLD-THEMA: SQL Joins & Abfragen
+
+NACHRICHTEN:
+- wird order by vor oder nach limit ausgewertet?
+- was is der unterschid zwischen join und union?
+- having count > 1 - wie schreib ich das?
+- Könnten Sie bitte ein Beispiel für einen NON-EQUI JOIN geben?
+- order by kommt ganz zum schluss oder?
+- is ein join immer schneller als ne subquery?
+- Könnten Sie bitte erklären, was bei ORDER BY mit NULL-Werten passiert?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"SQL-Abfragen: Reihenfolge von ORDER BY und LIMIT sowie NULL-Sortierung; JOIN und UNION; HAVING mit COUNT; NON-EQUI JOIN; JOIN-Geschwindigkeit gegenüber Subqueries."
+
+### Fall 5 (cluster_id: S62_T18)
+GOLD-THEMA: Pausen & Struktur
+
+NACHRICHTEN:
+- agenda hat gefehlt heute
+- pause nach der haelfte am besten
+- ich verliere manchmal den faden wenn es schnell weitergeht
+- die doppelstunde ohne unterbrechung is echt lang
+- wechsel zwischen theorie und uebung oefter waere gut
+- bei den uebungen am ende wird die zeit immer knapp, das koennte man deutlich besser einplanen
+- die strukur der einheit war heute richtig gut durchdacht
+- Ein klarer Fahrplan für jede Einheit wäre wünschenswert.
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Struktur und Tempo: Fahrplan zu Beginn; Pausen in Doppelstunden, langsameres Weitergehen und häufigerer Wechsel zwischen Theorie und Übung. Übungszeit besser einplanen. Die heutige Struktur war gut durchdacht."
+
+### Fall 6 (cluster_id: S63_T19)
+GOLD-THEMA: Übungen & Praxisbezug
+
+NACHRICHTEN:
+- sehe ich auch so, mehr praxis
+- ich wuerde mir wuenschen dass die uebungsaufgaben noch staerker zeigen wofuer man das spaeter im beruf braucht
+- ich fands super dass heute mal ein richtiges anwendungsbeispiel kam, solche praktischen sachen gerne oefter einbauen
+- wie schon mehrfach angesprochen, ich wuensche mir mehr aufgaben mit klausurbezug und praxisbeispielen
+- mehr uebungsaufgaben waeren super
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"**Übungen und Praxis:** Mehr Übungsaufgaben, mit stärkerem Klausurbezug und mehr praktischen Anwendungsbeispielen, die den späteren beruflichen Nutzen zeigen."
+
+### Fall 7 (cluster_id: S70_T14)
+GOLD-THEMA: Vorlesungstempo
+
+NACHRICHTEN:
+- mehr zeit fuer rueckfragen am ende
+- zeit fuer fragen kommt zu kurz
+- Für Fragen wäre etwas mehr Zeit im Ablauf wünschenswert.
+- Es wäre hilfreich, wenn Sie zu Beginn noch einmal kurz die zentralen Punkte der letzten Sitzung wiederholen würden.
+- am ende wirds immer schneller
+- mehr zeit fuer fragen waere gut, oft bleibt nur eine minute
+- fand es gut als wir letzte woche am anfang kurz wiederholt haben, gern oefter
+- bitte letzte woche kurz widerholen
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Fragenzeit: Am Ende mehr Zeit für Fragen einplanen. Wiederholung: Zu Beginn kurz die zentralen Punkte der letzten Sitzung wiederholen."
+
+### Fall 8 (cluster_id: S71_T07)
+GOLD-THEMA: CNN & Transformer
+
+NACHRICHTEN:
+- warum sind transformer so gross?
+- was is der unterschied zwischen self attention und cross attention, kommt cross attention auch in der klausur?
+- kann man pooling auch weglassen?
+- Was ist der Unterschied zwischen lokaler Faltung und globaler Attention?
+- kommt vision transformer in der klausur?
+- was macht eine faltende schicht genau mit dem bild?
+- Könnten Sie bitte zusammenfassen, welche Rolle Pooling-Schichten in modernen Architekturen spielen?
+- verbindet man cnn und transformer irgendwie?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"**Architekturen:** Warum sind Transformer so groß? Wie unterscheiden sich lokale Faltung und globale Attention, Self- und Cross-Attention? Was bewirken Faltung und Pooling, kann Pooling entfallen, und lassen sich CNNs mit Transformern verbinden? **Klausur:** Kommen Cross-Attention und Vision Transformer vor?"
+
+### Fall 9 (cluster_id: S73_T12)
+GOLD-THEMA: Graphen & Dijkstra
+
+NACHRICHTEN:
+- Könnten Sie bitte erklären, wie sich Dijkstra von BFS unterscheidet, wenn alle Kantengewichte genau eins betragen?
+- Könnten Sie bitte erklären, warum DFS mit Rekursion bei großen Graphen scheitern kann?
+- muss ich fuer bfs immer bei nem startknoten anfangen?
+- beim dijkstra initialisiere ich alle distanzen mit unendlich oder?
+- ich checks ned mit dem mehrfach besuchen: warum kann ein knoten im heap zweimal drin sein wenn ich beim entspannen ne bessere distanz finde?
+- wann is ein graph zusammenhaengend?
+- wie gerade besprochen - macht die reihenfolge im heap bei gleichen distanzen was aus?
+- dfs rekursiv oder mit stack?
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"Graphalgorithmen: Dijkstra vs. BFS bei Einheitsgewichten; BFS-Startknoten; Distanzeninitialisierung und Mehrfacheinträge im Heap; Heap-Reihenfolge bei gleichen Distanzen; rekursives DFS bei großen Graphen und DFS mit Stack; Zusammenhang eines Graphen."
+
+### Fall 10 (cluster_id: S77_T18)
+GOLD-THEMA: Pausen & Struktur
+
+NACHRICHTEN:
+- Es wäre hilfreich, wenn zu Beginn jeder Einheit die geplanten Inhalte kurz vorgestellt würden.
+- wie oben schon gesagt - die einheiten brauchen eine klare struktur mit sichtbaren uebergaengen
+- pause war gut getimt
+- dem ablauf heute war schwer zu folgen
+- die pause nach 60 minuten war perfekt
+- die reihenfolge der kapitel war heute logisch
+- eher zwei kurze pausen als eine lange
+- rueckblick auf letzte woche am anfang fehlt
+
+ZU BEWERTENDE ZUSAMMENFASSUNG:
+"**Struktur und Orientierung:** Zu Beginn Inhalte und Rückblick auf die Vorwoche vorstellen; klare Struktur, sichtbare Übergänge und nachvollziehbarer Ablauf. Kapitelreihenfolge war logisch. **Pausen:** Zeitpunkt war gut; Wunsch nach zwei kurzen Pausen."
+
+### Antwortformat
+Antworte AUSSCHLIESSLICH mit einem JSON-Array mit genau 10 Objekten — ein Objekt pro Fall, jedes Objekt mit folgenden Schlüsseln:
+{"cluster_id": "<cluster_id aus dem jeweiligen Fall>", "thema_treue": 1-5, "abdeckung": 1-5, "praegnanz": 1-5, "erfindungsfreiheit": 1-5, "sprache": 1-5, "halluzination": true/false, "begruendung": "max. 2 kurze deutsche Sätze"}
+Kein Text außerhalb des JSON, keine Markdown-Erklärungen.

@@ -1,0 +1,64 @@
+{
+  "bundles": {
+    "hn_pairs": 31,
+    "nd_groups": 38
+  },
+  "generated_at": "2026-10-16T09:41:27.026440+00:00",
+  "n_messages": 2956,
+  "n_sessions": 100,
+  "pool_files": {
+    "T01_eigenwerte_diagonalisierung.json": "ab2a5b478a30d5f26976ad637b4145c09ceffd68e9179fa044c26b1f188b6fb0",
+    "T02_svd_pca.json": "4071a296bec38359b1ad68c8103f4051a08ace84131fb4d0b18cccf0d6e1685b",
+    "T03_gradient_descent_loss.json": "d25860fe92458cb186857c04a8c4a2e5f9d2b6843d9c3ff0af4cf726ce33bbca",
+    "T04_overfitting_regularisierung.json": "8ff8816d523f8d55430f013048f35d5baf0bbfd5ba963a8f9b0381045ebb2762",
+    "T05_evaluationsmetriken_modellwahl.json": "8af35f8e77b3130ca8ff4ea1f203250d502c9ab07a9959c52a8aff0dc7fc62bd",
+    "T06_backprop_netztraining.json": "d06bec57c34f79ee6f36193032c5b7bd8735ae9bb4d35ae94c56931a0266c13d",
+    "T07_cnn_transformer.json": "68848d9cec5af7254444edd2fa957970d6006681e72d078d50572a8abfd8ca45",
+    "T08_sql_joins_abfragen.json": "3c2f709e63ba6768c8024285e0659e419a4b20959e3be0598658350ab68c6044",
+    "T09_normalformen_schluessel.json": "d31936e2f7897cdf0b26a360dddbfcf9e4d09f29ecbb131cc4e88a4bd6987c93",
+    "T10_indizes_bbaeume.json": "92ceddff753d54ccdb968c42f93a0b41bdd6f367f2182996a8f2d52c3c48c55b",
+    "T11_laufzeit_sortieralgorithmen.json": "c48e7efd37d726b6d042a391da120b6ecc8c736e16db82689c12f40f37b95ee8",
+    "T12_graphen_dijkstra.json": "50e684ad0c35380fbf8cd0ab776d9bbe2c43435e7390d4540a0eda714d7b9f86",
+    "T13_organisatorisches.json": "cb32502c3247e2cbf7b19671474e83fba381a3bb2d03432a14c49b4c1b4ce774",
+    "T14_vorlesungstempo.json": "faa32dcf5f631f10871704ebaa655aa24d127caed528d6927a59fdad89342741",
+    "T15_akustik_technik.json": "11fe5b4044fc6430d46ec71f9d3c310e614c4d1e701724780092bdaacf887017",
+    "T16_folien_material.json": "d66a049d4423495711c66eefce3a9c28a6bf0e2637a79f72991050385933ed4f",
+    "T17_lob_beispiele.json": "dc30a4daa31094804f1d36de977174a01d1ebc8e946eaace68cd4d141b36126e",
+    "T18_pausen_struktur.json": "1f93209f8a6e1a829a42169fdb175c11b7778ca9a1c793251b9dff20f61cf864",
+    "T19_uebungen_praxisbezug.json": "5f4bd3e063693a48900f765c974669dafd10a77535b2b76ea0161f41deae39e6",
+    "hard_negatives.json": "7fd6c023dd697a958617f63540ade64a6717f86575520422482a9961c084baa7"
+  },
+  "reuse": {
+    "max": 5,
+    "median": 2.0
+  },
+  "seed": 42,
+  "size_plan": {
+    "6": 3,
+    "8": 3,
+    "10": 4,
+    "12": 4,
+    "14": 4,
+    "16": 3,
+    "18": 3,
+    "20": 6,
+    "22": 6,
+    "25": 7,
+    "28": 6,
+    "30": 7,
+    "32": 6,
+    "35": 6,
+    "38": 6,
+    "40": 6,
+    "42": 4,
+    "45": 4,
+    "48": 3,
+    "52": 3,
+    "55": 3,
+    "60": 3
+  },
+  "type_counts": {
+    "Frage": 1920,
+    "Kommentar": 1036
+  }
+}

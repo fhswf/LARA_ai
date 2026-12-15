@@ -1,0 +1,3523 @@
+{
+  "grid_step": 0.005,
+  "candidates": {
+    "text-embedding-3-small": {
+      "model": "openai/text-embedding-3-small",
+      "dim": 1536,
+      "grid": {
+        "min": 0.15,
+        "max": 0.65,
+        "extended": false,
+        "p5": 0.16916955634951591,
+        "p95": 0.5640953958034515
+      },
+      "peak": {
+        "threshold": 0.28,
+        "mean_ari": 0.522205000331247,
+        "mean_f1": 0.6082216431062417,
+        "pooled_nd_recall": 0.6512820512820513,
+        "pooled_hn_merge_rate": 0.5483870967741935,
+        "mean_clusters": 7.3,
+        "singleton_share": 0.04896328569091726,
+        "interior": true
+      },
+      "cv": {
+        "per_fold": [
+          0.546299017547882,
+          0.587585893551581,
+          0.4966214716019749,
+          0.4908593995181726,
+          0.5502516870728272
+        ],
+        "mean": 0.5343234938584877,
+        "std": 0.03617892675807229
+      },
+      "similarity_percentiles": {
+        "p1": 0.10774324998259543,
+        "p5": 0.16916955634951591,
+        "p25": 0.25249486416578293,
+        "p50": 0.31289587914943695,
+        "p75": 0.38596657663583755,
+        "p95": 0.5640953958034515,
+        "p99": 0.7034187167882919
+      },
+      "aggregates": [
+        {
+          "threshold": 0.15,
+          "mean_ari": 0.46928654231066125,
+          "mean_f1": 0.6063999808685737,
+          "pooled_nd_recall": 0.882051282051282,
+          "pooled_hn_merge_rate": 0.9032258064516129,
+          "mean_clusters": 3.13,
+          "singleton_share": 0.00665545726203621
+        },
+        {
+          "threshold": 0.155,
+          "mean_ari": 0.4697739095404419,
+          "mean_f1": 0.606294197292214,
+          "pooled_nd_recall": 0.8974358974358975,
+          "pooled_hn_merge_rate": 0.9032258064516129,
+          "mean_clusters": 3.18,
+          "singleton_share": 0.007597123928702877
+        },
+        {
+          "threshold": 0.16,
+          "mean_ari": 0.470548268565174,
+          "mean_f1": 0.6061233344504998,
+          "pooled_nd_recall": 0.8717948717948718,
+          "pooled_hn_merge_rate": 0.9032258064516129,
+          "mean_clusters": 3.23,
+          "singleton_share": 0.00788665384323279
+        },
+        {
+          "threshold": 0.165,
+          "mean_ari": 0.4721896519928853,
+          "mean_f1": 0.6061465992775666,
+          "pooled_nd_recall": 0.8717948717948718,
+          "pooled_hn_merge_rate": 0.9032258064516129,
+          "mean_clusters": 3.3,
+          "singleton_share": 0.008133938722096617
+        },
+        {
+          "threshold": 0.17,
+          "mean_ari": 0.4752246258291797,
+          "mean_f1": 0.6064228834214044,
+          "pooled_nd_recall": 0.8256410256410256,
+          "pooled_hn_merge_rate": 0.8709677419354839,
+          "mean_clusters": 3.47,
+          "singleton_share": 0.009391206892522682
+        },
+        {
+          "threshold": 0.175,
+          "mean_ari": 0.4832830558545773,
+          "mean_f1": 0.6112550773367703,
+          "pooled_nd_recall": 0.8769230769230769,
+          "pooled_hn_merge_rate": 0.8387096774193549,
+          "mean_clusters": 3.62,
+          "singleton_share": 0.0108477545115703
+        },
+        {
+          "threshold": 0.18,
+          "mean_ari": 0.47876400808788344,
+          "mean_f1": 0.6069956814689199,
+          "pooled_nd_recall": 0.8615384615384616,
+          "pooled_hn_merge_rate": 0.8387096774193549,
+          "mean_clusters": 3.76,
+          "singleton_share": 0.013291981337376075
+        },
+        {
+          "threshold": 0.185,
+          "mean_ari": 0.4741982084655803,
+          "mean_f1": 0.60313428047983,
+          "pooled_nd_recall": 0.8717948717948718,
+          "pooled_hn_merge_rate": 0.8064516129032258,
+          "mean_clusters": 3.81,
+          "singleton_share": 0.013279752849489693
+        },
+        {
+          "threshold": 0.19,
+          "mean_ari": 0.47058801664684397,
+          "mean_f1": 0.5990261995641909,
+          "pooled_nd_recall": 0.8461538461538461,
+          "pooled_hn_merge_rate": 0.7096774193548387,
+          "mean_clusters": 3.94,
+          "singleton_share": 0.013916837986574828
+        },
+        {
+          "threshold": 0.195,
+          "mean_ari": 0.47271248647281966,
+          "mean_f1": 0.5991307951393025,
+          "pooled_nd_recall": 0.8051282051282052,
+          "pooled_hn_merge_rate": 0.6774193548387096,
+          "mean_clusters": 4.08,
+          "singleton_share": 0.016361579794474532
+        },
+        {
+          "threshold": 0.2,
+          "mean_ari": 0.4696081818765538,
+          "mean_f1": 0.5957354942215031,
+          "pooled_nd_recall": 0.8256410256410256,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 4.2,
+          "singleton_share": 0.01769728575518049
+        },
+        {
+          "threshold": 0.205,
+          "mean_ari": 0.47343508843442206,
+          "mean_f1": 0.5961148970874557,
+          "pooled_nd_recall": 0.7897435897435897,
+          "pooled_hn_merge_rate": 0.6129032258064516,
+          "mean_clusters": 4.35,
+          "singleton_share": 0.01785027143908723
+        },
+        {
+          "threshold": 0.21,
+          "mean_ari": 0.48408420378453526,
+          "mean_f1": 0.6026723119693096,
+          "pooled_nd_recall": 0.8205128205128205,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 4.48,
+          "singleton_share": 0.018813313733050573
+        },
+        {
+          "threshold": 0.215,
+          "mean_ari": 0.48846193310247676,
+          "mean_f1": 0.6045170782150908,
+          "pooled_nd_recall": 0.8102564102564103,
+          "pooled_hn_merge_rate": 0.7419354838709677,
+          "mean_clusters": 4.71,
+          "singleton_share": 0.021496850736982313
+        },
+        {
+          "threshold": 0.22,
+          "mean_ari": 0.4916769756748205,
+          "mean_f1": 0.6054884635369153,
+          "pooled_nd_recall": 0.841025641025641,
+          "pooled_hn_merge_rate": 0.7741935483870968,
+          "mean_clusters": 4.85,
+          "singleton_share": 0.021593594052146683
+        },
+        {
+          "threshold": 0.225,
+          "mean_ari": 0.4993031497884089,
+          "mean_f1": 0.6105889934468524,
+          "pooled_nd_recall": 0.8102564102564103,
+          "pooled_hn_merge_rate": 0.7419354838709677,
+          "mean_clusters": 4.98,
+          "singleton_share": 0.023134189567742193
+        },
+        {
+          "threshold": 0.23,
+          "mean_ari": 0.514082846525171,
+          "mean_f1": 0.6201730096689583,
+          "pooled_nd_recall": 0.8512820512820513,
+          "pooled_hn_merge_rate": 0.7096774193548387,
+          "mean_clusters": 5.15,
+          "singleton_share": 0.02529615698628857
+        },
+        {
+          "threshold": 0.235,
+          "mean_ari": 0.5114953449923647,
+          "mean_f1": 0.6172888412656616,
+          "pooled_nd_recall": 0.8666666666666667,
+          "pooled_hn_merge_rate": 0.7741935483870968,
+          "mean_clusters": 5.29,
+          "singleton_share": 0.02657880723078091
+        },
+        {
+          "threshold": 0.24,
+          "mean_ari": 0.5120235778035539,
+          "mean_f1": 0.6153973276680946,
+          "pooled_nd_recall": 0.8358974358974359,
+          "pooled_hn_merge_rate": 0.7419354838709677,
+          "mean_clusters": 5.55,
+          "singleton_share": 0.029319200609332182
+        },
+        {
+          "threshold": 0.245,
+          "mean_ari": 0.5115013082157097,
+          "mean_f1": 0.612837433318894,
+          "pooled_nd_recall": 0.7692307692307693,
+          "pooled_hn_merge_rate": 0.7096774193548387,
+          "mean_clusters": 5.74,
+          "singleton_share": 0.030147682799656482
+        },
+        {
+          "threshold": 0.25,
+          "mean_ari": 0.5153628625382468,
+          "mean_f1": 0.614202815649,
+          "pooled_nd_recall": 0.7538461538461538,
+          "pooled_hn_merge_rate": 0.6774193548387096,
+          "mean_clusters": 5.85,
+          "singleton_share": 0.0304050589761116
+        },
+        {
+          "threshold": 0.255,
+          "mean_ari": 0.5071222488370303,
+          "mean_f1": 0.605877497608983,
+          "pooled_nd_recall": 0.7230769230769231,
+          "pooled_hn_merge_rate": 0.6129032258064516,
+          "mean_clusters": 6.13,
+          "singleton_share": 0.03313416298613667
+        },
+        {
+          "threshold": 0.26,
+          "mean_ari": 0.5116585826572346,
+          "mean_f1": 0.607688052970312,
+          "pooled_nd_recall": 0.6974358974358974,
+          "pooled_hn_merge_rate": 0.6129032258064516,
+          "mean_clusters": 6.34,
+          "singleton_share": 0.03847376388231651
+        },
+        {
+          "threshold": 0.265,
+          "mean_ari": 0.512241871105262,
+          "mean_f1": 0.6061729173222112,
+          "pooled_nd_recall": 0.6564102564102564,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 6.64,
+          "singleton_share": 0.04273232359745517
+        },
+        {
+          "threshold": 0.27,
+          "mean_ari": 0.5156639770893703,
+          "mean_f1": 0.6069959262679286,
+          "pooled_nd_recall": 0.7025641025641025,
+          "pooled_hn_merge_rate": 0.5161290322580645,
+          "mean_clusters": 6.81,
+          "singleton_share": 0.04309672819870187
+        },
+        {
+          "threshold": 0.275,
+          "mean_ari": 0.5120923083788811,
+          "mean_f1": 0.6016499410405993,
+          "pooled_nd_recall": 0.676923076923077,
+          "pooled_hn_merge_rate": 0.4838709677419355,
+          "mean_clusters": 7.12,
+          "singleton_share": 0.045661715769610506
+        },
+        {
+          "threshold": 0.28,
+          "mean_ari": 0.522205000331247,
+          "mean_f1": 0.6082216431062417,
+          "pooled_nd_recall": 0.6512820512820513,
+          "pooled_hn_merge_rate": 0.5483870967741935,
+          "mean_clusters": 7.3,
+          "singleton_share": 0.04896328569091726
+        },
+        {
+          "threshold": 0.285,
+          "mean_ari": 0.5092408098823266,
+          "mean_f1": 0.5955315739435226,
+          "pooled_nd_recall": 0.6717948717948717,
+          "pooled_hn_merge_rate": 0.4838709677419355,
+          "mean_clusters": 7.57,
+          "singleton_share": 0.04832668873524137
+        },
+        {
+          "threshold": 0.29,
+          "mean_ari": 0.5108023467064627,
+          "mean_f1": 0.5959127585648205,
+          "pooled_nd_recall": 0.6871794871794872,
+          "pooled_hn_merge_rate": 0.5483870967741935,
+          "mean_clusters": 7.72,
+          "singleton_share": 0.04973622941386099
+        },
+        {
+          "threshold": 0.295,
+          "mean_ari": 0.5045209083660326,
+          "mean_f1": 0.589402913992966,
+          "pooled_nd_recall": 0.6666666666666666,
+          "pooled_hn_merge_rate": 0.6129032258064516,
+          "mean_clusters": 7.99,
+          "singleton_share": 0.055837988765620336
+        },
+        {
+          "threshold": 0.3,
+          "mean_ari": 0.5007610054561067,
+          "mean_f1": 0.5842088427722167,
+          "pooled_nd_recall": 0.6461538461538462,
+          "pooled_hn_merge_rate": 0.6129032258064516,
+          "mean_clusters": 8.25,
+          "singleton_share": 0.05875141028562081
+        },
+        {
+          "threshold": 0.305,
+          "mean_ari": 0.49841730305847387,
+          "mean_f1": 0.5808696712897147,
+          "pooled_nd_recall": 0.6512820512820513,
+          "pooled_hn_merge_rate": 0.6129032258064516,
+          "mean_clusters": 8.5,
+          "singleton_share": 0.06511661379556116
+        },
+        {
+          "threshold": 0.31,
+          "mean_ari": 0.4937547108929551,
+          "mean_f1": 0.575263247115009,
+          "pooled_nd_recall": 0.6717948717948717,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 8.71,
+          "singleton_share": 0.0650410016883701
+        },
+        {
+          "threshold": 0.315,
+          "mean_ari": 0.4910078752546875,
+          "mean_f1": 0.5716888627868214,
+          "pooled_nd_recall": 0.7230769230769231,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 8.93,
+          "singleton_share": 0.07194761912064543
+        },
+        {
+          "threshold": 0.32,
+          "mean_ari": 0.49061996808586833,
+          "mean_f1": 0.570095306064879,
+          "pooled_nd_recall": 0.717948717948718,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 9.05,
+          "singleton_share": 0.07305174993135519
+        },
+        {
+          "threshold": 0.325,
+          "mean_ari": 0.4903445126994919,
+          "mean_f1": 0.5685541677263806,
+          "pooled_nd_recall": 0.7025641025641025,
+          "pooled_hn_merge_rate": 0.6129032258064516,
+          "mean_clusters": 9.3,
+          "singleton_share": 0.07944088367772578
+        },
+        {
+          "threshold": 0.33,
+          "mean_ari": 0.48006532875062263,
+          "mean_f1": 0.5583576732248935,
+          "pooled_nd_recall": 0.7333333333333333,
+          "pooled_hn_merge_rate": 0.6129032258064516,
+          "mean_clusters": 9.59,
+          "singleton_share": 0.08404318415502628
+        },
+        {
+          "threshold": 0.335,
+          "mean_ari": 0.477243717391076,
+          "mean_f1": 0.5545804653641246,
+          "pooled_nd_recall": 0.7589743589743589,
+          "pooled_hn_merge_rate": 0.6129032258064516,
+          "mean_clusters": 9.77,
+          "singleton_share": 0.08833990388266705
+        },
+        {
+          "threshold": 0.34,
+          "mean_ari": 0.46815235898774366,
+          "mean_f1": 0.5450859915459004,
+          "pooled_nd_recall": 0.7692307692307693,
+          "pooled_hn_merge_rate": 0.5483870967741935,
+          "mean_clusters": 10.08,
+          "singleton_share": 0.09557836863428967
+        },
+        {
+          "threshold": 0.345,
+          "mean_ari": 0.4662266398571624,
+          "mean_f1": 0.5403975355270698,
+          "pooled_nd_recall": 0.764102564102564,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 10.44,
+          "singleton_share": 0.10230796703296702
+        },
+        {
+          "threshold": 0.35,
+          "mean_ari": 0.46580734240999555,
+          "mean_f1": 0.5390885219278494,
+          "pooled_nd_recall": 0.7487179487179487,
+          "pooled_hn_merge_rate": 0.5483870967741935,
+          "mean_clusters": 10.56,
+          "singleton_share": 0.10467627511377513
+        },
+        {
+          "threshold": 0.355,
+          "mean_ari": 0.4552466601702222,
+          "mean_f1": 0.5278574253372552,
+          "pooled_nd_recall": 0.7282051282051282,
+          "pooled_hn_merge_rate": 0.4838709677419355,
+          "mean_clusters": 10.92,
+          "singleton_share": 0.10904273621115725
+        },
+        {
+          "threshold": 0.36,
+          "mean_ari": 0.44755025615194916,
+          "mean_f1": 0.5195382369111461,
+          "pooled_nd_recall": 0.7538461538461538,
+          "pooled_hn_merge_rate": 0.4838709677419355,
+          "mean_clusters": 11.18,
+          "singleton_share": 0.11430484559300348
+        },
+        {
+          "threshold": 0.365,
+          "mean_ari": 0.43707377093580246,
+          "mean_f1": 0.508512226034281,
+          "pooled_nd_recall": 0.7538461538461538,
+          "pooled_hn_merge_rate": 0.41935483870967744,
+          "mean_clusters": 11.51,
+          "singleton_share": 0.11880517859333649
+        },
+        {
+          "threshold": 0.37,
+          "mean_ari": 0.4299516237151419,
+          "mean_f1": 0.5009021436614275,
+          "pooled_nd_recall": 0.7230769230769231,
+          "pooled_hn_merge_rate": 0.41935483870967744,
+          "mean_clusters": 11.71,
+          "singleton_share": 0.1199343834528045
+        },
+        {
+          "threshold": 0.375,
+          "mean_ari": 0.42699840532706224,
+          "mean_f1": 0.49752572044264787,
+          "pooled_nd_recall": 0.7282051282051282,
+          "pooled_hn_merge_rate": 0.45161290322580644,
+          "mean_clusters": 11.9,
+          "singleton_share": 0.12634131745447533
+        },
+        {
+          "threshold": 0.38,
+          "mean_ari": 0.4154089198340955,
+          "mean_f1": 0.485769123780152,
+          "pooled_nd_recall": 0.7230769230769231,
+          "pooled_hn_merge_rate": 0.41935483870967744,
+          "mean_clusters": 12.21,
+          "singleton_share": 0.13717211509250984
+        },
+        {
+          "threshold": 0.385,
+          "mean_ari": 0.4091995303599264,
+          "mean_f1": 0.47898338639623694,
+          "pooled_nd_recall": 0.7076923076923077,
+          "pooled_hn_merge_rate": 0.45161290322580644,
+          "mean_clusters": 12.47,
+          "singleton_share": 0.14420522131377395
+        },
+        {
+          "threshold": 0.39,
+          "mean_ari": 0.4030785406734406,
+          "mean_f1": 0.4722807912610114,
+          "pooled_nd_recall": 0.7384615384615385,
+          "pooled_hn_merge_rate": 0.41935483870967744,
+          "mean_clusters": 12.67,
+          "singleton_share": 0.15208328579315422
+        },
+        {
+          "threshold": 0.395,
+          "mean_ari": 0.39512314944858346,
+          "mean_f1": 0.4642197206528094,
+          "pooled_nd_recall": 0.7333333333333333,
+          "pooled_hn_merge_rate": 0.3870967741935484,
+          "mean_clusters": 13.03,
+          "singleton_share": 0.16196622989583515
+        },
+        {
+          "threshold": 0.4,
+          "mean_ari": 0.3897024188588397,
+          "mean_f1": 0.45830854444676505,
+          "pooled_nd_recall": 0.7589743589743589,
+          "pooled_hn_merge_rate": 0.3870967741935484,
+          "mean_clusters": 13.23,
+          "singleton_share": 0.16938274276892695
+        },
+        {
+          "threshold": 0.405,
+          "mean_ari": 0.38651575176267544,
+          "mean_f1": 0.4543191426658644,
+          "pooled_nd_recall": 0.7589743589743589,
+          "pooled_hn_merge_rate": 0.41935483870967744,
+          "mean_clusters": 13.52,
+          "singleton_share": 0.17918226378884275
+        },
+        {
+          "threshold": 0.41,
+          "mean_ari": 0.38484970822902737,
+          "mean_f1": 0.4517007945544597,
+          "pooled_nd_recall": 0.7794871794871795,
+          "pooled_hn_merge_rate": 0.41935483870967744,
+          "mean_clusters": 13.68,
+          "singleton_share": 0.18548100116258012
+        },
+        {
+          "threshold": 0.415,
+          "mean_ari": 0.37778505078042895,
+          "mean_f1": 0.44410640031601484,
+          "pooled_nd_recall": 0.7897435897435897,
+          "pooled_hn_merge_rate": 0.41935483870967744,
+          "mean_clusters": 14.02,
+          "singleton_share": 0.20145344881726462
+        },
+        {
+          "threshold": 0.42,
+          "mean_ari": 0.3781663924562239,
+          "mean_f1": 0.44426240983687554,
+          "pooled_nd_recall": 0.8153846153846154,
+          "pooled_hn_merge_rate": 0.41935483870967744,
+          "mean_clusters": 14.12,
+          "singleton_share": 0.20354612485467752
+        },
+        {
+          "threshold": 0.425,
+          "mean_ari": 0.37196040286191395,
+          "mean_f1": 0.4371699238851941,
+          "pooled_nd_recall": 0.8153846153846154,
+          "pooled_hn_merge_rate": 0.3548387096774194,
+          "mean_clusters": 14.4,
+          "singleton_share": 0.21247315542644493
+        },
+        {
+          "threshold": 0.43,
+          "mean_ari": 0.3672228592030598,
+          "mean_f1": 0.43144262244184345,
+          "pooled_nd_recall": 0.841025641025641,
+          "pooled_hn_merge_rate": 0.3548387096774194,
+          "mean_clusters": 14.63,
+          "singleton_share": 0.21701078146999198
+        },
+        {
+          "threshold": 0.435,
+          "mean_ari": 0.3595249657992044,
+          "mean_f1": 0.4231365781810322,
+          "pooled_nd_recall": 0.8358974358974359,
+          "pooled_hn_merge_rate": 0.3870967741935484,
+          "mean_clusters": 14.83,
+          "singleton_share": 0.22157860136939087
+        },
+        {
+          "threshold": 0.44,
+          "mean_ari": 0.35438028163789065,
+          "mean_f1": 0.41792815843170894,
+          "pooled_nd_recall": 0.841025641025641,
+          "pooled_hn_merge_rate": 0.3548387096774194,
+          "mean_clusters": 15.02,
+          "singleton_share": 0.22756703932032882
+        },
+        {
+          "threshold": 0.445,
+          "mean_ari": 0.3455114792295511,
+          "mean_f1": 0.40858496886708146,
+          "pooled_nd_recall": 0.8512820512820513,
+          "pooled_hn_merge_rate": 0.3225806451612903,
+          "mean_clusters": 15.28,
+          "singleton_share": 0.24215537780932517
+        },
+        {
+          "threshold": 0.45,
+          "mean_ari": 0.3428058712744268,
+          "mean_f1": 0.40534917449406427,
+          "pooled_nd_recall": 0.8512820512820513,
+          "pooled_hn_merge_rate": 0.2903225806451613,
+          "mean_clusters": 15.44,
+          "singleton_share": 0.2473296662401926
+        },
+        {
+          "threshold": 0.455,
+          "mean_ari": 0.3376332155720275,
+          "mean_f1": 0.3992628452654005,
+          "pooled_nd_recall": 0.8358974358974359,
+          "pooled_hn_merge_rate": 0.3225806451612903,
+          "mean_clusters": 15.65,
+          "singleton_share": 0.2549545658289079
+        },
+        {
+          "threshold": 0.46,
+          "mean_ari": 0.3310042793353714,
+          "mean_f1": 0.3917668621493956,
+          "pooled_nd_recall": 0.8358974358974359,
+          "pooled_hn_merge_rate": 0.3225806451612903,
+          "mean_clusters": 15.89,
+          "singleton_share": 0.2626380880815092
+        },
+        {
+          "threshold": 0.465,
+          "mean_ari": 0.3234594011070914,
+          "mean_f1": 0.3836111804835799,
+          "pooled_nd_recall": 0.841025641025641,
+          "pooled_hn_merge_rate": 0.2903225806451613,
+          "mean_clusters": 16.21,
+          "singleton_share": 0.27399987512487517
+        },
+        {
+          "threshold": 0.47,
+          "mean_ari": 0.31937380616930555,
+          "mean_f1": 0.379240328116994,
+          "pooled_nd_recall": 0.8256410256410256,
+          "pooled_hn_merge_rate": 0.2903225806451613,
+          "mean_clusters": 16.39,
+          "singleton_share": 0.2794808991447149
+        },
+        {
+          "threshold": 0.475,
+          "mean_ari": 0.3149471241913003,
+          "mean_f1": 0.37401767747741455,
+          "pooled_nd_recall": 0.8256410256410256,
+          "pooled_hn_merge_rate": 0.25806451612903225,
+          "mean_clusters": 16.62,
+          "singleton_share": 0.28748078047683306
+        },
+        {
+          "threshold": 0.48,
+          "mean_ari": 0.3098068473787376,
+          "mean_f1": 0.368212017945886,
+          "pooled_nd_recall": 0.8205128205128205,
+          "pooled_hn_merge_rate": 0.25806451612903225,
+          "mean_clusters": 16.84,
+          "singleton_share": 0.29944595141700403
+        },
+        {
+          "threshold": 0.485,
+          "mean_ari": 0.30188664051161673,
+          "mean_f1": 0.3597545250912678,
+          "pooled_nd_recall": 0.7948717948717948,
+          "pooled_hn_merge_rate": 0.3225806451612903,
+          "mean_clusters": 17.11,
+          "singleton_share": 0.3123681100332416
+        },
+        {
+          "threshold": 0.49,
+          "mean_ari": 0.2959434862330903,
+          "mean_f1": 0.3531375949960157,
+          "pooled_nd_recall": 0.7948717948717948,
+          "pooled_hn_merge_rate": 0.3225806451612903,
+          "mean_clusters": 17.3,
+          "singleton_share": 0.3179077388985283
+        },
+        {
+          "threshold": 0.495,
+          "mean_ari": 0.2868803470833554,
+          "mean_f1": 0.3431924960803828,
+          "pooled_nd_recall": 0.7692307692307693,
+          "pooled_hn_merge_rate": 0.3225806451612903,
+          "mean_clusters": 17.56,
+          "singleton_share": 0.32726242697361113
+        },
+        {
+          "threshold": 0.5,
+          "mean_ari": 0.2797518289579679,
+          "mean_f1": 0.334644663697539,
+          "pooled_nd_recall": 0.7794871794871795,
+          "pooled_hn_merge_rate": 0.2903225806451613,
+          "mean_clusters": 17.89,
+          "singleton_share": 0.34039585597151395
+        },
+        {
+          "threshold": 0.505,
+          "mean_ari": 0.2746289842034427,
+          "mean_f1": 0.32843461222755566,
+          "pooled_nd_recall": 0.7794871794871795,
+          "pooled_hn_merge_rate": 0.2903225806451613,
+          "mean_clusters": 18.16,
+          "singleton_share": 0.3555285667548826
+        },
+        {
+          "threshold": 0.51,
+          "mean_ari": 0.26893006427049515,
+          "mean_f1": 0.32220969361480783,
+          "pooled_nd_recall": 0.7794871794871795,
+          "pooled_hn_merge_rate": 0.2903225806451613,
+          "mean_clusters": 18.42,
+          "singleton_share": 0.3672016625917942
+        },
+        {
+          "threshold": 0.515,
+          "mean_ari": 0.25955756320610673,
+          "mean_f1": 0.3120864703122704,
+          "pooled_nd_recall": 0.7692307692307693,
+          "pooled_hn_merge_rate": 0.25806451612903225,
+          "mean_clusters": 18.72,
+          "singleton_share": 0.3781309080539343
+        },
+        {
+          "threshold": 0.52,
+          "mean_ari": 0.2529254250836332,
+          "mean_f1": 0.3042760068021044,
+          "pooled_nd_recall": 0.7487179487179487,
+          "pooled_hn_merge_rate": 0.25806451612903225,
+          "mean_clusters": 19.04,
+          "singleton_share": 0.3905333333333333
+        },
+        {
+          "threshold": 0.525,
+          "mean_ari": 0.24537719465492272,
+          "mean_f1": 0.2959377793455609,
+          "pooled_nd_recall": 0.7435897435897436,
+          "pooled_hn_merge_rate": 0.25806451612903225,
+          "mean_clusters": 19.28,
+          "singleton_share": 0.40332912584491526
+        },
+        {
+          "threshold": 0.53,
+          "mean_ari": 0.23423227531151347,
+          "mean_f1": 0.28305623788161094,
+          "pooled_nd_recall": 0.7230769230769231,
+          "pooled_hn_merge_rate": 0.25806451612903225,
+          "mean_clusters": 19.63,
+          "singleton_share": 0.42122423833476463
+        },
+        {
+          "threshold": 0.535,
+          "mean_ari": 0.22899529570757976,
+          "mean_f1": 0.27701400971724693,
+          "pooled_nd_recall": 0.7230769230769231,
+          "pooled_hn_merge_rate": 0.22580645161290322,
+          "mean_clusters": 19.91,
+          "singleton_share": 0.43155338163298684
+        },
+        {
+          "threshold": 0.54,
+          "mean_ari": 0.22099838398878943,
+          "mean_f1": 0.2676505106800038,
+          "pooled_nd_recall": 0.7128205128205128,
+          "pooled_hn_merge_rate": 0.1935483870967742,
+          "mean_clusters": 20.31,
+          "singleton_share": 0.45088178188770284
+        },
+        {
+          "threshold": 0.545,
+          "mean_ari": 0.21669771642265417,
+          "mean_f1": 0.2627530957274177,
+          "pooled_nd_recall": 0.7128205128205128,
+          "pooled_hn_merge_rate": 0.1935483870967742,
+          "mean_clusters": 20.46,
+          "singleton_share": 0.45720032584374687
+        },
+        {
+          "threshold": 0.55,
+          "mean_ari": 0.20748853830942235,
+          "mean_f1": 0.2521297416601644,
+          "pooled_nd_recall": 0.6820512820512821,
+          "pooled_hn_merge_rate": 0.22580645161290322,
+          "mean_clusters": 20.76,
+          "singleton_share": 0.4725792612358402
+        },
+        {
+          "threshold": 0.555,
+          "mean_ari": 0.20198319717751867,
+          "mean_f1": 0.24562825120299336,
+          "pooled_nd_recall": 0.676923076923077,
+          "pooled_hn_merge_rate": 0.22580645161290322,
+          "mean_clusters": 21.06,
+          "singleton_share": 0.49031290398198285
+        },
+        {
+          "threshold": 0.56,
+          "mean_ari": 0.19570754341608573,
+          "mean_f1": 0.23847030204623215,
+          "pooled_nd_recall": 0.676923076923077,
+          "pooled_hn_merge_rate": 0.22580645161290322,
+          "mean_clusters": 21.34,
+          "singleton_share": 0.5030972635551583
+        },
+        {
+          "threshold": 0.565,
+          "mean_ari": 0.18983276220609827,
+          "mean_f1": 0.23156637983154524,
+          "pooled_nd_recall": 0.676923076923077,
+          "pooled_hn_merge_rate": 0.25806451612903225,
+          "mean_clusters": 21.59,
+          "singleton_share": 0.5151621796332323
+        },
+        {
+          "threshold": 0.57,
+          "mean_ari": 0.18303100139508965,
+          "mean_f1": 0.2234371668273977,
+          "pooled_nd_recall": 0.6564102564102564,
+          "pooled_hn_merge_rate": 0.22580645161290322,
+          "mean_clusters": 21.96,
+          "singleton_share": 0.5342177711907976
+        },
+        {
+          "threshold": 0.575,
+          "mean_ari": 0.17651554063013156,
+          "mean_f1": 0.21569080733250717,
+          "pooled_nd_recall": 0.6461538461538462,
+          "pooled_hn_merge_rate": 0.1935483870967742,
+          "mean_clusters": 22.23,
+          "singleton_share": 0.5493472222222223
+        },
+        {
+          "threshold": 0.58,
+          "mean_ari": 0.169748395034122,
+          "mean_f1": 0.20773345864333714,
+          "pooled_nd_recall": 0.6461538461538462,
+          "pooled_hn_merge_rate": 0.1935483870967742,
+          "mean_clusters": 22.58,
+          "singleton_share": 0.5676222355860514
+        },
+        {
+          "threshold": 0.585,
+          "mean_ari": 0.1647551896072018,
+          "mean_f1": 0.20186286492311725,
+          "pooled_nd_recall": 0.6512820512820513,
+          "pooled_hn_merge_rate": 0.1935483870967742,
+          "mean_clusters": 22.78,
+          "singleton_share": 0.5765138217776375
+        },
+        {
+          "threshold": 0.59,
+          "mean_ari": 0.15634110719293481,
+          "mean_f1": 0.1924577241216258,
+          "pooled_nd_recall": 0.6205128205128205,
+          "pooled_hn_merge_rate": 0.16129032258064516,
+          "mean_clusters": 23.14,
+          "singleton_share": 0.595484059361691
+        },
+        {
+          "threshold": 0.595,
+          "mean_ari": 0.15287225935382623,
+          "mean_f1": 0.1882173309490335,
+          "pooled_nd_recall": 0.6051282051282051,
+          "pooled_hn_merge_rate": 0.16129032258064516,
+          "mean_clusters": 23.33,
+          "singleton_share": 0.6047001321777637
+        },
+        {
+          "threshold": 0.6,
+          "mean_ari": 0.14461180187093123,
+          "mean_f1": 0.17919482561289993,
+          "pooled_nd_recall": 0.5846153846153846,
+          "pooled_hn_merge_rate": 0.16129032258064516,
+          "mean_clusters": 23.49,
+          "singleton_share": 0.6138651842309737
+        },
+        {
+          "threshold": 0.605,
+          "mean_ari": 0.14070209193305935,
+          "mean_f1": 0.1746807754025797,
+          "pooled_nd_recall": 0.5846153846153846,
+          "pooled_hn_merge_rate": 0.0967741935483871,
+          "mean_clusters": 23.67,
+          "singleton_share": 0.625189200711569
+        },
+        {
+          "threshold": 0.61,
+          "mean_ari": 0.13554606277472744,
+          "mean_f1": 0.16825189954895803,
+          "pooled_nd_recall": 0.5846153846153846,
+          "pooled_hn_merge_rate": 0.0967741935483871,
+          "mean_clusters": 23.95,
+          "singleton_share": 0.6412080531310793
+        },
+        {
+          "threshold": 0.615,
+          "mean_ari": 0.13079864574691563,
+          "mean_f1": 0.16233695930836356,
+          "pooled_nd_recall": 0.5743589743589743,
+          "pooled_hn_merge_rate": 0.0967741935483871,
+          "mean_clusters": 24.17,
+          "singleton_share": 0.6543751787685999
+        },
+        {
+          "threshold": 0.62,
+          "mean_ari": 0.1244472954272565,
+          "mean_f1": 0.15464734204159902,
+          "pooled_nd_recall": 0.5538461538461539,
+          "pooled_hn_merge_rate": 0.06451612903225806,
+          "mean_clusters": 24.41,
+          "singleton_share": 0.6686200491759702
+        },
+        {
+          "threshold": 0.625,
+          "mean_ari": 0.12095514812663476,
+          "mean_f1": 0.1502952290663912,
+          "pooled_nd_recall": 0.5384615384615384,
+          "pooled_hn_merge_rate": 0.03225806451612903,
+          "mean_clusters": 24.62,
+          "singleton_share": 0.6822437897628687
+        },
+        {
+          "threshold": 0.63,
+          "mean_ari": 0.11675589618544625,
+          "mean_f1": 0.14489769524154153,
+          "pooled_nd_recall": 0.5282051282051282,
+          "pooled_hn_merge_rate": 0.03225806451612903,
+          "mean_clusters": 24.83,
+          "singleton_share": 0.6970951959590117
+        },
+        {
+          "threshold": 0.635,
+          "mean_ari": 0.10916800792979593,
+          "mean_f1": 0.1369151421012474,
+          "pooled_nd_recall": 0.517948717948718,
+          "pooled_hn_merge_rate": 0.03225806451612903,
+          "mean_clusters": 25.08,
+          "singleton_share": 0.7106617275268592
+        },
+        {
+          "threshold": 0.64,
+          "mean_ari": 0.10387703266104568,
+          "mean_f1": 0.13099070256407935,
+          "pooled_nd_recall": 0.5076923076923077,
+          "pooled_hn_merge_rate": 0.03225806451612903,
+          "mean_clusters": 25.22,
+          "singleton_share": 0.7176555510279193
+        },
+        {
+          "threshold": 0.645,
+          "mean_ari": 0.10040762021986627,
+          "mean_f1": 0.12682280373729293,
+          "pooled_nd_recall": 0.48205128205128206,
+          "pooled_hn_merge_rate": 0.0,
+          "mean_clusters": 25.45,
+          "singleton_share": 0.7292261324932378
+        },
+        {
+          "threshold": 0.65,
+          "mean_ari": 0.0976254089930767,
+          "mean_f1": 0.12346014890179297,
+          "pooled_nd_recall": 0.48717948717948717,
+          "pooled_hn_merge_rate": 0.0,
+          "mean_clusters": 25.65,
+          "singleton_share": 0.7406469301896932
+        }
+      ]
+    },
+    "text-embedding-ada-002": {
+      "model": "openai/text-embedding-ada-002",
+      "dim": 1536,
+      "grid": {
+        "min": 0.0,
+        "max": 0.85,
+        "extended": true,
+        "p5": 0.7369116008281708,
+        "p95": 0.8574801981449127
+      },
+      "peak": {
+        "threshold": 0.775,
+        "mean_ari": 0.5035902864207847,
+        "mean_f1": 0.5919853464692569,
+        "pooled_nd_recall": 0.6820512820512821,
+        "pooled_hn_merge_rate": 0.5483870967741935,
+        "mean_clusters": 7.52,
+        "singleton_share": 0.0616547892896577,
+        "interior": true
+      },
+      "cv": {
+        "per_fold": [
+          0.5275525504845648,
+          0.5333506109944934,
+          0.4747626211870505,
+          0.48899707971640394,
+          0.5246803105192696
+        ],
+        "mean": 0.5098686345803565,
+        "std": 0.02345874600634286
+      },
+      "similarity_percentiles": {
+        "p1": 0.6951646023988723,
+        "p5": 0.7369116008281708,
+        "p25": 0.7672765254974365,
+        "p50": 0.7859951555728912,
+        "p75": 0.808407187461853,
+        "p95": 0.8574801981449127,
+        "p99": 0.8969430923461914
+      },
+      "aggregates": [
+        {
+          "threshold": 0.0,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.005,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.01,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.015,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.02,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.025,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.03,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.035,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.04,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.045,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.05,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.055,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.06,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.065,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.07,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.075,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.08,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.085,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.09,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.095,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.1,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.105,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.11,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.115,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.12,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.125,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.13,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.135,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.14,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.145,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.15,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.155,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.16,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.165,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.17,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.175,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.18,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.185,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.19,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.195,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.2,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.205,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.21,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.215,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.22,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.225,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.23,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.235,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.24,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.245,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.25,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.255,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.26,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.265,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.27,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.275,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.28,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.285,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.29,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.295,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.3,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.305,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.31,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.315,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.32,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.325,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.33,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.335,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.34,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.345,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.35,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.355,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.36,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.365,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.37,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.375,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.38,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.385,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.39,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.395,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.4,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.405,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.41,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.415,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.42,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.425,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.43,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.435,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.44,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.445,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.45,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.455,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.46,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.465,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.47,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.475,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.48,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.485,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.49,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.495,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.5,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.505,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.51,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.515,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.52,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.525,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.53,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.535,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.54,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.545,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.55,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.555,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.56,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.565,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.57,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.575,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.58,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.585,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.59,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.595,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.6,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.605,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.61,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.615,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.62,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.625,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.63,
+          "mean_ari": 0.4336976965637257,
+          "mean_f1": 0.5927972564503783,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.0,
+          "singleton_share": 0.0
+        },
+        {
+          "threshold": 0.635,
+          "mean_ari": 0.43376800487020206,
+          "mean_f1": 0.5928302041172238,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.01,
+          "singleton_share": 0.00022222222222222223
+        },
+        {
+          "threshold": 0.64,
+          "mean_ari": 0.43376800487020206,
+          "mean_f1": 0.5928302041172238,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.01,
+          "singleton_share": 0.00022222222222222223
+        },
+        {
+          "threshold": 0.645,
+          "mean_ari": 0.43395841037485305,
+          "mean_f1": 0.5929168569762999,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.02,
+          "singleton_share": 0.00022222222222222223
+        },
+        {
+          "threshold": 0.65,
+          "mean_ari": 0.43313793853867755,
+          "mean_f1": 0.592169658968828,
+          "pooled_nd_recall": 0.9846153846153847,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.03,
+          "singleton_share": 0.00022222222222222223
+        },
+        {
+          "threshold": 0.655,
+          "mean_ari": 0.43313793853867755,
+          "mean_f1": 0.592169658968828,
+          "pooled_nd_recall": 0.9846153846153847,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.03,
+          "singleton_share": 0.00022222222222222223
+        },
+        {
+          "threshold": 0.66,
+          "mean_ari": 0.43298274330667214,
+          "mean_f1": 0.5920357473917691,
+          "pooled_nd_recall": 0.9846153846153847,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.05,
+          "singleton_share": 0.000747863247863248
+        },
+        {
+          "threshold": 0.665,
+          "mean_ari": 0.433938211155606,
+          "mean_f1": 0.5924499903736703,
+          "pooled_nd_recall": 0.9846153846153847,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.09,
+          "singleton_share": 0.0013235211426000898
+        },
+        {
+          "threshold": 0.67,
+          "mean_ari": 0.4344394249952137,
+          "mean_f1": 0.5928630382549526,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.12,
+          "singleton_share": 0.00156517094017094
+        },
+        {
+          "threshold": 0.675,
+          "mean_ari": 0.43710459922983974,
+          "mean_f1": 0.5941363559401669,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.18,
+          "singleton_share": 0.002288014763014763
+        },
+        {
+          "threshold": 0.68,
+          "mean_ari": 0.43840416272873234,
+          "mean_f1": 0.5950756402871655,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.2,
+          "singleton_share": 0.0027329908395697868
+        },
+        {
+          "threshold": 0.685,
+          "mean_ari": 0.43715609069759387,
+          "mean_f1": 0.5938195001079052,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 0.967741935483871,
+          "mean_clusters": 2.25,
+          "singleton_share": 0.0035635463951253425
+        },
+        {
+          "threshold": 0.69,
+          "mean_ari": 0.4380775088183169,
+          "mean_f1": 0.5942284966513426,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 0.9354838709677419,
+          "mean_clusters": 2.29,
+          "singleton_share": 0.003523142354721302
+        },
+        {
+          "threshold": 0.695,
+          "mean_ari": 0.4365514472550863,
+          "mean_f1": 0.5931077621119172,
+          "pooled_nd_recall": 0.9846153846153847,
+          "pooled_hn_merge_rate": 0.967741935483871,
+          "mean_clusters": 2.35,
+          "singleton_share": 0.005988159063159063
+        },
+        {
+          "threshold": 0.7,
+          "mean_ari": 0.4363956240432737,
+          "mean_f1": 0.5931417958093391,
+          "pooled_nd_recall": 1.0,
+          "pooled_hn_merge_rate": 0.9354838709677419,
+          "mean_clusters": 2.36,
+          "singleton_share": 0.005988159063159063
+        },
+        {
+          "threshold": 0.705,
+          "mean_ari": 0.43601554839934786,
+          "mean_f1": 0.59258695738235,
+          "pooled_nd_recall": 0.9846153846153847,
+          "pooled_hn_merge_rate": 0.967741935483871,
+          "mean_clusters": 2.4,
+          "singleton_share": 0.00684530192030192
+        },
+        {
+          "threshold": 0.71,
+          "mean_ari": 0.43226332092296355,
+          "mean_f1": 0.5896370025226471,
+          "pooled_nd_recall": 0.9846153846153847,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.46,
+          "singleton_share": 0.006523132861290756
+        },
+        {
+          "threshold": 0.715,
+          "mean_ari": 0.43306960960506347,
+          "mean_f1": 0.5893034768948574,
+          "pooled_nd_recall": 0.9692307692307692,
+          "pooled_hn_merge_rate": 1.0,
+          "mean_clusters": 2.57,
+          "singleton_share": 0.008539250077407972
+        },
+        {
+          "threshold": 0.72,
+          "mean_ari": 0.438149140760088,
+          "mean_f1": 0.5918609747979611,
+          "pooled_nd_recall": 0.9435897435897436,
+          "pooled_hn_merge_rate": 0.967741935483871,
+          "mean_clusters": 2.67,
+          "singleton_share": 0.009131557769715665
+        },
+        {
+          "threshold": 0.725,
+          "mean_ari": 0.4388639651597313,
+          "mean_f1": 0.5912073327180244,
+          "pooled_nd_recall": 0.9230769230769231,
+          "pooled_hn_merge_rate": 0.967741935483871,
+          "mean_clusters": 2.8,
+          "singleton_share": 0.010702986341144234
+        },
+        {
+          "threshold": 0.73,
+          "mean_ari": 0.4395720360258143,
+          "mean_f1": 0.5896142385330526,
+          "pooled_nd_recall": 0.9230769230769231,
+          "pooled_hn_merge_rate": 0.967741935483871,
+          "mean_clusters": 3.02,
+          "singleton_share": 0.013949331881568723
+        },
+        {
+          "threshold": 0.735,
+          "mean_ari": 0.4458448824208519,
+          "mean_f1": 0.5907868207597009,
+          "pooled_nd_recall": 0.8358974358974359,
+          "pooled_hn_merge_rate": 0.967741935483871,
+          "mean_clusters": 3.29,
+          "singleton_share": 0.01769341674407464
+        },
+        {
+          "threshold": 0.74,
+          "mean_ari": 0.45227599004896346,
+          "mean_f1": 0.5913906738109674,
+          "pooled_nd_recall": 0.7846153846153846,
+          "pooled_hn_merge_rate": 0.9032258064516129,
+          "mean_clusters": 3.61,
+          "singleton_share": 0.016828788536025378
+        },
+        {
+          "threshold": 0.745,
+          "mean_ari": 0.46665515472135044,
+          "mean_f1": 0.5988055171682285,
+          "pooled_nd_recall": 0.8256410256410256,
+          "pooled_hn_merge_rate": 0.8064516129032258,
+          "mean_clusters": 3.97,
+          "singleton_share": 0.019519759115153853
+        },
+        {
+          "threshold": 0.75,
+          "mean_ari": 0.4729540066582093,
+          "mean_f1": 0.5974886816521714,
+          "pooled_nd_recall": 0.8307692307692308,
+          "pooled_hn_merge_rate": 0.7096774193548387,
+          "mean_clusters": 4.4,
+          "singleton_share": 0.02148934946632315
+        },
+        {
+          "threshold": 0.755,
+          "mean_ari": 0.4850631722840502,
+          "mean_f1": 0.6014766250558747,
+          "pooled_nd_recall": 0.8461538461538461,
+          "pooled_hn_merge_rate": 0.6129032258064516,
+          "mean_clusters": 4.9,
+          "singleton_share": 0.025979906131879817
+        },
+        {
+          "threshold": 0.76,
+          "mean_ari": 0.4878458686151653,
+          "mean_f1": 0.5980106278371204,
+          "pooled_nd_recall": 0.7743589743589744,
+          "pooled_hn_merge_rate": 0.6774193548387096,
+          "mean_clusters": 5.52,
+          "singleton_share": 0.03341741584438953
+        },
+        {
+          "threshold": 0.765,
+          "mean_ari": 0.4955669187692552,
+          "mean_f1": 0.5973880494831826,
+          "pooled_nd_recall": 0.7384615384615385,
+          "pooled_hn_merge_rate": 0.6451612903225806,
+          "mean_clusters": 6.1,
+          "singleton_share": 0.036582685516238146
+        },
+        {
+          "threshold": 0.77,
+          "mean_ari": 0.5030368398849537,
+          "mean_f1": 0.5980404426917553,
+          "pooled_nd_recall": 0.7282051282051282,
+          "pooled_hn_merge_rate": 0.5483870967741935,
+          "mean_clusters": 6.74,
+          "singleton_share": 0.04738709565288512
+        },
+        {
+          "threshold": 0.775,
+          "mean_ari": 0.5035902864207847,
+          "mean_f1": 0.5919853464692569,
+          "pooled_nd_recall": 0.6820512820512821,
+          "pooled_hn_merge_rate": 0.5483870967741935,
+          "mean_clusters": 7.52,
+          "singleton_share": 0.0616547892896577
+        },
+        {
+          "threshold": 0.78,
+          "mean_ari": 0.49066139330476893,
+          "mean_f1": 0.5749752269937696,
+          "pooled_nd_recall": 0.676923076923077,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 8.39,
+          "singleton_share": 0.07360501494119916
+        },
+        {
+          "threshold": 0.785,
+          "mean_ari": 0.4836962824843806,
+          "mean_f1": 0.5635969004087835,
+          "pooled_nd_recall": 0.6666666666666666,
+          "pooled_hn_merge_rate": 0.5483870967741935,
+          "mean_clusters": 9.07,
+          "singleton_share": 0.08032478720110299
+        },
+        {
+          "threshold": 0.79,
+          "mean_ari": 0.4758314190013472,
+          "mean_f1": 0.5529334240993556,
+          "pooled_nd_recall": 0.7076923076923077,
+          "pooled_hn_merge_rate": 0.6451612903225806,
+          "mean_clusters": 9.76,
+          "singleton_share": 0.09285364766812135
+        },
+        {
+          "threshold": 0.795,
+          "mean_ari": 0.4550406377566971,
+          "mean_f1": 0.5310632983016981,
+          "pooled_nd_recall": 0.6410256410256411,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 10.65,
+          "singleton_share": 0.10926892727155885
+        },
+        {
+          "threshold": 0.8,
+          "mean_ari": 0.44359192422976584,
+          "mean_f1": 0.5161865764453952,
+          "pooled_nd_recall": 0.5948717948717949,
+          "pooled_hn_merge_rate": 0.5483870967741935,
+          "mean_clusters": 11.42,
+          "singleton_share": 0.12402479063334326
+        },
+        {
+          "threshold": 0.805,
+          "mean_ari": 0.4212449546416505,
+          "mean_f1": 0.4926976076756343,
+          "pooled_nd_recall": 0.6307692307692307,
+          "pooled_hn_merge_rate": 0.5161290322580645,
+          "mean_clusters": 12.14,
+          "singleton_share": 0.14375531332702385
+        },
+        {
+          "threshold": 0.81,
+          "mean_ari": 0.3958771747069128,
+          "mean_f1": 0.46376658040195146,
+          "pooled_nd_recall": 0.7076923076923077,
+          "pooled_hn_merge_rate": 0.41935483870967744,
+          "mean_clusters": 13.12,
+          "singleton_share": 0.17040749988315773
+        },
+        {
+          "threshold": 0.815,
+          "mean_ari": 0.38266105511834847,
+          "mean_f1": 0.4487502535528599,
+          "pooled_nd_recall": 0.8102564102564103,
+          "pooled_hn_merge_rate": 0.3548387096774194,
+          "mean_clusters": 13.84,
+          "singleton_share": 0.18885221321076584
+        },
+        {
+          "threshold": 0.82,
+          "mean_ari": 0.3439839322847439,
+          "mean_f1": 0.4071025632026176,
+          "pooled_nd_recall": 0.7743589743589744,
+          "pooled_hn_merge_rate": 0.3225806451612903,
+          "mean_clusters": 14.94,
+          "singleton_share": 0.22095636205899363
+        },
+        {
+          "threshold": 0.825,
+          "mean_ari": 0.3277355603818393,
+          "mean_f1": 0.38937638859654167,
+          "pooled_nd_recall": 0.7794871794871795,
+          "pooled_hn_merge_rate": 0.2903225806451613,
+          "mean_clusters": 15.62,
+          "singleton_share": 0.24707312760339079
+        },
+        {
+          "threshold": 0.83,
+          "mean_ari": 0.3068092880904549,
+          "mean_f1": 0.3662027303573392,
+          "pooled_nd_recall": 0.7794871794871795,
+          "pooled_hn_merge_rate": 0.22580645161290322,
+          "mean_clusters": 16.32,
+          "singleton_share": 0.2756121657582184
+        },
+        {
+          "threshold": 0.835,
+          "mean_ari": 0.28425911844238994,
+          "mean_f1": 0.3404572817470962,
+          "pooled_nd_recall": 0.7743589743589744,
+          "pooled_hn_merge_rate": 0.25806451612903225,
+          "mean_clusters": 17.31,
+          "singleton_share": 0.3109616236103079
+        },
+        {
+          "threshold": 0.84,
+          "mean_ari": 0.2583714409362383,
+          "mean_f1": 0.311125032964563,
+          "pooled_nd_recall": 0.7692307692307693,
+          "pooled_hn_merge_rate": 0.25806451612903225,
+          "mean_clusters": 18.34,
+          "singleton_share": 0.3544846211537001
+        },
+        {
+          "threshold": 0.845,
+          "mean_ari": 0.23282001187233248,
+          "mean_f1": 0.2822983349723716,
+          "pooled_nd_recall": 0.7333333333333333,
+          "pooled_hn_merge_rate": 0.25806451612903225,
+          "mean_clusters": 19.3,
+          "singleton_share": 0.4027818498752709
+        },
+        {
+          "threshold": 0.85,
+          "mean_ari": 0.21254395536477,
+          "mean_f1": 0.25890792642331506,
+          "pooled_nd_recall": 0.6615384615384615,
+          "pooled_hn_merge_rate": 0.1935483870967742,
+          "mean_clusters": 20.25,
+          "singleton_share": 0.44191854220341065
+        }
+      ]
+    },
+    "text-embedding-3-large": {
+      "model": "openai/text-embedding-3-large",
+      "dim": 3072,
+      "grid": {
+        "min": 0.15,
+        "max": 0.65,
+        "extended": false,
+        "p5": 0.19699082002043725,
+        "p95": 0.5819667428731916
+      },
+      "peak": {
+        "threshold": 0.305,
+        "mean_ari": 0.5699329785467956,
+        "mean_f1": 0.6463124319424389,
+        "pooled_nd_recall": 0.7128205128205128,
+        "pooled_hn_merge_rate": 0.5806451612903226,
+        "mean_clusters": 7.25,
+        "singleton_share": 0.04382092505447768,
+        "interior": true
+      },
+      "cv": {
+        "per_fold": [
+          0.5819743714707948,
+          0.6496337438383668,
+          0.5546800261715207,
+          0.5317819247702394,
+          0.634537165876864
+        ],
+        "mean": 0.5905214464255572,
+        "std": 0.045254035322037166
+      },
+      "similarity_percentiles": {
+        "p1": 0.13159851372241974,
+        "p5": 0.19699082002043725,
+        "p25": 0.27044159173965454,
+        "p50": 0.3261527717113495,
+        "p75": 0.4020540416240692,
+        "p95": 0.5819667428731916,
+        "p99": 0.7170923858880996
+      },
+      "aggregates": [
+        {
+          "threshold": 0.15,
+          "mean_ari": 0.4489134006266034,
+          "mean_f1": 0.6001389641156163,
+          "pooled_nd_recall": 0.958974358974359,
+          "pooled_hn_merge_rate": 0.967741935483871,
+          "mean_clusters": 2.51,
+          "singleton_share": 0.007642117823696771
+        },
+        {
+          "threshold": 0.155,
+          "mean_ari": 0.45274426706166965,
+          "mean_f1": 0.6020318275981219,
+          "pooled_nd_recall": 0.9282051282051282,
+          "pooled_hn_merge_rate": 0.9354838709677419,
+          "mean_clusters": 2.57,
+          "singleton_share": 0.0075481328612907565
+        },
+        {
+          "threshold": 0.16,
+          "mean_ari": 0.45559390690629015,
+          "mean_f1": 0.6032871860422493,
+          "pooled_nd_recall": 0.9076923076923077,
+          "pooled_hn_merge_rate": 0.9354838709677419,
+          "mean_clusters": 2.65,
+          "singleton_share": 0.0075481328612907565
+        },
+        {
+          "threshold": 0.165,
+          "mean_ari": 0.45585016438786446,
+          "mean_f1": 0.6028089480686603,
+          "pooled_nd_recall": 0.8871794871794871,
+          "pooled_hn_merge_rate": 0.967741935483871,
+          "mean_clusters": 2.69,
+          "singleton_share": 0.007905275718433613
+        },
+        {
+          "threshold": 0.17,
+          "mean_ari": 0.46176501552685173,
+          "mean_f1": 0.6053062476331267,
+          "pooled_nd_recall": 0.8564102564102564,
+          "pooled_hn_merge_rate": 0.9032258064516129,
+          "mean_clusters": 2.81,
+          "singleton_share": 0.008705275718433613
+        },
+        {
+          "threshold": 0.175,
+          "mean_ari": 0.4613050716375346,
+          "mean_f1": 0.6041550160468929,
+          "pooled_nd_recall": 0.8666666666666667,
+          "pooled_hn_merge_rate": 0.9032258064516129,
+          "mean_clusters": 2.95,
+          "singleton_share": 0.01050273264746949
+        },
+        {
+          "threshold": 0.18,
+          "mean_ari": 0.4671363836542415,
+          "mean_f1": 0.6072532631937785,
+          "pooled_nd_recall": 0.8564102564102564,
+          "pooled_hn_merge_rate": 0.9032258064516129,
+          "mean_clusters": 3.09,
+          "singleton_share": 0.010795373340110182
+        },
+        {
+          "threshold": 0.185,
+          "mean_ari": 0.474918551373361,
+          "mean_f1": 0.6114932002512251,
+          "pooled_nd_recall": 0.8666666666666667,
+          "pooled_hn_merge_rate": 0.8709677419354839,
+          "mean_clusters": 3.21,
+          "singleton_share": 0.013046104334262227
+        },
+        {
+          "threshold": 0.19,
+          "mean_ari": 0.4780626568455782,
+          "mean_f1": 0.6128291994239177,
+          "pooled_nd_recall": 0.8769230769230769,
+          "pooled_hn_merge_rate": 0.8064516129032258,
+          "mean_clusters": 3.28,
+          "singleton_share": 0.012984245140824087
+        },
+        {
+          "threshold": 0.195,
+          "mean_ari": 0.4836260967701101,
+          "mean_f1": 0.614608003236454,
+          "pooled_nd_recall": 0.8256410256410256,
+          "pooled_hn_merge_rate": 0.8387096774193549,
+          "mean_clusters": 3.42,
+          "singleton_share": 0.014053779772858719
+        },
+        {
+          "threshold": 0.2,
+          "mean_ari": 0.49071756205149425,
+          "mean_f1": 0.6179440222341582,
+          "pooled_nd_recall": 0.8,
+          "pooled_hn_merge_rate": 0.7741935483870968,
+          "mean_clusters": 3.57,
+          "singleton_share": 0.014414747752247749
+        },
+        {
+          "threshold": 0.205,
+          "mean_ari": 0.4967622912194035,
+          "mean_f1": 0.6208086996029316,
+          "pooled_nd_recall": 0.7846153846153846,
+          "pooled_hn_merge_rate": 0.8387096774193549,
+          "mean_clusters": 3.72,
+          "singleton_share": 0.015250289987789989
+        },
+        {
+          "threshold": 0.21,
+          "mean_ari": 0.5072581813369438,
+          "mean_f1": 0.627538520189336,
+          "pooled_nd_recall": 0.7538461538461538,
+          "pooled_hn_merge_rate": 0.8064516129032258,
+          "mean_clusters": 3.79,
+          "singleton_share": 0.014769509657009657
+        },
+        {
+          "threshold": 0.215,
+          "mean_ari": 0.5157407963170827,
+          "mean_f1": 0.6320879448554776,
+          "pooled_nd_recall": 0.7743589743589744,
+          "pooled_hn_merge_rate": 0.8064516129032258,
+          "mean_clusters": 3.92,
+          "singleton_share": 0.01376407065157065
+        },
+        {
+          "threshold": 0.22,
+          "mean_ari": 0.5293048013169533,
+          "mean_f1": 0.6402405560760458,
+          "pooled_nd_recall": 0.7384615384615385,
+          "pooled_hn_merge_rate": 0.7741935483870968,
+          "mean_clusters": 4.09,
+          "singleton_share": 0.015183946828025773
+        },
+        {
+          "threshold": 0.225,
+          "mean_ari": 0.5354235928604486,
+          "mean_f1": 0.6425387780055486,
+          "pooled_nd_recall": 0.7282051282051282,
+          "pooled_hn_merge_rate": 0.7741935483870968,
+          "mean_clusters": 4.3,
+          "singleton_share": 0.01639827738051422
+        },
+        {
+          "threshold": 0.23,
+          "mean_ari": 0.5393093271439355,
+          "mean_f1": 0.6451684529905903,
+          "pooled_nd_recall": 0.7589743589743589,
+          "pooled_hn_merge_rate": 0.7741935483870968,
+          "mean_clusters": 4.47,
+          "singleton_share": 0.019657385158700948
+        },
+        {
+          "threshold": 0.235,
+          "mean_ari": 0.5442207462665763,
+          "mean_f1": 0.6477806735033088,
+          "pooled_nd_recall": 0.7846153846153846,
+          "pooled_hn_merge_rate": 0.7741935483870968,
+          "mean_clusters": 4.62,
+          "singleton_share": 0.02033621860595545
+        },
+        {
+          "threshold": 0.24,
+          "mean_ari": 0.5467987241829906,
+          "mean_f1": 0.6486347462712572,
+          "pooled_nd_recall": 0.7846153846153846,
+          "pooled_hn_merge_rate": 0.8064516129032258,
+          "mean_clusters": 4.66,
+          "singleton_share": 0.019871211390948232
+        },
+        {
+          "threshold": 0.245,
+          "mean_ari": 0.5515388200084724,
+          "mean_f1": 0.6501753698949281,
+          "pooled_nd_recall": 0.7846153846153846,
+          "pooled_hn_merge_rate": 0.8064516129032258,
+          "mean_clusters": 4.79,
+          "singleton_share": 0.019887600119179068
+        },
+        {
+          "threshold": 0.25,
+          "mean_ari": 0.5556295619866956,
+          "mean_f1": 0.6524279729305795,
+          "pooled_nd_recall": 0.764102564102564,
+          "pooled_hn_merge_rate": 0.7741935483870968,
+          "mean_clusters": 5.02,
+          "singleton_share": 0.021371637134795028
+        },
+        {
+          "threshold": 0.255,
+          "mean_ari": 0.5565098045936562,
+          "mean_f1": 0.6506477434909849,
+          "pooled_nd_recall": 0.8153846153846154,
+          "pooled_hn_merge_rate": 0.7741935483870968,
+          "mean_clusters": 5.24,
+          "singleton_share": 0.02295275229156808
+        },
+        {
+          "threshold": 0.26,
+          "mean_ari": 0.5489649150858891,
+          "mean_f1": 0.6439378842067031,
+          "pooled_nd_recall": 0.7846153846153846,
+          "pooled_hn_merge_rate": 0.7419354838709677,
+          "mean_clusters": 5.42,
+          "singleton_share": 0.026100308682545523
+        },
+        {
+          "threshold": 0.265,
+          "mean_ari": 0.554948601067132,
+          "mean_f1": 0.6472107575820937,
+          "pooled_nd_recall": 0.7589743589743589,
+          "pooled_hn_merge_rate": 0.7096774193548387,
+          "mean_clusters": 5.64,
+          "singleton_share": 0.026957153226890063
+        },
+        {
+          "threshold": 0.27,
+          "mean_ari": 0.5553965815264401,
+          "mean_f1": 0.6461980805152675,
+          "pooled_nd_recall": 0.7589743589743589,
+          "pooled_hn_merge_rate": 0.5483870967741935,
+          "mean_clusters": 5.9,
+          "singleton_share": 0.03108596074977654
+        },
+        {
+          "threshold": 0.275,
+          "mean_ari": 0.5608242774450494,
+          "mean_f1": 0.6493360387443694,
+          "pooled_nd_recall": 0.7538461538461538,
+          "pooled_hn_merge_rate": 0.6129032258064516,
+          "mean_clusters": 6.02,
+          "singleton_share": 0.03149421937711411
+        },
+        {
+          "threshold": 0.28,
+          "mean_ari": 0.5564584127928583,
+          "mean_f1": 0.6438689771192467,
+          "pooled_nd_recall": 0.7435897435897436,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 6.25,
+          "singleton_share": 0.034317145281618965
+        },
+        {
+          "threshold": 0.285,
+          "mean_ari": 0.561526196199312,
+          "mean_f1": 0.6461364968376343,
+          "pooled_nd_recall": 0.7487179487179487,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 6.43,
+          "singleton_share": 0.035394435608251396
+        },
+        {
+          "threshold": 0.29,
+          "mean_ari": 0.5633583855582627,
+          "mean_f1": 0.644904052644808,
+          "pooled_nd_recall": 0.764102564102564,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 6.68,
+          "singleton_share": 0.0365134846148004
+        },
+        {
+          "threshold": 0.295,
+          "mean_ari": 0.5620784987665897,
+          "mean_f1": 0.6428846434150028,
+          "pooled_nd_recall": 0.7384615384615385,
+          "pooled_hn_merge_rate": 0.5483870967741935,
+          "mean_clusters": 6.83,
+          "singleton_share": 0.03865591835065519
+        },
+        {
+          "threshold": 0.3,
+          "mean_ari": 0.560984558376593,
+          "mean_f1": 0.6406500657044779,
+          "pooled_nd_recall": 0.717948717948718,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 7.06,
+          "singleton_share": 0.04019046136611926
+        },
+        {
+          "threshold": 0.305,
+          "mean_ari": 0.5699329785467956,
+          "mean_f1": 0.6463124319424389,
+          "pooled_nd_recall": 0.7128205128205128,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 7.25,
+          "singleton_share": 0.04382092505447768
+        },
+        {
+          "threshold": 0.31,
+          "mean_ari": 0.5663448323622375,
+          "mean_f1": 0.6418763956822697,
+          "pooled_nd_recall": 0.7333333333333333,
+          "pooled_hn_merge_rate": 0.5483870967741935,
+          "mean_clusters": 7.53,
+          "singleton_share": 0.045929709544841116
+        },
+        {
+          "threshold": 0.315,
+          "mean_ari": 0.5666677146510267,
+          "mean_f1": 0.6413040281267415,
+          "pooled_nd_recall": 0.7230769230769231,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 7.77,
+          "singleton_share": 0.04994637854835224
+        },
+        {
+          "threshold": 0.32,
+          "mean_ari": 0.5664355520194597,
+          "mean_f1": 0.6405882887948091,
+          "pooled_nd_recall": 0.6871794871794872,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 7.93,
+          "singleton_share": 0.05552744076099339
+        },
+        {
+          "threshold": 0.325,
+          "mean_ari": 0.560399927996927,
+          "mean_f1": 0.6336246584466688,
+          "pooled_nd_recall": 0.6820512820512821,
+          "pooled_hn_merge_rate": 0.5161290322580645,
+          "mean_clusters": 8.2,
+          "singleton_share": 0.05580403521916679
+        },
+        {
+          "threshold": 0.33,
+          "mean_ari": 0.5504755373390813,
+          "mean_f1": 0.6235702475847212,
+          "pooled_nd_recall": 0.6666666666666666,
+          "pooled_hn_merge_rate": 0.5483870967741935,
+          "mean_clusters": 8.48,
+          "singleton_share": 0.0657082825799931
+        },
+        {
+          "threshold": 0.335,
+          "mean_ari": 0.5484491790663312,
+          "mean_f1": 0.6208901403757432,
+          "pooled_nd_recall": 0.6512820512820513,
+          "pooled_hn_merge_rate": 0.5806451612903226,
+          "mean_clusters": 8.68,
+          "singleton_share": 0.06962009737338684
+        },
+        {
+          "threshold": 0.34,
+          "mean_ari": 0.5425955812151931,
+          "mean_f1": 0.6148151975677492,
+          "pooled_nd_recall": 0.6512820512820513,
+          "pooled_hn_merge_rate": 0.5483870967741935,
+          "mean_clusters": 8.83,
+          "singleton_share": 0.07008265053659789
+        },
+        {
+          "threshold": 0.345,
+          "mean_ari": 0.5360593200482023,
+          "mean_f1": 0.6076195123401358,
+          "pooled_nd_recall": 0.676923076923077,
+          "pooled_hn_merge_rate": 0.4838709677419355,
+          "mean_clusters": 9.08,
+          "singleton_share": 0.0730179043909307
+        },
+        {
+          "threshold": 0.35,
+          "mean_ari": 0.529503187967188,
+          "mean_f1": 0.6006185951671652,
+          "pooled_nd_recall": 0.6974358974358974,
+          "pooled_hn_merge_rate": 0.4838709677419355,
+          "mean_clusters": 9.32,
+          "singleton_share": 0.07726767961570592
+        },
+        {
+          "threshold": 0.355,
+          "mean_ari": 0.5233389482917626,
+          "mean_f1": 0.5927804046178601,
+          "pooled_nd_recall": 0.6974358974358974,
+          "pooled_hn_merge_rate": 0.4838709677419355,
+          "mean_clusters": 9.61,
+          "singleton_share": 0.08035270153822786
+        },
+        {
+          "threshold": 0.36,
+          "mean_ari": 0.518624867637498,
+          "mean_f1": 0.5876535111653333,
+          "pooled_nd_recall": 0.6820512820512821,
+          "pooled_hn_merge_rate": 0.4838709677419355,
+          "mean_clusters": 9.8,
+          "singleton_share": 0.0835970747819432
+        },
+        {
+          "threshold": 0.365,
+          "mean_ari": 0.5096376875181962,
+          "mean_f1": 0.5777899412361939,
+          "pooled_nd_recall": 0.6974358974358974,
+          "pooled_hn_merge_rate": 0.45161290322580644,
+          "mean_clusters": 9.99,
+          "singleton_share": 0.0822632893422367
+        },
+        {
+          "threshold": 0.37,
+          "mean_ari": 0.5003210056344448,
+          "mean_f1": 0.5686754200160427,
+          "pooled_nd_recall": 0.7282051282051282,
+          "pooled_hn_merge_rate": 0.3870967741935484,
+          "mean_clusters": 10.31,
+          "singleton_share": 0.09099136192754614
+        },
+        {
+          "threshold": 0.375,
+          "mean_ari": 0.4967907980264579,
+          "mean_f1": 0.5644426062686488,
+          "pooled_nd_recall": 0.7435897435897436,
+          "pooled_hn_merge_rate": 0.41935483870967744,
+          "mean_clusters": 10.59,
+          "singleton_share": 0.09836790198105985
+        },
+        {
+          "threshold": 0.38,
+          "mean_ari": 0.4887474033812241,
+          "mean_f1": 0.5564666793705298,
+          "pooled_nd_recall": 0.7435897435897436,
+          "pooled_hn_merge_rate": 0.41935483870967744,
+          "mean_clusters": 10.79,
+          "singleton_share": 0.10342140125955916
+        },
+        {
+          "threshold": 0.385,
+          "mean_ari": 0.48310332774473397,
+          "mean_f1": 0.5504713957374989,
+          "pooled_nd_recall": 0.7230769230769231,
+          "pooled_hn_merge_rate": 0.45161290322580644,
+          "mean_clusters": 11.15,
+          "singleton_share": 0.11754000714198082
+        },
+        {
+          "threshold": 0.39,
+          "mean_ari": 0.4711088297508564,
+          "mean_f1": 0.5385423640086844,
+          "pooled_nd_recall": 0.7384615384615385,
+          "pooled_hn_merge_rate": 0.41935483870967744,
+          "mean_clusters": 11.4,
+          "singleton_share": 0.12134528570844358
+        },
+        {
+          "threshold": 0.395,
+          "mean_ari": 0.47030265886566125,
+          "mean_f1": 0.5365556439907943,
+          "pooled_nd_recall": 0.7282051282051282,
+          "pooled_hn_merge_rate": 0.3870967741935484,
+          "mean_clusters": 11.63,
+          "singleton_share": 0.12432150115965905
+        },
+        {
+          "threshold": 0.4,
+          "mean_ari": 0.4676501898585422,
+          "mean_f1": 0.5332094870376711,
+          "pooled_nd_recall": 0.7076923076923077,
+          "pooled_hn_merge_rate": 0.41935483870967744,
+          "mean_clusters": 11.83,
+          "singleton_share": 0.12869908833856203
+        },
+        {
+          "threshold": 0.405,
+          "mean_ari": 0.4622731023015893,
+          "mean_f1": 0.5270790616477266,
+          "pooled_nd_recall": 0.7128205128205128,
+          "pooled_hn_merge_rate": 0.45161290322580644,
+          "mean_clusters": 12.07,
+          "singleton_share": 0.1334774425866531
+        },
+        {
+          "threshold": 0.41,
+          "mean_ari": 0.45392653495446056,
+          "mean_f1": 0.51831136929064,
+          "pooled_nd_recall": 0.7230769230769231,
+          "pooled_hn_merge_rate": 0.3548387096774194,
+          "mean_clusters": 12.3,
+          "singleton_share": 0.13873744274731115
+        },
+        {
+          "threshold": 0.415,
+          "mean_ari": 0.45207903745348527,
+          "mean_f1": 0.5158173235829614,
+          "pooled_nd_recall": 0.764102564102564,
+          "pooled_hn_merge_rate": 0.3225806451612903,
+          "mean_clusters": 12.47,
+          "singleton_share": 0.14126204190546296
+        },
+        {
+          "threshold": 0.42,
+          "mean_ari": 0.44664369402595805,
+          "mean_f1": 0.5101635391241149,
+          "pooled_nd_recall": 0.7948717948717948,
+          "pooled_hn_merge_rate": 0.2903225806451613,
+          "mean_clusters": 12.75,
+          "singleton_share": 0.1497299714174714
+        },
+        {
+          "threshold": 0.425,
+          "mean_ari": 0.43723997311137164,
+          "mean_f1": 0.50150392932987,
+          "pooled_nd_recall": 0.7948717948717948,
+          "pooled_hn_merge_rate": 0.3548387096774194,
+          "mean_clusters": 12.94,
+          "singleton_share": 0.1559674272365062
+        },
+        {
+          "threshold": 0.43,
+          "mean_ari": 0.42501945355728,
+          "mean_f1": 0.48872625549105203,
+          "pooled_nd_recall": 0.8307692307692308,
+          "pooled_hn_merge_rate": 0.3548387096774194,
+          "mean_clusters": 13.26,
+          "singleton_share": 0.16911659846001953
+        },
+        {
+          "threshold": 0.435,
+          "mean_ari": 0.42044839715047194,
+          "mean_f1": 0.4838281380865224,
+          "pooled_nd_recall": 0.841025641025641,
+          "pooled_hn_merge_rate": 0.41935483870967744,
+          "mean_clusters": 13.47,
+          "singleton_share": 0.1746452242202242
+        },
+        {
+          "threshold": 0.44,
+          "mean_ari": 0.411776916722231,
+          "mean_f1": 0.474324826816326,
+          "pooled_nd_recall": 0.8461538461538461,
+          "pooled_hn_merge_rate": 0.41935483870967744,
+          "mean_clusters": 13.73,
+          "singleton_share": 0.18302965901058005
+        },
+        {
+          "threshold": 0.445,
+          "mean_ari": 0.405421541202892,
+          "mean_f1": 0.46656298566271487,
+          "pooled_nd_recall": 0.8666666666666667,
+          "pooled_hn_merge_rate": 0.3225806451612903,
+          "mean_clusters": 14.06,
+          "singleton_share": 0.1896389834580624
+        },
+        {
+          "threshold": 0.45,
+          "mean_ari": 0.3976395619694464,
+          "mean_f1": 0.4584035890202809,
+          "pooled_nd_recall": 0.8153846153846154,
+          "pooled_hn_merge_rate": 0.3548387096774194,
+          "mean_clusters": 14.33,
+          "singleton_share": 0.1950257623954992
+        },
+        {
+          "threshold": 0.455,
+          "mean_ari": 0.3923902696521454,
+          "mean_f1": 0.45280188577652836,
+          "pooled_nd_recall": 0.8307692307692308,
+          "pooled_hn_merge_rate": 0.3548387096774194,
+          "mean_clusters": 14.6,
+          "singleton_share": 0.201643684458816
+        },
+        {
+          "threshold": 0.46,
+          "mean_ari": 0.3896492414069965,
+          "mean_f1": 0.4493388343382771,
+          "pooled_nd_recall": 0.8512820512820513,
+          "pooled_hn_merge_rate": 0.25806451612903225,
+          "mean_clusters": 14.8,
+          "singleton_share": 0.20941086515823357
+        },
+        {
+          "threshold": 0.465,
+          "mean_ari": 0.3808660708500667,
+          "mean_f1": 0.4402919056756667,
+          "pooled_nd_recall": 0.8512820512820513,
+          "pooled_hn_merge_rate": 0.22580645161290322,
+          "mean_clusters": 15.08,
+          "singleton_share": 0.2173762686874529
+        },
+        {
+          "threshold": 0.47,
+          "mean_ari": 0.3715958253243982,
+          "mean_f1": 0.43034307545828926,
+          "pooled_nd_recall": 0.8564102564102564,
+          "pooled_hn_merge_rate": 0.22580645161290322,
+          "mean_clusters": 15.4,
+          "singleton_share": 0.22962481334455018
+        },
+        {
+          "threshold": 0.475,
+          "mean_ari": 0.3576157708838382,
+          "mean_f1": 0.4176381567379987,
+          "pooled_nd_recall": 0.8564102564102564,
+          "pooled_hn_merge_rate": 0.2903225806451613,
+          "mean_clusters": 15.65,
+          "singleton_share": 0.24236493637941006
+        },
+        {
+          "threshold": 0.48,
+          "mean_ari": 0.34959991226646137,
+          "mean_f1": 0.4085518361994774,
+          "pooled_nd_recall": 0.841025641025641,
+          "pooled_hn_merge_rate": 0.3225806451612903,
+          "mean_clusters": 15.92,
+          "singleton_share": 0.25517373678952626
+        },
+        {
+          "threshold": 0.485,
+          "mean_ari": 0.3423457880722703,
+          "mean_f1": 0.4005647313707438,
+          "pooled_nd_recall": 0.8205128205128205,
+          "pooled_hn_merge_rate": 0.2903225806451613,
+          "mean_clusters": 16.13,
+          "singleton_share": 0.2633238732028206
+        },
+        {
+          "threshold": 0.49,
+          "mean_ari": 0.336957378112433,
+          "mean_f1": 0.39558271331710726,
+          "pooled_nd_recall": 0.8205128205128205,
+          "pooled_hn_merge_rate": 0.2903225806451613,
+          "mean_clusters": 16.24,
+          "singleton_share": 0.2681891414871678
+        },
+        {
+          "threshold": 0.495,
+          "mean_ari": 0.3264110154631761,
+          "mean_f1": 0.38361571861949,
+          "pooled_nd_recall": 0.8153846153846154,
+          "pooled_hn_merge_rate": 0.25806451612903225,
+          "mean_clusters": 16.59,
+          "singleton_share": 0.2827351195588038
+        },
+        {
+          "threshold": 0.5,
+          "mean_ari": 0.3190295230394922,
+          "mean_f1": 0.37630552583898746,
+          "pooled_nd_recall": 0.8205128205128205,
+          "pooled_hn_merge_rate": 0.22580645161290322,
+          "mean_clusters": 16.81,
+          "singleton_share": 0.29333327973196394
+        },
+        {
+          "threshold": 0.505,
+          "mean_ari": 0.31382154455961436,
+          "mean_f1": 0.37038969413561446,
+          "pooled_nd_recall": 0.8102564102564103,
+          "pooled_hn_merge_rate": 0.22580645161290322,
+          "mean_clusters": 17.04,
+          "singleton_share": 0.3003097495340916
+        },
+        {
+          "threshold": 0.51,
+          "mean_ari": 0.30517957264906465,
+          "mean_f1": 0.3608771116762759,
+          "pooled_nd_recall": 0.8307692307692308,
+          "pooled_hn_merge_rate": 0.22580645161290322,
+          "mean_clusters": 17.32,
+          "singleton_share": 0.3118269404572036
+        },
+        {
+          "threshold": 0.515,
+          "mean_ari": 0.29874944746210724,
+          "mean_f1": 0.35348284555915177,
+          "pooled_nd_recall": 0.8153846153846154,
+          "pooled_hn_merge_rate": 0.22580645161290322,
+          "mean_clusters": 17.59,
+          "singleton_share": 0.3248862639553428
+        },
+        {
+          "threshold": 0.52,
+          "mean_ari": 0.2938059076177428,
+          "mean_f1": 0.34776116419392594,
+          "pooled_nd_recall": 0.8,
+          "pooled_hn_merge_rate": 0.2903225806451613,
+          "mean_clusters": 17.75,
+          "singleton_share": 0.329559180147338
+        },
+        {
+          "threshold": 0.525,
+          "mean_ari": 0.28405345934718407,
+          "mean_f1": 0.3369498839566176,
+          "pooled_nd_recall": 0.7897435897435897,
+          "pooled_hn_merge_rate": 0.22580645161290322,
+          "mean_clusters": 18.12,
+          "singleton_share": 0.3474332851359167
+        },
+        {
+          "threshold": 0.53,
+          "mean_ari": 0.2789573320164224,
+          "mean_f1": 0.3313789002251532,
+          "pooled_nd_recall": 0.7794871794871795,
+          "pooled_hn_merge_rate": 0.22580645161290322,
+          "mean_clusters": 18.32,
+          "singleton_share": 0.3570538122696017
+        },
+        {
+          "threshold": 0.535,
+          "mean_ari": 0.27310739305049286,
+          "mean_f1": 0.32455521141460836,
+          "pooled_nd_recall": 0.7743589743589744,
+          "pooled_hn_merge_rate": 0.16129032258064516,
+          "mean_clusters": 18.6,
+          "singleton_share": 0.3690030541826594
+        },
+        {
+          "threshold": 0.54,
+          "mean_ari": 0.2648030967442167,
+          "mean_f1": 0.3154993445800207,
+          "pooled_nd_recall": 0.7692307692307693,
+          "pooled_hn_merge_rate": 0.1935483870967742,
+          "mean_clusters": 18.94,
+          "singleton_share": 0.3864942164560585
+        },
+        {
+          "threshold": 0.545,
+          "mean_ari": 0.25900143567502215,
+          "mean_f1": 0.30898245312132594,
+          "pooled_nd_recall": 0.7846153846153846,
+          "pooled_hn_merge_rate": 0.1935483870967742,
+          "mean_clusters": 19.15,
+          "singleton_share": 0.39748344732752633
+        },
+        {
+          "threshold": 0.55,
+          "mean_ari": 0.2518422696315055,
+          "mean_f1": 0.3010661532154161,
+          "pooled_nd_recall": 0.7692307692307693,
+          "pooled_hn_merge_rate": 0.1935483870967742,
+          "mean_clusters": 19.45,
+          "singleton_share": 0.41199283793691693
+        },
+        {
+          "threshold": 0.555,
+          "mean_ari": 0.23558789956706086,
+          "mean_f1": 0.28319927987937454,
+          "pooled_nd_recall": 0.7025641025641025,
+          "pooled_hn_merge_rate": 0.16129032258064516,
+          "mean_clusters": 19.79,
+          "singleton_share": 0.42756679957469435
+        },
+        {
+          "threshold": 0.56,
+          "mean_ari": 0.23140604790440075,
+          "mean_f1": 0.2783877511404172,
+          "pooled_nd_recall": 0.6717948717948717,
+          "pooled_hn_merge_rate": 0.0967741935483871,
+          "mean_clusters": 20.07,
+          "singleton_share": 0.43960999388038857
+        },
+        {
+          "threshold": 0.565,
+          "mean_ari": 0.22593646180972585,
+          "mean_f1": 0.27243280927513935,
+          "pooled_nd_recall": 0.6666666666666666,
+          "pooled_hn_merge_rate": 0.0967741935483871,
+          "mean_clusters": 20.31,
+          "singleton_share": 0.4486133749291644
+        },
+        {
+          "threshold": 0.57,
+          "mean_ari": 0.21815132128641573,
+          "mean_f1": 0.2637882077979327,
+          "pooled_nd_recall": 0.6820512820512821,
+          "pooled_hn_merge_rate": 0.0967741935483871,
+          "mean_clusters": 20.61,
+          "singleton_share": 0.46402988707199233
+        },
+        {
+          "threshold": 0.575,
+          "mean_ari": 0.2103426678244609,
+          "mean_f1": 0.2548384424135523,
+          "pooled_nd_recall": 0.6666666666666666,
+          "pooled_hn_merge_rate": 0.0967741935483871,
+          "mean_clusters": 20.89,
+          "singleton_share": 0.47694422587646274
+        },
+        {
+          "threshold": 0.58,
+          "mean_ari": 0.2040101815106867,
+          "mean_f1": 0.24752447867236288,
+          "pooled_nd_recall": 0.6871794871794872,
+          "pooled_hn_merge_rate": 0.06451612903225806,
+          "mean_clusters": 21.15,
+          "singleton_share": 0.49063089658879133
+        },
+        {
+          "threshold": 0.585,
+          "mean_ari": 0.1999523552825147,
+          "mean_f1": 0.24256045532827708,
+          "pooled_nd_recall": 0.6820512820512821,
+          "pooled_hn_merge_rate": 0.06451612903225806,
+          "mean_clusters": 21.36,
+          "singleton_share": 0.4997555714022819
+        },
+        {
+          "threshold": 0.59,
+          "mean_ari": 0.1937400893458198,
+          "mean_f1": 0.23554746187117817,
+          "pooled_nd_recall": 0.6871794871794872,
+          "pooled_hn_merge_rate": 0.06451612903225806,
+          "mean_clusters": 21.69,
+          "singleton_share": 0.5200746441424073
+        },
+        {
+          "threshold": 0.595,
+          "mean_ari": 0.18656442139026794,
+          "mean_f1": 0.22718521036446962,
+          "pooled_nd_recall": 0.6717948717948717,
+          "pooled_hn_merge_rate": 0.06451612903225806,
+          "mean_clusters": 21.97,
+          "singleton_share": 0.5377353113991271
+        },
+        {
+          "threshold": 0.6,
+          "mean_ari": 0.18130217346528055,
+          "mean_f1": 0.22083145143098243,
+          "pooled_nd_recall": 0.6564102564102564,
+          "pooled_hn_merge_rate": 0.06451612903225806,
+          "mean_clusters": 22.23,
+          "singleton_share": 0.5500213662068925
+        },
+        {
+          "threshold": 0.605,
+          "mean_ari": 0.17680360400262354,
+          "mean_f1": 0.21555389453363713,
+          "pooled_nd_recall": 0.6358974358974359,
+          "pooled_hn_merge_rate": 0.06451612903225806,
+          "mean_clusters": 22.43,
+          "singleton_share": 0.5622009107120949
+        },
+        {
+          "threshold": 0.61,
+          "mean_ari": 0.17088827994168226,
+          "mean_f1": 0.2087962264633516,
+          "pooled_nd_recall": 0.6358974358974359,
+          "pooled_hn_merge_rate": 0.06451612903225806,
+          "mean_clusters": 22.78,
+          "singleton_share": 0.5792116638478481
+        },
+        {
+          "threshold": 0.615,
+          "mean_ari": 0.16258879018887626,
+          "mean_f1": 0.1991624939240218,
+          "pooled_nd_recall": 0.6358974358974359,
+          "pooled_hn_merge_rate": 0.0967741935483871,
+          "mean_clusters": 23.1,
+          "singleton_share": 0.5927337091271301
+        },
+        {
+          "threshold": 0.62,
+          "mean_ari": 0.1584939672694006,
+          "mean_f1": 0.19422647266781629,
+          "pooled_nd_recall": 0.6307692307692307,
+          "pooled_hn_merge_rate": 0.0967741935483871,
+          "mean_clusters": 23.33,
+          "singleton_share": 0.6056544420491788
+        },
+        {
+          "threshold": 0.625,
+          "mean_ari": 0.14936947925938399,
+          "mean_f1": 0.18347854618041487,
+          "pooled_nd_recall": 0.6205128205128205,
+          "pooled_hn_merge_rate": 0.0967741935483871,
+          "mean_clusters": 23.67,
+          "singleton_share": 0.6258766262976788
+        },
+        {
+          "threshold": 0.63,
+          "mean_ari": 0.14630282247046675,
+          "mean_f1": 0.18005481772477444,
+          "pooled_nd_recall": 0.6205128205128205,
+          "pooled_hn_merge_rate": 0.0967741935483871,
+          "mean_clusters": 23.76,
+          "singleton_share": 0.6314095350555876
+        },
+        {
+          "threshold": 0.635,
+          "mean_ari": 0.1396636468426628,
+          "mean_f1": 0.17233849765468995,
+          "pooled_nd_recall": 0.6102564102564103,
+          "pooled_hn_merge_rate": 0.0967741935483871,
+          "mean_clusters": 23.94,
+          "singleton_share": 0.64392530839044
+        },
+        {
+          "threshold": 0.64,
+          "mean_ari": 0.13207089640524988,
+          "mean_f1": 0.1631405626939038,
+          "pooled_nd_recall": 0.6,
+          "pooled_hn_merge_rate": 0.06451612903225806,
+          "mean_clusters": 24.32,
+          "singleton_share": 0.6651979207196312
+        },
+        {
+          "threshold": 0.645,
+          "mean_ari": 0.12349265390424559,
+          "mean_f1": 0.15288617005527508,
+          "pooled_nd_recall": 0.5641025641025641,
+          "pooled_hn_merge_rate": 0.06451612903225806,
+          "mean_clusters": 24.63,
+          "singleton_share": 0.6799766484246749
+        },
+        {
+          "threshold": 0.65,
+          "mean_ari": 0.12015056857018826,
+          "mean_f1": 0.14869504612775727,
+          "pooled_nd_recall": 0.558974358974359,
+          "pooled_hn_merge_rate": 0.03225806451612903,
+          "mean_clusters": 24.88,
+          "singleton_share": 0.6938712801087802
+        }
+      ]
+    }
+  },
+  "ranking": [
+    {
+      "model": "text-embedding-3-large",
+      "peak_ari": 0.5699329785467956,
+      "hn_merge": 0.5806451612903226,
+      "nd_recall": 0.7128205128205128,
+      "separation_auc": 0.8409,
+      "silhouette": 0.2063,
+      "tie": false,
+      "rank": 1
+    },
+    {
+      "model": "text-embedding-3-small",
+      "peak_ari": 0.522205000331247,
+      "hn_merge": 0.5483870967741935,
+      "nd_recall": 0.6512820512820513,
+      "separation_auc": 0.7918,
+      "silhouette": 0.1709,
+      "tie": false,
+      "rank": 2
+    },
+    {
+      "model": "text-embedding-ada-002",
+      "peak_ari": 0.5035902864207847,
+      "hn_merge": 0.5483870967741935,
+      "nd_recall": 0.6820512820512821,
+      "separation_auc": 0.7819,
+      "silhouette": 0.1594,
+      "tie": false,
+      "rank": 3
+    }
+  ]
+}

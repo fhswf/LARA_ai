@@ -1,0 +1,22 @@
+{
+  "selected_thresholds": {
+    "Frage": 0.25,
+    "Kommentar": 0.25
+  },
+  "test_sessions": 31,
+  "separate_mean_ari": 0.6934768754432147,
+  "bootstrap_ci": [
+    0.6307879907580404,
+    0.7580991457227357
+  ],
+  "baseline_mean_ari_275": 0.6937231907327388,
+  "paired_vs_baseline": {
+    "mean_delta": -0.0002463152895239734,
+    "p_candidate_better": 0.517
+  },
+  "permutation": {
+    "n": 100,
+    "mean": 0.6934768754432143,
+    "std": 3.3306690738754696e-16
+  }
+}
